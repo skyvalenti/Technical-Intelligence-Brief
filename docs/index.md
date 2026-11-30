@@ -23,7 +23,7 @@ An automated, schema-validated intelligence ingestion engine tracking 3D platfor
 
 > **Dispatch ID**: `SKY-TIB-2026-08-23-0942Z`  
 > **Sector**: `3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES`  
-> **Generated Timestamp**: `2026-11-29 15:13 UTC`  
+> **Generated Timestamp**: `2026-11-30 03:10 UTC`  
 > **Validation Status**: `Active / Nominal Baseline`
 
 ---
@@ -100,34 +100,34 @@ MoonRay ASWF v1.0 MaterialX deployment integrates with ERC-721/ERC-6551 3D asset
 ## 5. Academic Research & Open Lineages
 
 
-### 📄 AnyCam: Anything Can Represent Camera for Video Generation
-* **arXiv ID**: [`2611.34944v1`](https://arxiv.org/abs/2611.34944v1) | **Categories**: `cs.CV`
-* **Authors**: Weijie Lyu, Zhixin Shu, Yuntian Ke, Ming-Hsuan Yang
-* **Abstract**: Camera-controlled video generation re-renders a video along a target camera trajectory, yet moving the camera around an object, the most natural way to change the viewpoint of an object-centric scene, remains difficult. Existing methods condition either on camera parameters, which are scale-ambiguou...
+### 📄 LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction
+* **arXiv ID**: [`2611.36088v1`](https://arxiv.org/abs/2611.36088v1) | **Categories**: `cs.CV`
+* **Authors**: Jiaming Wang, Yufei Chen, Jiangtao Wu, Zhiqi Bai
+* **Abstract**: Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use. We introduce LongWM-Bench, a benchmark of 300 tasks with target rollout durations of 60-180 seconds. Two task suites evaluate sustained control and revisi...
 
 
-### 📄 Tracking Any Point with Agentic Visual Reasoning
-* **arXiv ID**: [`2611.34943v1`](https://arxiv.org/abs/2611.34943v1) | **Categories**: `cs.CV`
-* **Authors**: Xuweiyi Chen, Jin Yao, Linzhan Mou, Lei Gong
-* **Abstract**: A general-purpose Vision-Language Model (VLM) has surpassed expert vision models in many domains such as object detection and video recognition. However, point correspondence is known to be challenging for VLMs since it goes beyond object-level recognition: it requires pixel-level localization of th...
+### 📄 QuoRem: One Quotient-Remainder Parent for Temporal Precision Switching in Diffusion Transformers
+* **arXiv ID**: [`2611.36084v1`](https://arxiv.org/abs/2611.36084v1) | **Categories**: `cs.CV`
+* **Authors**: Junzhao Huang, Tai Yu, Yiming Zhou, Zhenhua Xu
+* **Abstract**: Diffusion transformers (DiTs) process thousands of image tokens per step, so speedup requires quantizing both weights and activations for integer Tensor Cores. Static W8A8 caps speedup, while static W4A4 degrades layout and detail. Switching between W8A8 and W4A4 across steps combines 8-bit fidelity...
 
 
-### 📄 Improving and Expanding Video Editing Capabilities Without Videos
-* **arXiv ID**: [`2611.34941v1`](https://arxiv.org/abs/2611.34941v1) | **Categories**: `cs.CV`
-* **Authors**: Ji Xie, Yanhao Jia, Xiangpeng Yang, Martin Q. Ma
-* **Abstract**: Image editing models can follow a wide range of instructions, but video editing models still lag behind, limited in part by the difficulty of collecting paired source and edited videos. Is it possible to transfer advanced image editing capabilities to video editors without new paired videos? We intr...
+### 📄 From Source Bias to Target Evidence: Progressive Context Refinement for Vision-Language Models
+* **arXiv ID**: [`2611.36077v1`](https://arxiv.org/abs/2611.36077v1) | **Categories**: `cs.CV, cs.AI`
+* **Authors**: Dingyu Zhang, Jiaxin Qi, Yan Cui, Jinli Ou
+* **Abstract**: Large Vision-Language Models (LVLMs) have demonstrated strong reasoning capabilities through In-Context Learning (ICL), performing novel tasks via few-shot demonstrations without parameter updates. However, the success of current ICL heavily relies on the independent and identically distributed (IID...
 
 
-### 📄 LuxAvatar: Real-Time Relightable Head Avatars via Causal Neural Shading of 3D Intrinsic Proxies
-* **arXiv ID**: [`2611.34940v1`](https://arxiv.org/abs/2611.34940v1) | **Categories**: `cs.CV`
-* **Authors**: Yipengjing Sun, Chenyang Wang, Boyao Zhou, Jiapeng Zhu
-* **Abstract**: We present LuxAvatar, a feed-forward framework for real-time head avatar animation and relighting from a single portrait. To achieve both 3D controllability and complex facial light transport, we factorize avatar synthesis into an animatable 3D intrinsic Gaussian proxy and a causal autoregressive ne...
+### 📄 Underdraw: Curve-Space Completion for Amodal Image Vectorization
+* **arXiv ID**: [`2611.36075v1`](https://arxiv.org/abs/2611.36075v1) | **Categories**: `cs.CV, cs.GR`
+* **Authors**: Mengnan Jiang, Eva Heckert, Michele Franco Adesso, Antonio Haas
+* **Abstract**: Image vectorization converts raster images into editable vector graphics, yet conventional methods often reproduce only what is visible: shapes cut by a foreground layer stay cut, and the cut shows as soon as that layer is moved. Some recent approaches recover the hidden content by completing it in ...
 
 
-### 📄 A Mesh for Every Moment
-* **arXiv ID**: [`2611.34939v1`](https://arxiv.org/abs/2611.34939v1) | **Categories**: `cs.CV, cs.GR`
-* **Authors**: Roy Or-El, Jeong Joon Park, Ira Kemelmacher-Shlizerman
-* **Abstract**: We present MEMO (a Mesh for Every MOment), a method that reconstructs the geometry of complete dynamic scenes, captured by multiple synchronized cameras, and extracts a mesh at every frame. Existing dynamic Gaussian splatting methods either model appearance alone or target isolated objects segmented...
+### 📄 SEARS: Semantic Expert Allocation with Retention-guided Synthesis for Multimodal Continual Instruction Tuning
+* **arXiv ID**: [`2611.36074v1`](https://arxiv.org/abs/2611.36074v1) | **Categories**: `cs.CV`
+* **Authors**: Huaijie Wang, De Cheng, Jie Li, Nannan Wang
+* **Abstract**: Real-world vision--language applications require multimodal large language models to continually adapt to new domains and instruction requirements. Multimodal continual instruction tuning must preserve both visual understanding and adherence to earlier instruction-defined task goals and response req...
 
 
 
