@@ -23,7 +23,7 @@ An automated, schema-validated intelligence ingestion engine tracking 3D platfor
 
 > **Dispatch ID**: `SKY-TIB-2026-08-23-0942Z`  
 > **Sector**: `3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES`  
-> **Generated Timestamp**: `2026-11-30 03:10 UTC`  
+> **Generated Timestamp**: `2026-11-30 18:35 UTC`  
 > **Validation Status**: `Active / Nominal Baseline`
 
 ---
@@ -100,34 +100,34 @@ MoonRay ASWF v1.0 MaterialX deployment integrates with ERC-721/ERC-6551 3D asset
 ## 5. Academic Research & Open Lineages
 
 
-### 📄 LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction
-* **arXiv ID**: [`2611.36088v1`](https://arxiv.org/abs/2611.36088v1) | **Categories**: `cs.CV`
-* **Authors**: Jiaming Wang, Yufei Chen, Jiangtao Wu, Zhiqi Bai
-* **Abstract**: Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use. We introduce LongWM-Bench, a benchmark of 300 tasks with target rollout durations of 60-180 seconds. Two task suites evaluate sustained control and revisi...
+### 📄 4EVER: Efficient and Exact Rendering for Volumetric Video with 4D Ellipsoids
+* **arXiv ID**: [`2611.37956v1`](https://arxiv.org/abs/2611.37956v1) | **Categories**: `cs.CV, cs.GR`
+* **Authors**: Florian Hahlbohm, Linus Franke, Vladislav Golyanik, Martin Eisemann
+* **Abstract**: Dynamic scene reconstruction methods based on 4D Gaussians suffer from popping, aliasing, and flickering because they inherit the rasterizer approximations of 3D Gaussian Splatting (3DGS). They project primitives instead of integrating them along the ray, blend them in a per-view global order, and s...
 
 
-### 📄 QuoRem: One Quotient-Remainder Parent for Temporal Precision Switching in Diffusion Transformers
-* **arXiv ID**: [`2611.36084v1`](https://arxiv.org/abs/2611.36084v1) | **Categories**: `cs.CV`
-* **Authors**: Junzhao Huang, Tai Yu, Yiming Zhou, Zhenhua Xu
-* **Abstract**: Diffusion transformers (DiTs) process thousands of image tokens per step, so speedup requires quantizing both weights and activations for integer Tensor Cores. Static W8A8 caps speedup, while static W4A4 degrades layout and detail. Switching between W8A8 and W4A4 across steps combines 8-bit fidelity...
+### 📄 TrackCast: Forecasting Object Motion as Full-Surface 3D Point Tracks
+* **arXiv ID**: [`2611.37954v1`](https://arxiv.org/abs/2611.37954v1) | **Categories**: `cs.CV`
+* **Authors**: Jacob Lin, Simon Weber, Ronald Clark
+* **Abstract**: Anticipating how objects move is a fundamental capability of visual intelligence. Point tracks describe this motion independently of appearance, but most point-track forecasters either predict 2D trajectories of in-view pixels or lift those pixels to 3D with per-pixel depths. They track pixels, not ...
 
 
-### 📄 From Source Bias to Target Evidence: Progressive Context Refinement for Vision-Language Models
-* **arXiv ID**: [`2611.36077v1`](https://arxiv.org/abs/2611.36077v1) | **Categories**: `cs.CV, cs.AI`
-* **Authors**: Dingyu Zhang, Jiaxin Qi, Yan Cui, Jinli Ou
-* **Abstract**: Large Vision-Language Models (LVLMs) have demonstrated strong reasoning capabilities through In-Context Learning (ICL), performing novel tasks via few-shot demonstrations without parameter updates. However, the success of current ICL heavily relies on the independent and identically distributed (IID...
+### 📄 CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation
+* **arXiv ID**: [`2611.37948v1`](https://arxiv.org/abs/2611.37948v1) | **Categories**: `cs.RO, cs.AI, cs.CV, cs.LG`
+* **Authors**: Yaobo Liang, Lin Luo, Chengtang Yao, Zhenhua Liu
+* **Abstract**: Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling frameworks. While they have delivered increasingly strong results, we investigate how far a simple,...
 
 
-### 📄 Underdraw: Curve-Space Completion for Amodal Image Vectorization
-* **arXiv ID**: [`2611.36075v1`](https://arxiv.org/abs/2611.36075v1) | **Categories**: `cs.CV, cs.GR`
-* **Authors**: Mengnan Jiang, Eva Heckert, Michele Franco Adesso, Antonio Haas
-* **Abstract**: Image vectorization converts raster images into editable vector graphics, yet conventional methods often reproduce only what is visible: shapes cut by a foreground layer stay cut, and the cut shows as soon as that layer is moved. Some recent approaches recover the hidden content by completing it in ...
+### 📄 Jojo4D: Bundle Adjustment Strikes Back in Dynamic Scenes
+* **arXiv ID**: [`2611.37946v1`](https://arxiv.org/abs/2611.37946v1) | **Categories**: `cs.CV`
+* **Authors**: Johannes Weidenfeller, Frano Rajič, Dante Boeri, Sergey Prokudin
+* **Abstract**: Accurate 4D reconstruction from a few cameras offers a flexible way to reconstruct dynamic scenes for spatial measurement and robotic interaction. Cameras may be stationary, moving, or mixed, with unknown calibration, making joint recovery of camera parameters and evolving scene geometry in a shared...
 
 
-### 📄 SEARS: Semantic Expert Allocation with Retention-guided Synthesis for Multimodal Continual Instruction Tuning
-* **arXiv ID**: [`2611.36074v1`](https://arxiv.org/abs/2611.36074v1) | **Categories**: `cs.CV`
-* **Authors**: Huaijie Wang, De Cheng, Jie Li, Nannan Wang
-* **Abstract**: Real-world vision--language applications require multimodal large language models to continually adapt to new domains and instruction requirements. Multimodal continual instruction tuning must preserve both visual understanding and adherence to earlier instruction-defined task goals and response req...
+### 📄 Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding
+* **arXiv ID**: [`2611.37943v1`](https://arxiv.org/abs/2611.37943v1) | **Categories**: `cs.CV`
+* **Authors**: Hai-Long Sun, Chenglei Wang, Jingdong Chen, Han Peng
+* **Abstract**: Multimodal agents can now develop websites from reference screenshots through long-horizon workflows of perception, coding, and verification. Existing methods typically train agents through supervised fine-tuning (SFT) on trajectories selected by final task outcomes, or reinforcement learning (RL) w...
 
 
 

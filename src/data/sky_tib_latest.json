@@ -3,7 +3,7 @@
   "cadence": "Daily Intelligence Run (3x UTC)",
   "status": "Active / Nominal Baseline",
   "sector": "3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES",
-  "generated_at": "2026-11-30 03:10 UTC",
+  "generated_at": "2026-11-30 18:35 UTC",
   "metrics": {
     "sev_1": {
       "level": "SEV-1: NOMINAL",
@@ -229,86 +229,87 @@
   ],
   "arxiv_research": [
     {
-      "arxiv_id": "2611.36088v1",
-      "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
-      "categories": [
-        "cs.CV"
-      ],
-      "summary": "Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use. We introduce LongWM-Bench, a benchmark of 300 tasks with target rollout durations of 60-180 seconds. Two task suites evaluate sustained control and revisi...",
-      "authors": [
-        "Jiaming Wang",
-        "Yufei Chen",
-        "Jiangtao Wu",
-        "Zhiqi Bai"
-      ],
-      "url": "https://arxiv.org/abs/2611.36088v1",
-      "published_date": "2026-11-26"
-    },
-    {
-      "arxiv_id": "2611.36084v1",
-      "title": "QuoRem: One Quotient-Remainder Parent for Temporal Precision Switching in Diffusion Transformers",
-      "categories": [
-        "cs.CV"
-      ],
-      "summary": "Diffusion transformers (DiTs) process thousands of image tokens per step, so speedup requires quantizing both weights and activations for integer Tensor Cores. Static W8A8 caps speedup, while static W4A4 degrades layout and detail. Switching between W8A8 and W4A4 across steps combines 8-bit fidelity...",
-      "authors": [
-        "Junzhao Huang",
-        "Tai Yu",
-        "Yiming Zhou",
-        "Zhenhua Xu"
-      ],
-      "url": "https://arxiv.org/abs/2611.36084v1",
-      "published_date": "2026-11-26"
-    },
-    {
-      "arxiv_id": "2611.36077v1",
-      "title": "From Source Bias to Target Evidence: Progressive Context Refinement for Vision-Language Models",
-      "categories": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "summary": "Large Vision-Language Models (LVLMs) have demonstrated strong reasoning capabilities through In-Context Learning (ICL), performing novel tasks via few-shot demonstrations without parameter updates. However, the success of current ICL heavily relies on the independent and identically distributed (IID...",
-      "authors": [
-        "Dingyu Zhang",
-        "Jiaxin Qi",
-        "Yan Cui",
-        "Jinli Ou"
-      ],
-      "url": "https://arxiv.org/abs/2611.36077v1",
-      "published_date": "2026-11-26"
-    },
-    {
-      "arxiv_id": "2611.36075v1",
-      "title": "Underdraw: Curve-Space Completion for Amodal Image Vectorization",
+      "arxiv_id": "2611.37956v1",
+      "title": "4EVER: Efficient and Exact Rendering for Volumetric Video with 4D Ellipsoids",
       "categories": [
         "cs.CV",
         "cs.GR"
       ],
-      "summary": "Image vectorization converts raster images into editable vector graphics, yet conventional methods often reproduce only what is visible: shapes cut by a foreground layer stay cut, and the cut shows as soon as that layer is moved. Some recent approaches recover the hidden content by completing it in ...",
+      "summary": "Dynamic scene reconstruction methods based on 4D Gaussians suffer from popping, aliasing, and flickering because they inherit the rasterizer approximations of 3D Gaussian Splatting (3DGS). They project primitives instead of integrating them along the ray, blend them in a per-view global order, and s...",
       "authors": [
-        "Mengnan Jiang",
-        "Eva Heckert",
-        "Michele Franco Adesso",
-        "Antonio Haas"
+        "Florian Hahlbohm",
+        "Linus Franke",
+        "Vladislav Golyanik",
+        "Martin Eisemann"
       ],
-      "url": "https://arxiv.org/abs/2611.36075v1",
-      "published_date": "2026-11-26"
+      "url": "https://arxiv.org/abs/2611.37956v1",
+      "published_date": "2026-11-27"
     },
     {
-      "arxiv_id": "2611.36074v1",
-      "title": "SEARS: Semantic Expert Allocation with Retention-guided Synthesis for Multimodal Continual Instruction Tuning",
+      "arxiv_id": "2611.37954v1",
+      "title": "TrackCast: Forecasting Object Motion as Full-Surface 3D Point Tracks",
       "categories": [
         "cs.CV"
       ],
-      "summary": "Real-world vision--language applications require multimodal large language models to continually adapt to new domains and instruction requirements. Multimodal continual instruction tuning must preserve both visual understanding and adherence to earlier instruction-defined task goals and response req...",
+      "summary": "Anticipating how objects move is a fundamental capability of visual intelligence. Point tracks describe this motion independently of appearance, but most point-track forecasters either predict 2D trajectories of in-view pixels or lift those pixels to 3D with per-pixel depths. They track pixels, not ...",
       "authors": [
-        "Huaijie Wang",
-        "De Cheng",
-        "Jie Li",
-        "Nannan Wang"
+        "Jacob Lin",
+        "Simon Weber",
+        "Ronald Clark"
       ],
-      "url": "https://arxiv.org/abs/2611.36074v1",
-      "published_date": "2026-11-26"
+      "url": "https://arxiv.org/abs/2611.37954v1",
+      "published_date": "2026-11-27"
+    },
+    {
+      "arxiv_id": "2611.37948v1",
+      "title": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "summary": "Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling frameworks. While they have delivered increasingly strong results, we investigate how far a simple,...",
+      "authors": [
+        "Yaobo Liang",
+        "Lin Luo",
+        "Chengtang Yao",
+        "Zhenhua Liu"
+      ],
+      "url": "https://arxiv.org/abs/2611.37948v1",
+      "published_date": "2026-11-27"
+    },
+    {
+      "arxiv_id": "2611.37946v1",
+      "title": "Jojo4D: Bundle Adjustment Strikes Back in Dynamic Scenes",
+      "categories": [
+        "cs.CV"
+      ],
+      "summary": "Accurate 4D reconstruction from a few cameras offers a flexible way to reconstruct dynamic scenes for spatial measurement and robotic interaction. Cameras may be stationary, moving, or mixed, with unknown calibration, making joint recovery of camera parameters and evolving scene geometry in a shared...",
+      "authors": [
+        "Johannes Weidenfeller",
+        "Frano Rajič",
+        "Dante Boeri",
+        "Sergey Prokudin"
+      ],
+      "url": "https://arxiv.org/abs/2611.37946v1",
+      "published_date": "2026-11-27"
+    },
+    {
+      "arxiv_id": "2611.37943v1",
+      "title": "Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding",
+      "categories": [
+        "cs.CV"
+      ],
+      "summary": "Multimodal agents can now develop websites from reference screenshots through long-horizon workflows of perception, coding, and verification. Existing methods typically train agents through supervised fine-tuning (SFT) on trajectories selected by final task outcomes, or reinforcement learning (RL) w...",
+      "authors": [
+        "Hai-Long Sun",
+        "Chenglei Wang",
+        "Jingdong Chen",
+        "Han Peng"
+      ],
+      "url": "https://arxiv.org/abs/2611.37943v1",
+      "published_date": "2026-11-27"
     }
   ]
 }
