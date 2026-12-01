@@ -3,7 +3,7 @@
   "cadence": "Daily Intelligence Run (3x UTC)",
   "status": "Active / Nominal Baseline",
   "sector": "3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES",
-  "generated_at": "2026-11-30 18:56 UTC",
+  "generated_at": "2026-12-01 10:26 UTC",
   "metrics": {
     "sev_1": {
       "level": "SEV-1: NOMINAL",
@@ -229,87 +229,85 @@
   ],
   "arxiv_research": [
     {
-      "arxiv_id": "2611.37956v1",
-      "title": "4EVER: Efficient and Exact Rendering for Volumetric Video with 4D Ellipsoids",
-      "categories": [
-        "cs.CV",
-        "cs.GR"
-      ],
-      "summary": "Dynamic scene reconstruction methods based on 4D Gaussians suffer from popping, aliasing, and flickering because they inherit the rasterizer approximations of 3D Gaussian Splatting (3DGS). They project primitives instead of integrating them along the ray, blend them in a per-view global order, and s...",
-      "authors": [
-        "Florian Hahlbohm",
-        "Linus Franke",
-        "Vladislav Golyanik",
-        "Martin Eisemann"
-      ],
-      "url": "https://arxiv.org/abs/2611.37956v1",
-      "published_date": "2026-11-27"
-    },
-    {
-      "arxiv_id": "2611.37954v1",
-      "title": "TrackCast: Forecasting Object Motion as Full-Surface 3D Point Tracks",
+      "arxiv_id": "2611.41909v1",
+      "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
       "categories": [
         "cs.CV"
       ],
-      "summary": "Anticipating how objects move is a fundamental capability of visual intelligence. Point tracks describe this motion independently of appearance, but most point-track forecasters either predict 2D trajectories of in-view pixels or lift those pixels to 3D with per-pixel depths. They track pixels, not ...",
+      "summary": "Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive text instructions. However, existing causal video diffusion models often struggle with implausible cross-event transitions and repetitive within-event behaviors, lacking explicit se...",
       "authors": [
-        "Jacob Lin",
-        "Simon Weber",
-        "Ronald Clark"
+        "Xu He",
+        "Runqi Wang",
+        "Hejia Chen",
+        "Jiaming Zhang"
       ],
-      "url": "https://arxiv.org/abs/2611.37954v1",
-      "published_date": "2026-11-27"
+      "url": "https://arxiv.org/abs/2611.41909v1",
+      "published_date": "2026-11-30"
     },
     {
-      "arxiv_id": "2611.37948v1",
-      "title": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
+      "arxiv_id": "2611.41908v1",
+      "title": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
       "categories": [
         "cs.RO",
         "cs.AI",
-        "cs.CV",
-        "cs.LG"
+        "cs.CV"
       ],
-      "summary": "Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling frameworks. While they have delivered increasingly strong results, we investigate how far a simple,...",
+      "summary": "Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. We present a three-stage framework that advances such policies from zero success to reliable executio...",
       "authors": [
-        "Yaobo Liang",
-        "Lin Luo",
-        "Chengtang Yao",
-        "Zhenhua Liu"
+        "Xueyi Liu",
+        "Haozhe Cui",
+        "Xizhe Feng",
+        "He Wang"
       ],
-      "url": "https://arxiv.org/abs/2611.37948v1",
-      "published_date": "2026-11-27"
+      "url": "https://arxiv.org/abs/2611.41908v1",
+      "published_date": "2026-11-30"
     },
     {
-      "arxiv_id": "2611.37946v1",
-      "title": "Jojo4D: Bundle Adjustment Strikes Back in Dynamic Scenes",
+      "arxiv_id": "2611.41907v1",
+      "title": "DiffRAC: Repetitive Action Counting with Video Diffusion Motion Priors",
       "categories": [
         "cs.CV"
       ],
-      "summary": "Accurate 4D reconstruction from a few cameras offers a flexible way to reconstruct dynamic scenes for spatial measurement and robotic interaction. Cameras may be stationary, moving, or mixed, with unknown calibration, making joint recovery of camera parameters and evolving scene geometry in a shared...",
+      "summary": "Repetitive action counting (RAC) requires identifying complete cycles in continuous motion, but visual similarity is an unreliable cue for this: a pose can recur within a single cycle, and pauses or static backgrounds produce high similarity without any repetition. We argue that video diffusion mode...",
       "authors": [
-        "Johannes Weidenfeller",
+        "Junyuan Xiao",
+        "Guangmo Yi",
+        "Jingqi Tian",
+        "Cheng Chen"
+      ],
+      "url": "https://arxiv.org/abs/2611.41907v1",
+      "published_date": "2026-11-30"
+    },
+    {
+      "arxiv_id": "2611.41905v1",
+      "title": "Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction",
+      "categories": [
+        "cs.CV"
+      ],
+      "summary": "Feed-forward models make multi-view 3D reconstruction fast and robust, but their predictions often remain locally inaccurate and geometrically inconsistent across views. Structure-from-motion (SfM) offers a complementary geometric signal through camera poses and 3D points estimated by correspondence...",
+      "authors": [
         "Frano Rajič",
-        "Dante Boeri",
-        "Sergey Prokudin"
+        "Yutong Chen",
+        "Haofei Xu",
+        "Zador Pataki"
       ],
-      "url": "https://arxiv.org/abs/2611.37946v1",
-      "published_date": "2026-11-27"
+      "url": "https://arxiv.org/abs/2611.41905v1",
+      "published_date": "2026-11-30"
     },
     {
-      "arxiv_id": "2611.37943v1",
-      "title": "Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding",
+      "arxiv_id": "2611.41904v1",
+      "title": "DesignOrbit: Exploring the Unseen Sides of a Design in Context from a Single Image",
       "categories": [
         "cs.CV"
       ],
-      "summary": "Multimodal agents can now develop websites from reference screenshots through long-horizon workflows of perception, coding, and verification. Existing methods typically train agents through supervised fine-tuning (SFT) on trajectories selected by final task outcomes, or reinforcement learning (RL) w...",
+      "summary": "Rapid prototyping and pre-visualization are critical in architectural design. Generative models have potential to help with these tasks by letting architects turn simple image and text prompts into pre-visualizations of a design concept rendered in the context of its intended environment from differ...",
       "authors": [
-        "Hai-Long Sun",
-        "Chenglei Wang",
-        "Jingdong Chen",
-        "Han Peng"
+        "I-Ting Tsai",
+        "Abe Davis",
+        "Bharath Hariharan"
       ],
-      "url": "https://arxiv.org/abs/2611.37943v1",
-      "published_date": "2026-11-27"
+      "url": "https://arxiv.org/abs/2611.41904v1",
+      "published_date": "2026-11-30"
     }
   ]
 }

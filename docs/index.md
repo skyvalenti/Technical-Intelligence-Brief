@@ -23,7 +23,7 @@ An automated, schema-validated intelligence ingestion engine tracking 3D platfor
 
 > **Dispatch ID**: `SKY-TIB-2026-08-23-0942Z`  
 > **Sector**: `3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES`  
-> **Generated Timestamp**: `2026-11-30 18:56 UTC`  
+> **Generated Timestamp**: `2026-12-01 10:26 UTC`  
 > **Validation Status**: `Active / Nominal Baseline`
 
 ---
@@ -100,34 +100,34 @@ MoonRay ASWF v1.0 MaterialX deployment integrates with ERC-721/ERC-6551 3D asset
 ## 5. Academic Research & Open Lineages
 
 
-### 📄 4EVER: Efficient and Exact Rendering for Volumetric Video with 4D Ellipsoids
-* **arXiv ID**: [`2611.37956v1`](https://arxiv.org/abs/2611.37956v1) | **Categories**: `cs.CV, cs.GR`
-* **Authors**: Florian Hahlbohm, Linus Franke, Vladislav Golyanik, Martin Eisemann
-* **Abstract**: Dynamic scene reconstruction methods based on 4D Gaussians suffer from popping, aliasing, and flickering because they inherit the rasterizer approximations of 3D Gaussian Splatting (3DGS). They project primitives instead of integrating them along the ray, blend them in a per-view global order, and s...
+### 📄 Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation
+* **arXiv ID**: [`2611.41909v1`](https://arxiv.org/abs/2611.41909v1) | **Categories**: `cs.CV`
+* **Authors**: Xu He, Runqi Wang, Hejia Chen, Jiaming Zhang
+* **Abstract**: Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive text instructions. However, existing causal video diffusion models often struggle with implausible cross-event transitions and repetitive within-event behaviors, lacking explicit se...
 
 
-### 📄 TrackCast: Forecasting Object Motion as Full-Surface 3D Point Tracks
-* **arXiv ID**: [`2611.37954v1`](https://arxiv.org/abs/2611.37954v1) | **Categories**: `cs.CV`
-* **Authors**: Jacob Lin, Simon Weber, Ronald Clark
-* **Abstract**: Anticipating how objects move is a fundamental capability of visual intelligence. Point tracks describe this motion independently of appearance, but most point-track forecasters either predict 2D trajectories of in-view pixels or lift those pixels to 3D with per-pixel depths. They track pixels, not ...
+### 📄 RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement
+* **arXiv ID**: [`2611.41908v1`](https://arxiv.org/abs/2611.41908v1) | **Categories**: `cs.RO, cs.AI, cs.CV`
+* **Authors**: Xueyi Liu, Haozhe Cui, Xizhe Feng, He Wang
+* **Abstract**: Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. We present a three-stage framework that advances such policies from zero success to reliable executio...
 
 
-### 📄 CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation
-* **arXiv ID**: [`2611.37948v1`](https://arxiv.org/abs/2611.37948v1) | **Categories**: `cs.RO, cs.AI, cs.CV, cs.LG`
-* **Authors**: Yaobo Liang, Lin Luo, Chengtang Yao, Zhenhua Liu
-* **Abstract**: Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling frameworks. While they have delivered increasingly strong results, we investigate how far a simple,...
+### 📄 DiffRAC: Repetitive Action Counting with Video Diffusion Motion Priors
+* **arXiv ID**: [`2611.41907v1`](https://arxiv.org/abs/2611.41907v1) | **Categories**: `cs.CV`
+* **Authors**: Junyuan Xiao, Guangmo Yi, Jingqi Tian, Cheng Chen
+* **Abstract**: Repetitive action counting (RAC) requires identifying complete cycles in continuous motion, but visual similarity is an unreliable cue for this: a pose can recur within a single cycle, and pauses or static backgrounds produce high similarity without any repetition. We argue that video diffusion mode...
 
 
-### 📄 Jojo4D: Bundle Adjustment Strikes Back in Dynamic Scenes
-* **arXiv ID**: [`2611.37946v1`](https://arxiv.org/abs/2611.37946v1) | **Categories**: `cs.CV`
-* **Authors**: Johannes Weidenfeller, Frano Rajič, Dante Boeri, Sergey Prokudin
-* **Abstract**: Accurate 4D reconstruction from a few cameras offers a flexible way to reconstruct dynamic scenes for spatial measurement and robotic interaction. Cameras may be stationary, moving, or mixed, with unknown calibration, making joint recovery of camera parameters and evolving scene geometry in a shared...
+### 📄 Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction
+* **arXiv ID**: [`2611.41905v1`](https://arxiv.org/abs/2611.41905v1) | **Categories**: `cs.CV`
+* **Authors**: Frano Rajič, Yutong Chen, Haofei Xu, Zador Pataki
+* **Abstract**: Feed-forward models make multi-view 3D reconstruction fast and robust, but their predictions often remain locally inaccurate and geometrically inconsistent across views. Structure-from-motion (SfM) offers a complementary geometric signal through camera poses and 3D points estimated by correspondence...
 
 
-### 📄 Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding
-* **arXiv ID**: [`2611.37943v1`](https://arxiv.org/abs/2611.37943v1) | **Categories**: `cs.CV`
-* **Authors**: Hai-Long Sun, Chenglei Wang, Jingdong Chen, Han Peng
-* **Abstract**: Multimodal agents can now develop websites from reference screenshots through long-horizon workflows of perception, coding, and verification. Existing methods typically train agents through supervised fine-tuning (SFT) on trajectories selected by final task outcomes, or reinforcement learning (RL) w...
+### 📄 DesignOrbit: Exploring the Unseen Sides of a Design in Context from a Single Image
+* **arXiv ID**: [`2611.41904v1`](https://arxiv.org/abs/2611.41904v1) | **Categories**: `cs.CV`
+* **Authors**: I-Ting Tsai, Abe Davis, Bharath Hariharan
+* **Abstract**: Rapid prototyping and pre-visualization are critical in architectural design. Generative models have potential to help with these tasks by letting architects turn simple image and text prompts into pre-visualizations of a design concept rendered in the context of its intended environment from differ...
 
 
 
