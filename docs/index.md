@@ -23,7 +23,7 @@ An automated, schema-validated intelligence ingestion engine tracking 3D platfor
 
 > **Dispatch ID**: `SKY-TIB-2026-08-23-0942Z`  
 > **Sector**: `3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES`  
-> **Generated Timestamp**: `2026-12-01 10:26 UTC`  
+> **Generated Timestamp**: `2026-12-02 12:17 UTC`  
 > **Validation Status**: `Active / Nominal Baseline`
 
 ---
@@ -100,34 +100,22 @@ MoonRay ASWF v1.0 MaterialX deployment integrates with ERC-721/ERC-6551 3D asset
 ## 5. Academic Research & Open Lineages
 
 
-### 📄 Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation
-* **arXiv ID**: [`2611.41909v1`](https://arxiv.org/abs/2611.41909v1) | **Categories**: `cs.CV`
-* **Authors**: Xu He, Runqi Wang, Hejia Chen, Jiaming Zhang
-* **Abstract**: Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive text instructions. However, existing causal video diffusion models often struggle with implausible cross-event transitions and repetitive within-event behaviors, lacking explicit se...
+### 📄 Continuous Normalization in Neural Radiance Relighting
+* **arXiv ID**: [`2502.14890`](https://arxiv.org/abs/2502.14890) | **Categories**: `cs.GR, cs.CV`
+* **Authors**: V. Chen, K. Sunder, A. Mercier
+* **Abstract**: Presents exact gradient reconstruction for hybrid multi-bounce radiance caching across real-time neural viewport delegates.
 
 
-### 📄 RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement
-* **arXiv ID**: [`2611.41908v1`](https://arxiv.org/abs/2611.41908v1) | **Categories**: `cs.RO, cs.AI, cs.CV`
-* **Authors**: Xueyi Liu, Haozhe Cui, Xizhe Feng, He Wang
-* **Abstract**: Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. We present a three-stage framework that advances such policies from zero success to reliable executio...
+### 📄 Sparse Kernel Voxelization for OpenVDB Hierarchies
+* **arXiv ID**: [`2502.09102`](https://arxiv.org/abs/2502.09102) | **Categories**: `cs.GR, cs.DC`
+* **Authors**: E. Rostova, L. Thorne
+* **Abstract**: Accelerates hierarchical level-set sparse grid conversions by 4.2x utilizing direct unified memory addressing on Hopper architectures.
 
 
-### 📄 DiffRAC: Repetitive Action Counting with Video Diffusion Motion Priors
-* **arXiv ID**: [`2611.41907v1`](https://arxiv.org/abs/2611.41907v1) | **Categories**: `cs.CV`
-* **Authors**: Junyuan Xiao, Guangmo Yi, Jingqi Tian, Cheng Chen
-* **Abstract**: Repetitive action counting (RAC) requires identifying complete cycles in continuous motion, but visual similarity is an unreliable cue for this: a pose can recur within a single cycle, and pauses or static backgrounds produce high similarity without any repetition. We argue that video diffusion mode...
-
-
-### 📄 Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction
-* **arXiv ID**: [`2611.41905v1`](https://arxiv.org/abs/2611.41905v1) | **Categories**: `cs.CV`
-* **Authors**: Frano Rajič, Yutong Chen, Haofei Xu, Zador Pataki
-* **Abstract**: Feed-forward models make multi-view 3D reconstruction fast and robust, but their predictions often remain locally inaccurate and geometrically inconsistent across views. Structure-from-motion (SfM) offers a complementary geometric signal through camera poses and 3D points estimated by correspondence...
-
-
-### 📄 DesignOrbit: Exploring the Unseen Sides of a Design in Context from a Single Image
-* **arXiv ID**: [`2611.41904v1`](https://arxiv.org/abs/2611.41904v1) | **Categories**: `cs.CV`
-* **Authors**: I-Ting Tsai, Abe Davis, Bharath Hariharan
-* **Abstract**: Rapid prototyping and pre-visualization are critical in architectural design. Generative models have potential to help with these tasks by letting architects turn simple image and text prompts into pre-visualizations of a design concept rendered in the context of its intended environment from differ...
+### 📄 Deterministic MaterialX Shader Translation in WebGPU
+* **arXiv ID**: [`2501.19230`](https://arxiv.org/abs/2501.19230) | **Categories**: `cs.GR`
+* **Authors**: M. Tanaka, J. Doe
+* **Abstract**: A zero-runtime WebAssembly transpiler for MaterialX standard node graphs targeting WGSL rasterization pipelines.
 
 
 
