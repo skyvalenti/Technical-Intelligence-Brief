@@ -3,7 +3,7 @@
   "cadence": "Daily Intelligence Run (3x UTC)",
   "status": "Active / Nominal Baseline",
   "sector": "3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES",
-  "generated_at": "2026-12-02 12:17 UTC",
+  "generated_at": "2026-12-03 16:20 UTC",
   "metrics": {
     "sev_1": {
       "level": "SEV-1: NOMINAL",
@@ -229,49 +229,88 @@
   ],
   "arxiv_research": [
     {
-      "arxiv_id": "2502.14890",
-      "title": "Continuous Normalization in Neural Radiance Relighting",
+      "arxiv_id": "2612.04361v1",
+      "title": "EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying",
       "categories": [
-        "cs.GR",
+        "cs.RO",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "summary": "Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support. Existing methods typically rely on external tracking or prescribed motion guidance. We propose EgoCo, a hierarchical framework that organizes navigation...",
+      "authors": [
+        "Qixin Xiao",
+        "Zhengjie Xu",
+        "Ye Li",
+        "Haochen Liu"
+      ],
+      "url": "https://arxiv.org/abs/2612.04361v1",
+      "published_date": "2026-12-02"
+    },
+    {
+      "arxiv_id": "2612.04359v1",
+      "title": "WAMderer: Spatially Grounded World-Action Model for Coherent Traversals",
+      "categories": [
         "cs.CV"
       ],
-      "summary": "Presents exact gradient reconstruction for hybrid multi-bounce radiance caching across real-time neural viewport delegates.",
+      "summary": "Imagining traversals from sparse egocentric observations and a goal image requires predicting where to move and what to see. Yet joint generation can produce camera trajectories that disagree with viewpoint changes in the video. We introduce WAMderer, a spatially grounded world-action generation fra...",
       "authors": [
-        "V. Chen",
-        "K. Sunder",
-        "A. Mercier"
+        "Siyoon Jin",
+        "Dahyun Chung",
+        "Deokhwa Kim",
+        "Kwonyoung Kim"
       ],
-      "url": "https://arxiv.org/abs/2502.14890",
-      "published_date": "2026-02-18"
+      "url": "https://arxiv.org/abs/2612.04359v1",
+      "published_date": "2026-12-02"
     },
     {
-      "arxiv_id": "2502.09102",
-      "title": "Sparse Kernel Voxelization for OpenVDB Hierarchies",
+      "arxiv_id": "2612.04357v1",
+      "title": "Grounded Policy Learning for Computer Use Agents",
       "categories": [
-        "cs.GR",
-        "cs.DC"
+        "cs.AI",
+        "cs.CL",
+        "cs.CV"
       ],
-      "summary": "Accelerates hierarchical level-set sparse grid conversions by 4.2x utilizing direct unified memory addressing on Hopper architectures.",
+      "summary": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for the task at hand but not grounded in the given screen. We attribute...",
       "authors": [
-        "E. Rostova",
-        "L. Thorne"
+        "Hyunseo Yang",
+        "Byungwoo Jeon",
+        "Jinheon Baek",
+        "Jinwoo Shin"
       ],
-      "url": "https://arxiv.org/abs/2502.09102",
-      "published_date": "2026-02-15"
+      "url": "https://arxiv.org/abs/2612.04357v1",
+      "published_date": "2026-12-02"
     },
     {
-      "arxiv_id": "2501.19230",
-      "title": "Deterministic MaterialX Shader Translation in WebGPU",
+      "arxiv_id": "2612.04356v1",
+      "title": "LoP3R: Long Sequence Panoramic 3D Reconstruction",
       "categories": [
-        "cs.GR"
+        "cs.CV"
       ],
-      "summary": "A zero-runtime WebAssembly transpiler for MaterialX standard node graphs targeting WGSL rasterization pipelines.",
+      "summary": "Panoramic cameras capture the full $360^\\circ$ surroundings in a single shot, allowing large environments to be scanned efficiently as long panoramic sequences. Existing methods reconstruct such sequences by projecting each panorama into perspective views and processing them in short chunks with fee...",
       "authors": [
-        "M. Tanaka",
-        "J. Doe"
+        "Mungyeom Kim",
+        "Jahyeok Koo",
+        "Jongmin Lee",
+        "Honggyu An"
       ],
-      "url": "https://arxiv.org/abs/2501.19230",
-      "published_date": "2026-01-28"
+      "url": "https://arxiv.org/abs/2612.04356v1",
+      "published_date": "2026-12-02"
+    },
+    {
+      "arxiv_id": "2612.04354v1",
+      "title": "Rover: Interaction-Preserving Video Reshooting",
+      "categories": [
+        "cs.CV"
+      ],
+      "summary": "Extending video reshooting from general scenes to object interactions requires preserving contact, motion, and object state across viewpoints. However, existing synchronized multi-view datasets offer limited coverage of interaction dynamics under diverse camera trajectories. We present Rover for int...",
+      "authors": [
+        "Chaoyue Song",
+        "Tianshi Cao",
+        "Kangxue Yin",
+        "Shengyu Huang"
+      ],
+      "url": "https://arxiv.org/abs/2612.04354v1",
+      "published_date": "2026-12-02"
     }
   ]
 }

@@ -23,7 +23,7 @@ An automated, schema-validated intelligence ingestion engine tracking 3D platfor
 
 > **Dispatch ID**: `SKY-TIB-2026-08-23-0942Z`  
 > **Sector**: `3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES`  
-> **Generated Timestamp**: `2026-12-02 12:17 UTC`  
+> **Generated Timestamp**: `2026-12-03 16:20 UTC`  
 > **Validation Status**: `Active / Nominal Baseline`
 
 ---
@@ -100,22 +100,34 @@ MoonRay ASWF v1.0 MaterialX deployment integrates with ERC-721/ERC-6551 3D asset
 ## 5. Academic Research & Open Lineages
 
 
-### 📄 Continuous Normalization in Neural Radiance Relighting
-* **arXiv ID**: [`2502.14890`](https://arxiv.org/abs/2502.14890) | **Categories**: `cs.GR, cs.CV`
-* **Authors**: V. Chen, K. Sunder, A. Mercier
-* **Abstract**: Presents exact gradient reconstruction for hybrid multi-bounce radiance caching across real-time neural viewport delegates.
+### 📄 EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying
+* **arXiv ID**: [`2612.04361v1`](https://arxiv.org/abs/2612.04361v1) | **Categories**: `cs.RO, cs.CV, cs.LG`
+* **Authors**: Qixin Xiao, Zhengjie Xu, Ye Li, Haochen Liu
+* **Abstract**: Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support. Existing methods typically rely on external tracking or prescribed motion guidance. We propose EgoCo, a hierarchical framework that organizes navigation...
 
 
-### 📄 Sparse Kernel Voxelization for OpenVDB Hierarchies
-* **arXiv ID**: [`2502.09102`](https://arxiv.org/abs/2502.09102) | **Categories**: `cs.GR, cs.DC`
-* **Authors**: E. Rostova, L. Thorne
-* **Abstract**: Accelerates hierarchical level-set sparse grid conversions by 4.2x utilizing direct unified memory addressing on Hopper architectures.
+### 📄 WAMderer: Spatially Grounded World-Action Model for Coherent Traversals
+* **arXiv ID**: [`2612.04359v1`](https://arxiv.org/abs/2612.04359v1) | **Categories**: `cs.CV`
+* **Authors**: Siyoon Jin, Dahyun Chung, Deokhwa Kim, Kwonyoung Kim
+* **Abstract**: Imagining traversals from sparse egocentric observations and a goal image requires predicting where to move and what to see. Yet joint generation can produce camera trajectories that disagree with viewpoint changes in the video. We introduce WAMderer, a spatially grounded world-action generation fra...
 
 
-### 📄 Deterministic MaterialX Shader Translation in WebGPU
-* **arXiv ID**: [`2501.19230`](https://arxiv.org/abs/2501.19230) | **Categories**: `cs.GR`
-* **Authors**: M. Tanaka, J. Doe
-* **Abstract**: A zero-runtime WebAssembly transpiler for MaterialX standard node graphs targeting WGSL rasterization pipelines.
+### 📄 Grounded Policy Learning for Computer Use Agents
+* **arXiv ID**: [`2612.04357v1`](https://arxiv.org/abs/2612.04357v1) | **Categories**: `cs.AI, cs.CL, cs.CV`
+* **Authors**: Hyunseo Yang, Byungwoo Jeon, Jinheon Baek, Jinwoo Shin
+* **Abstract**: Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for the task at hand but not grounded in the given screen. We attribute...
+
+
+### 📄 LoP3R: Long Sequence Panoramic 3D Reconstruction
+* **arXiv ID**: [`2612.04356v1`](https://arxiv.org/abs/2612.04356v1) | **Categories**: `cs.CV`
+* **Authors**: Mungyeom Kim, Jahyeok Koo, Jongmin Lee, Honggyu An
+* **Abstract**: Panoramic cameras capture the full $360^\circ$ surroundings in a single shot, allowing large environments to be scanned efficiently as long panoramic sequences. Existing methods reconstruct such sequences by projecting each panorama into perspective views and processing them in short chunks with fee...
+
+
+### 📄 Rover: Interaction-Preserving Video Reshooting
+* **arXiv ID**: [`2612.04354v1`](https://arxiv.org/abs/2612.04354v1) | **Categories**: `cs.CV`
+* **Authors**: Chaoyue Song, Tianshi Cao, Kangxue Yin, Shengyu Huang
+* **Abstract**: Extending video reshooting from general scenes to object interactions requires preserving contact, motion, and object state across viewpoints. However, existing synchronized multi-view datasets offer limited coverage of interaction dynamics under diverse camera trajectories. We present Rover for int...
 
 
 
