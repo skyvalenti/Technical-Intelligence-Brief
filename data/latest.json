@@ -3,7 +3,7 @@
   "cadence": "Daily Intelligence Run (3x UTC)",
   "status": "Active / Nominal Baseline",
   "sector": "3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES",
-  "generated_at": "2026-12-03 16:20 UTC",
+  "generated_at": "2026-12-04 10:56 UTC",
   "metrics": {
     "sev_1": {
       "level": "SEV-1: NOMINAL",
@@ -229,88 +229,87 @@
   ],
   "arxiv_research": [
     {
-      "arxiv_id": "2612.04361v1",
-      "title": "EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying",
+      "arxiv_id": "2612.06322v1",
+      "title": "Agentic Geometric Perception",
       "categories": [
-        "cs.RO",
         "cs.CV",
-        "cs.LG"
+        "cs.AI"
       ],
-      "summary": "Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support. Existing methods typically rely on external tracking or prescribed motion guidance. We propose EgoCo, a hierarchical framework that organizes navigation...",
+      "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observ...",
       "authors": [
-        "Qixin Xiao",
-        "Zhengjie Xu",
-        "Ye Li",
-        "Haochen Liu"
+        "Seokju Cho",
+        "Chan Hee Song",
+        "Abhishek Badki",
+        "Hang Su"
       ],
-      "url": "https://arxiv.org/abs/2612.04361v1",
-      "published_date": "2026-12-02"
+      "url": "https://arxiv.org/abs/2612.06322v1",
+      "published_date": "2026-12-03"
     },
     {
-      "arxiv_id": "2612.04359v1",
-      "title": "WAMderer: Spatially Grounded World-Action Model for Coherent Traversals",
+      "arxiv_id": "2612.06320v1",
+      "title": "EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture",
       "categories": [
         "cs.CV"
       ],
-      "summary": "Imagining traversals from sparse egocentric observations and a goal image requires predicting where to move and what to see. Yet joint generation can produce camera trajectories that disagree with viewpoint changes in the video. We introduce WAMderer, a spatially grounded world-action generation fra...",
+      "summary": "Egocentric 3D human motion capture is a fundamental and challenging problem. While RGB-based methods achieve high accuracy under favorable conditions, they degrade during fast movements, low-light conditions and severe occlusions. Alternative visual sensors like event cameras offer high temporal res...",
       "authors": [
-        "Siyoon Jin",
-        "Dahyun Chung",
-        "Deokhwa Kim",
-        "Kwonyoung Kim"
+        "Wataru Ikeda",
+        "Ryosuke Hori",
+        "Mariko Isogawa",
+        "Vladislav Golyanik"
       ],
-      "url": "https://arxiv.org/abs/2612.04359v1",
-      "published_date": "2026-12-02"
+      "url": "https://arxiv.org/abs/2612.06320v1",
+      "published_date": "2026-12-03"
     },
     {
-      "arxiv_id": "2612.04357v1",
-      "title": "Grounded Policy Learning for Computer Use Agents",
+      "arxiv_id": "2612.06318v1",
+      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
       "categories": [
-        "cs.AI",
-        "cs.CL",
-        "cs.CV"
+        "cs.CV",
+        "cs.AI"
       ],
-      "summary": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for the task at hand but not grounded in the given screen. We attribute...",
+      "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level...",
       "authors": [
-        "Hyunseo Yang",
-        "Byungwoo Jeon",
-        "Jinheon Baek",
-        "Jinwoo Shin"
+        "Mian-Heng Shan",
+        "Cheng-De Fan",
+        "Cheng-Yu Yang",
+        "Cheng-Kuan Lin"
       ],
-      "url": "https://arxiv.org/abs/2612.04357v1",
-      "published_date": "2026-12-02"
+      "url": "https://arxiv.org/abs/2612.06318v1",
+      "published_date": "2026-12-03"
     },
     {
-      "arxiv_id": "2612.04356v1",
-      "title": "LoP3R: Long Sequence Panoramic 3D Reconstruction",
+      "arxiv_id": "2612.06316v1",
+      "title": "LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers",
       "categories": [
-        "cs.CV"
+        "cs.CV",
+        "cs.RO"
       ],
-      "summary": "Panoramic cameras capture the full $360^\\circ$ surroundings in a single shot, allowing large environments to be scanned efficiently as long panoramic sequences. Existing methods reconstruct such sequences by projecting each panorama into perspective views and processing them in short chunks with fee...",
+      "summary": "End-to-end autonomous driving increasingly relies on Transformer architectures, yet their growing parameter count and inference cost remain major obstacles to real-time deployment. We investigate whether looped Transformers, which reuse a small set of blocks across computation steps, can reduce mode...",
       "authors": [
-        "Mungyeom Kim",
-        "Jahyeok Koo",
-        "Jongmin Lee",
-        "Honggyu An"
+        "Haodi Weng",
+        "Bohan Li",
+        "Tong Zhao",
+        "Dongcheng Luo"
       ],
-      "url": "https://arxiv.org/abs/2612.04356v1",
-      "published_date": "2026-12-02"
+      "url": "https://arxiv.org/abs/2612.06316v1",
+      "published_date": "2026-12-03"
     },
     {
-      "arxiv_id": "2612.04354v1",
-      "title": "Rover: Interaction-Preserving Video Reshooting",
+      "arxiv_id": "2612.06315v1",
+      "title": "ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation",
       "categories": [
         "cs.CV"
       ],
-      "summary": "Extending video reshooting from general scenes to object interactions requires preserving contact, motion, and object state across viewpoints. However, existing synchronized multi-view datasets offer limited coverage of interaction dynamics under diverse camera trajectories. We present Rover for int...",
+      "summary": "Training models to interpret Earth observation (EO) imagery requires diverse images paired with reliable annotations, motivating controllable synthesis as a scalable source of supervision. Useful synthetic EO scenes require radiometric realism, accurate semantic layouts, and long-range spatial conte...",
       "authors": [
-        "Chaoyue Song",
-        "Tianshi Cao",
-        "Kangxue Yin",
-        "Shengyu Huang"
+        "Ziqi Ye",
+        "Zepeng Xin",
+        "Zhen Zou",
+        "Danfeng Li"
       ],
-      "url": "https://arxiv.org/abs/2612.04354v1",
-      "published_date": "2026-12-02"
+      "url": "https://arxiv.org/abs/2612.06315v1",
+      "published_date": "2026-12-03"
     }
   ]
 }

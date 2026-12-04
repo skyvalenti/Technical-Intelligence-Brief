@@ -23,7 +23,7 @@ An automated, schema-validated intelligence ingestion engine tracking 3D platfor
 
 > **Dispatch ID**: `SKY-TIB-2026-08-23-0942Z`  
 > **Sector**: `3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES`  
-> **Generated Timestamp**: `2026-12-03 16:20 UTC`  
+> **Generated Timestamp**: `2026-12-04 10:56 UTC`  
 > **Validation Status**: `Active / Nominal Baseline`
 
 ---
@@ -100,34 +100,34 @@ MoonRay ASWF v1.0 MaterialX deployment integrates with ERC-721/ERC-6551 3D asset
 ## 5. Academic Research & Open Lineages
 
 
-### 📄 EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying
-* **arXiv ID**: [`2612.04361v1`](https://arxiv.org/abs/2612.04361v1) | **Categories**: `cs.RO, cs.CV, cs.LG`
-* **Authors**: Qixin Xiao, Zhengjie Xu, Ye Li, Haochen Liu
-* **Abstract**: Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support. Existing methods typically rely on external tracking or prescribed motion guidance. We propose EgoCo, a hierarchical framework that organizes navigation...
+### 📄 Agentic Geometric Perception
+* **arXiv ID**: [`2612.06322v1`](https://arxiv.org/abs/2612.06322v1) | **Categories**: `cs.CV, cs.AI`
+* **Authors**: Seokju Cho, Chan Hee Song, Abhishek Badki, Hang Su
+* **Abstract**: AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observ...
 
 
-### 📄 WAMderer: Spatially Grounded World-Action Model for Coherent Traversals
-* **arXiv ID**: [`2612.04359v1`](https://arxiv.org/abs/2612.04359v1) | **Categories**: `cs.CV`
-* **Authors**: Siyoon Jin, Dahyun Chung, Deokhwa Kim, Kwonyoung Kim
-* **Abstract**: Imagining traversals from sparse egocentric observations and a goal image requires predicting where to move and what to see. Yet joint generation can produce camera trajectories that disagree with viewpoint changes in the video. We introduce WAMderer, a spatially grounded world-action generation fra...
+### 📄 EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture
+* **arXiv ID**: [`2612.06320v1`](https://arxiv.org/abs/2612.06320v1) | **Categories**: `cs.CV`
+* **Authors**: Wataru Ikeda, Ryosuke Hori, Mariko Isogawa, Vladislav Golyanik
+* **Abstract**: Egocentric 3D human motion capture is a fundamental and challenging problem. While RGB-based methods achieve high accuracy under favorable conditions, they degrade during fast movements, low-light conditions and severe occlusions. Alternative visual sensors like event cameras offer high temporal res...
 
 
-### 📄 Grounded Policy Learning for Computer Use Agents
-* **arXiv ID**: [`2612.04357v1`](https://arxiv.org/abs/2612.04357v1) | **Categories**: `cs.AI, cs.CL, cs.CV`
-* **Authors**: Hyunseo Yang, Byungwoo Jeon, Jinheon Baek, Jinwoo Shin
-* **Abstract**: Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for the task at hand but not grounded in the given screen. We attribute...
+### 📄 LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration
+* **arXiv ID**: [`2612.06318v1`](https://arxiv.org/abs/2612.06318v1) | **Categories**: `cs.CV, cs.AI`
+* **Authors**: Mian-Heng Shan, Cheng-De Fan, Cheng-Yu Yang, Cheng-Kuan Lin
+* **Abstract**: Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level...
 
 
-### 📄 LoP3R: Long Sequence Panoramic 3D Reconstruction
-* **arXiv ID**: [`2612.04356v1`](https://arxiv.org/abs/2612.04356v1) | **Categories**: `cs.CV`
-* **Authors**: Mungyeom Kim, Jahyeok Koo, Jongmin Lee, Honggyu An
-* **Abstract**: Panoramic cameras capture the full $360^\circ$ surroundings in a single shot, allowing large environments to be scanned efficiently as long panoramic sequences. Existing methods reconstruct such sequences by projecting each panorama into perspective views and processing them in short chunks with fee...
+### 📄 LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers
+* **arXiv ID**: [`2612.06316v1`](https://arxiv.org/abs/2612.06316v1) | **Categories**: `cs.CV, cs.RO`
+* **Authors**: Haodi Weng, Bohan Li, Tong Zhao, Dongcheng Luo
+* **Abstract**: End-to-end autonomous driving increasingly relies on Transformer architectures, yet their growing parameter count and inference cost remain major obstacles to real-time deployment. We investigate whether looped Transformers, which reuse a small set of blocks across computation steps, can reduce mode...
 
 
-### 📄 Rover: Interaction-Preserving Video Reshooting
-* **arXiv ID**: [`2612.04354v1`](https://arxiv.org/abs/2612.04354v1) | **Categories**: `cs.CV`
-* **Authors**: Chaoyue Song, Tianshi Cao, Kangxue Yin, Shengyu Huang
-* **Abstract**: Extending video reshooting from general scenes to object interactions requires preserving contact, motion, and object state across viewpoints. However, existing synchronized multi-view datasets offer limited coverage of interaction dynamics under diverse camera trajectories. We present Rover for int...
+### 📄 ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation
+* **arXiv ID**: [`2612.06315v1`](https://arxiv.org/abs/2612.06315v1) | **Categories**: `cs.CV`
+* **Authors**: Ziqi Ye, Zepeng Xin, Zhen Zou, Danfeng Li
+* **Abstract**: Training models to interpret Earth observation (EO) imagery requires diverse images paired with reliable annotations, motivating controllable synthesis as a scalable source of supervision. Useful synthetic EO scenes require radiometric realism, accurate semantic layouts, and long-range spatial conte...
 
 
 
