@@ -23,7 +23,7 @@ An automated, schema-validated intelligence ingestion engine tracking 3D platfor
 
 > **Dispatch ID**: `SKY-TIB-2026-08-23-0942Z`  
 > **Sector**: `3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES`  
-> **Generated Timestamp**: `2026-12-06 15:20 UTC`  
+> **Generated Timestamp**: `2026-12-07 03:03 UTC`  
 > **Validation Status**: `Active / Nominal Baseline`
 
 ---
@@ -100,34 +100,34 @@ MoonRay ASWF v1.0 MaterialX deployment integrates with ERC-721/ERC-6551 3D asset
 ## 5. Academic Research & Open Lineages
 
 
-### 📄 Agentic Geometric Perception
-* **arXiv ID**: [`2612.06322v1`](https://arxiv.org/abs/2612.06322v1) | **Categories**: `cs.CV, cs.AI`
-* **Authors**: Seokju Cho, Chan Hee Song, Abhishek Badki, Hang Su
-* **Abstract**: AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observ...
+### 📄 DYNAMITE: An Audio-Driven Talking Head Dataset with Natural Head Pose and Gaze
+* **arXiv ID**: [`2612.07516v1`](https://arxiv.org/abs/2612.07516v1) | **Categories**: `cs.CV`
+* **Authors**: Xiangwei Shi, Jan van Gemert
+* **Abstract**: Audio-driven talking head generation has achieved strong lip synchronization and visual fidelity, yet generated faces often lack the spontaneous head pose and gaze behavior observed in natural conversation. While recent studio datasets offer rich geometric supervision, they commonly rely on script-r...
 
 
-### 📄 EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture
-* **arXiv ID**: [`2612.06320v1`](https://arxiv.org/abs/2612.06320v1) | **Categories**: `cs.CV`
-* **Authors**: Wataru Ikeda, Ryosuke Hori, Mariko Isogawa, Vladislav Golyanik
-* **Abstract**: Egocentric 3D human motion capture is a fundamental and challenging problem. While RGB-based methods achieve high accuracy under favorable conditions, they degrade during fast movements, low-light conditions and severe occlusions. Alternative visual sensors like event cameras offer high temporal res...
+### 📄 Vision2Radio: Generalizable Radio Propagation Prediction from Multi-View Images
+* **arXiv ID**: [`2612.07512v1`](https://arxiv.org/abs/2612.07512v1) | **Categories**: `cs.CV, cs.LG, cs.NI`
+* **Authors**: Chaozheng Wen, Chenghong Bian, Hongze Chen, Yumeng Zhang
+* **Abstract**: Predicting radio propagation in a new indoor environment typically requires extensive RF measurements or a detailed scene model with electromagnetic material properties. Multi-view photographs are more accessible, but provide only an approximate description of the geometry and do not fully specify h...
 
 
-### 📄 LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration
-* **arXiv ID**: [`2612.06318v1`](https://arxiv.org/abs/2612.06318v1) | **Categories**: `cs.CV, cs.AI`
-* **Authors**: Mian-Heng Shan, Cheng-De Fan, Cheng-Yu Yang, Cheng-Kuan Lin
-* **Abstract**: Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level...
+### 📄 SpatialMem: Object-Level 3D Memory Boosts Spatial Understanding from Monocular Videos
+* **arXiv ID**: [`2612.07511v1`](https://arxiv.org/abs/2612.07511v1) | **Categories**: `cs.CV`
+* **Authors**: You Li, Kaiwen Duan, Lingxi Xie, Pengfei Chen
+* **Abstract**: Monocular reconstruction can fuse adjacent objects into one 3D candidate or fragment a single object into several candidates. We introduce SpatialMem, which uses cross-view visual evidence to resolve these identity errors and organize objects and their geometric support into a reusable 3D memory. Cr...
 
 
-### 📄 LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers
-* **arXiv ID**: [`2612.06316v1`](https://arxiv.org/abs/2612.06316v1) | **Categories**: `cs.CV, cs.RO`
-* **Authors**: Haodi Weng, Bohan Li, Tong Zhao, Dongcheng Luo
-* **Abstract**: End-to-end autonomous driving increasingly relies on Transformer architectures, yet their growing parameter count and inference cost remain major obstacles to real-time deployment. We investigate whether looped Transformers, which reuse a small set of blocks across computation steps, can reduce mode...
+### 📄 Fine-Grained Detection of Apparel Components and Accessories for Intelligent Digital Fashion Systems
+* **arXiv ID**: [`2612.07487v1`](https://arxiv.org/abs/2612.07487v1) | **Categories**: `cs.CV, cs.ET`
+* **Authors**: Ngoc Hong Tran, Minh-Khang Luu, Ngoc-Son Le, Thuy-Hang T. Le
+* **Abstract**: This study proposes a deep learning approach for fine-grained apparel and accessory detection to support digital fashion design processes. We investigate and compare two models, YOLOv8 and RT-DETR, to detect multiple categories of clothing parts and wearable items, including shirts, pants, hats, gla...
 
 
-### 📄 ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation
-* **arXiv ID**: [`2612.06315v1`](https://arxiv.org/abs/2612.06315v1) | **Categories**: `cs.CV`
-* **Authors**: Ziqi Ye, Zepeng Xin, Zhen Zou, Danfeng Li
-* **Abstract**: Training models to interpret Earth observation (EO) imagery requires diverse images paired with reliable annotations, motivating controllable synthesis as a scalable source of supervision. Useful synthetic EO scenes require radiometric realism, accurate semantic layouts, and long-range spatial conte...
+### 📄 Crossover Sketching: Creating Child Sketches from the Strokes of Their Parents
+* **arXiv ID**: [`2612.07484v1`](https://arxiv.org/abs/2612.07484v1) | **Categories**: `cs.CV`
+* **Authors**: Arkaprabha Basu, Chaitat Utintu, Yi-Zhe Song
+* **Abstract**: Strokes do not care which object they belong to: bent a little, the strokes of a fish's fin become the antlers of a deer, and a dog's ears become its ears. Can a new object then be built entirely from strokes we already have? We introduce crossover sketching: given two or more parent sketches and a ...
 
 
 
