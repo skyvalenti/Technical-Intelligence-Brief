@@ -23,7 +23,7 @@ An automated, schema-validated intelligence ingestion engine tracking 3D platfor
 
 > **Dispatch ID**: `SKY-TIB-2026-08-23-0942Z`  
 > **Sector**: `3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES`  
-> **Generated Timestamp**: `2026-12-07 03:03 UTC`  
+> **Generated Timestamp**: `2026-12-07 18:40 UTC`  
 > **Validation Status**: `Active / Nominal Baseline`
 
 ---
@@ -100,34 +100,34 @@ MoonRay ASWF v1.0 MaterialX deployment integrates with ERC-721/ERC-6551 3D asset
 ## 5. Academic Research & Open Lineages
 
 
-### 📄 DYNAMITE: An Audio-Driven Talking Head Dataset with Natural Head Pose and Gaze
-* **arXiv ID**: [`2612.07516v1`](https://arxiv.org/abs/2612.07516v1) | **Categories**: `cs.CV`
-* **Authors**: Xiangwei Shi, Jan van Gemert
-* **Abstract**: Audio-driven talking head generation has achieved strong lip synchronization and visual fidelity, yet generated faces often lack the spontaneous head pose and gaze behavior observed in natural conversation. While recent studio datasets offer rich geometric supervision, they commonly rely on script-r...
+### 📄 StereoViT: Stereo Vision Transformer for Robust Robot Manipulation
+* **arXiv ID**: [`2612.07985v1`](https://arxiv.org/abs/2612.07985v1) | **Categories**: `cs.CV`
+* **Authors**: Dingxi Zhang, Alexey Gavryushin, Bernt Schiele, Marc Pollefeys
+* **Abstract**: Stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular RGB. Yet unlike monocular vision, stereo lacks a widely adopted feature backbone for robot learning: leading stereo models rely on cost volumes, fea...
 
 
-### 📄 Vision2Radio: Generalizable Radio Propagation Prediction from Multi-View Images
-* **arXiv ID**: [`2612.07512v1`](https://arxiv.org/abs/2612.07512v1) | **Categories**: `cs.CV, cs.LG, cs.NI`
-* **Authors**: Chaozheng Wen, Chenghong Bian, Hongze Chen, Yumeng Zhang
-* **Abstract**: Predicting radio propagation in a new indoor environment typically requires extensive RF measurements or a detailed scene model with electromagnetic material properties. Multi-view photographs are more accessible, but provide only an approximate description of the geometry and do not fully specify h...
+### 📄 Predicting Final Model Behavior with Function Coordinates is Feasible
+* **arXiv ID**: [`2612.07984v1`](https://arxiv.org/abs/2612.07984v1) | **Categories**: `cs.LG, cs.CV`
+* **Authors**: George Stoica, Yashas Samaga, Ali Farhadi, Ranjay Krishna
+* **Abstract**: Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these metrics provide an incomplete picture of how a model will behave on individual exampl...
 
 
-### 📄 SpatialMem: Object-Level 3D Memory Boosts Spatial Understanding from Monocular Videos
-* **arXiv ID**: [`2612.07511v1`](https://arxiv.org/abs/2612.07511v1) | **Categories**: `cs.CV`
-* **Authors**: You Li, Kaiwen Duan, Lingxi Xie, Pengfei Chen
-* **Abstract**: Monocular reconstruction can fuse adjacent objects into one 3D candidate or fragment a single object into several candidates. We introduce SpatialMem, which uses cross-view visual evidence to resolve these identity errors and organize objects and their geometric support into a reusable 3D memory. Cr...
+### 📄 ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction
+* **arXiv ID**: [`2612.07983v1`](https://arxiv.org/abs/2612.07983v1) | **Categories**: `cs.CV, cs.GR`
+* **Authors**: Jaehyeok Kim, Dan Xu
+* **Abstract**: Single-image amodal scene reconstruction requires complete object shapes that remain faithful to the observation and compatible with their surroundings. Independently generated shapes can exhibit geometric incompatibilities that pose and scale alignment alone cannot resolve, while monocular estimate...
 
 
-### 📄 Fine-Grained Detection of Apparel Components and Accessories for Intelligent Digital Fashion Systems
-* **arXiv ID**: [`2612.07487v1`](https://arxiv.org/abs/2612.07487v1) | **Categories**: `cs.CV, cs.ET`
-* **Authors**: Ngoc Hong Tran, Minh-Khang Luu, Ngoc-Son Le, Thuy-Hang T. Le
-* **Abstract**: This study proposes a deep learning approach for fine-grained apparel and accessory detection to support digital fashion design processes. We investigate and compare two models, YOLOv8 and RT-DETR, to detect multiple categories of clothing parts and wearable items, including shirts, pants, hats, gla...
+### 📄 PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding
+* **arXiv ID**: [`2612.07981v1`](https://arxiv.org/abs/2612.07981v1) | **Categories**: `cs.CV`
+* **Authors**: Qiushi Lyu, Qianlan Yang, Ziqi Pang, Dongxu Li
+* **Abstract**: Streaming long-video understanding is a realistic setting for always-on video assistants, where visual input arrives continuously and users may ask questions at arbitrary times. We study streaming long-video question understanding (QA) under a unified temporal formulation in which multiple questions...
 
 
-### 📄 Crossover Sketching: Creating Child Sketches from the Strokes of Their Parents
-* **arXiv ID**: [`2612.07484v1`](https://arxiv.org/abs/2612.07484v1) | **Categories**: `cs.CV`
-* **Authors**: Arkaprabha Basu, Chaitat Utintu, Yi-Zhe Song
-* **Abstract**: Strokes do not care which object they belong to: bent a little, the strokes of a fish's fin become the antlers of a deer, and a dog's ears become its ears. Can a new object then be built entirely from strokes we already have? We introduce crossover sketching: given two or more parent sketches and a ...
+### 📄 Re-Aim: Correcting Trajectory Drift in Frozen Video World Models
+* **arXiv ID**: [`2612.07976v1`](https://arxiv.org/abs/2612.07976v1) | **Categories**: `cs.CV`
+* **Authors**: Alican Karaomer, Yordanka Velikova, Liming Kuang, Luca Collorone
+* **Abstract**: Camera-controlled video world models enable long-horizon scene exploration, yet their realized camera trajectories can drift substantially from the commanded ones. Standard trajectory alignment can obscure this drift, masking 75 to 95 percent of the position error across six released models. We intr...
 
 
 
