@@ -23,7 +23,7 @@ An automated, schema-validated intelligence ingestion engine tracking 3D platfor
 
 > **Dispatch ID**: `SKY-TIB-2026-08-23-0942Z`  
 > **Sector**: `3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES`  
-> **Generated Timestamp**: `2026-12-07 18:59 UTC`  
+> **Generated Timestamp**: `2026-12-08 07:26 UTC`  
 > **Validation Status**: `Active / Nominal Baseline`
 
 ---
@@ -100,34 +100,34 @@ MoonRay ASWF v1.0 MaterialX deployment integrates with ERC-721/ERC-6551 3D asset
 ## 5. Academic Research & Open Lineages
 
 
-### 📄 StereoViT: Stereo Vision Transformer for Robust Robot Manipulation
-* **arXiv ID**: [`2612.07985v1`](https://arxiv.org/abs/2612.07985v1) | **Categories**: `cs.CV`
-* **Authors**: Dingxi Zhang, Alexey Gavryushin, Bernt Schiele, Marc Pollefeys
-* **Abstract**: Stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular RGB. Yet unlike monocular vision, stereo lacks a widely adopted feature backbone for robot learning: leading stereo models rely on cost volumes, fea...
+### 📄 Video Forensic Self-Descriptions: Leveraging Temporally Distributed Forensic Microstructures for Zero-Shot Detection of AI-Generated Videos
+* **arXiv ID**: [`2612.11557v1`](https://arxiv.org/abs/2612.11557v1) | **Categories**: `cs.CV`
+* **Authors**: Aref Azizpour, Tai D. Nguyen, Matthew C. Stamm
+* **Abstract**: AI-generated videos are becoming increasingly realistic, yet most detection methods focus on spatial artifacts within individual frames and require synthetic training data from known generators, causing them to fail on unseen generators. We identify two previously unexplored temporally distributed f...
 
 
-### 📄 Predicting Final Model Behavior with Function Coordinates is Feasible
-* **arXiv ID**: [`2612.07984v1`](https://arxiv.org/abs/2612.07984v1) | **Categories**: `cs.LG, cs.CV`
-* **Authors**: George Stoica, Yashas Samaga, Ali Farhadi, Ranjay Krishna
-* **Abstract**: Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these metrics provide an incomplete picture of how a model will behave on individual exampl...
+### 📄 TEMPURA: TEMPoral Understanding via Rerouting of Activations to Deeper Layers in Video MLLMs
+* **arXiv ID**: [`2612.11552v1`](https://arxiv.org/abs/2612.11552v1) | **Categories**: `cs.CV`
+* **Authors**: Keanu Nichols, Dahye Kim, Zhuoqi Chen, Bryan A. Plummer
+* **Abstract**: We study how temporal information is represented and flows through Video-MLLMs to explain their poor fine-grained temporal reasoning. Interpretability-based linear probing reveals that, across MLLMs, intermediate visual-encoder layers are temporally rich, but this signal dilutes toward the final lay...
 
 
-### 📄 ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction
-* **arXiv ID**: [`2612.07983v1`](https://arxiv.org/abs/2612.07983v1) | **Categories**: `cs.CV, cs.GR`
-* **Authors**: Jaehyeok Kim, Dan Xu
-* **Abstract**: Single-image amodal scene reconstruction requires complete object shapes that remain faithful to the observation and compatible with their surroundings. Independently generated shapes can exhibit geometric incompatibilities that pose and scale alignment alone cannot resolve, while monocular estimate...
+### 📄 Surface-Structured Deformation Graphs for Dynamic 3D Gaussian Splatting in Colonoscopy
+* **arXiv ID**: [`2612.11546v1`](https://arxiv.org/abs/2612.11546v1) | **Categories**: `cs.CV, cs.RO`
+* **Authors**: Van Bang Nguyen, Duc Manh Do, Xiem HoangVan, Thanh Nguyen Canh
+* **Abstract**: Dynamic three-dimensional (3D) reconstruction from colonoscopy video can support mucosal coverage assessment, retrospective review, and navigation. This is difficult because the wall deforms and folds within a narrow lumen. Existing dynamic 3D Gaussian Splatting methods predict deformation per Gauss...
 
 
-### 📄 PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding
-* **arXiv ID**: [`2612.07981v1`](https://arxiv.org/abs/2612.07981v1) | **Categories**: `cs.CV`
-* **Authors**: Qiushi Lyu, Qianlan Yang, Ziqi Pang, Dongxu Li
-* **Abstract**: Streaming long-video understanding is a realistic setting for always-on video assistants, where visual input arrives continuously and users may ask questions at arbitrary times. We study streaming long-video question understanding (QA) under a unified temporal formulation in which multiple questions...
+### 📄 SpyCraft: Learning Image Retouching Agents through Asymmetric-Information Self-Play
+* **arXiv ID**: [`2612.11545v1`](https://arxiv.org/abs/2612.11545v1) | **Categories**: `cs.CV`
+* **Authors**: Yujiang Pu, Zhixin Shu, Jing Shi, Gang Wu
+* **Abstract**: Image retouching agents edit photographs through executable operations in professional software, yet improving their policies remains challenging without expert demonstrations or reference edits. Self-play offers a promising way for agents to improve through competition without such supervision, yet...
 
 
-### 📄 Re-Aim: Correcting Trajectory Drift in Frozen Video World Models
-* **arXiv ID**: [`2612.07976v1`](https://arxiv.org/abs/2612.07976v1) | **Categories**: `cs.CV`
-* **Authors**: Alican Karaomer, Yordanka Velikova, Liming Kuang, Luca Collorone
-* **Abstract**: Camera-controlled video world models enable long-horizon scene exploration, yet their realized camera trajectories can drift substantially from the commanded ones. Standard trajectory alignment can obscure this drift, masking 75 to 95 percent of the position error across six released models. We intr...
+### 📄 Learning from Relative Difficulty: Reducing the Sample-Noise Confound in Diffusion Models
+* **arXiv ID**: [`2612.11542v1`](https://arxiv.org/abs/2612.11542v1) | **Categories**: `cs.CV, cs.LG`
+* **Authors**: Aryan Das, Surjo Dey, Koushik Biswas, Shubham Kumar Nigam
+* **Abstract**: Diffusion and flow matching models are trained using an absolute objective, where each sample's prediction is compared with its own regression target and the batch loss is the average of these errors. However, this objective does not capture how difficult one sample is relative to another. In diffus...
 
 
 
