@@ -23,7 +23,7 @@ An automated, schema-validated intelligence ingestion engine tracking 3D platfor
 
 > **Dispatch ID**: `SKY-TIB-2026-08-23-0942Z`  
 > **Sector**: `3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES`  
-> **Generated Timestamp**: `2026-12-09 00:33 UTC`  
+> **Generated Timestamp**: `2026-12-09 20:06 UTC`  
 > **Validation Status**: `Active / Nominal Baseline`
 
 ---
@@ -100,34 +100,34 @@ MoonRay ASWF v1.0 MaterialX deployment integrates with ERC-721/ERC-6551 3D asset
 ## 5. Academic Research & Open Lineages
 
 
-### 📄 EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders
-* **arXiv ID**: [`2612.11716v1`](https://arxiv.org/abs/2612.11716v1) | **Categories**: `cs.CV, cs.AI, cs.LG`
-* **Authors**: Ananta R. Bhattarai, Helge Rhodin, Vladislav Golyanik, Kaede Shiohara
-* **Abstract**: Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping. Generative methods can, but they trade lip accuracy against sample diversity, a...
+### 📄 Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models
+* **arXiv ID**: [`2612.13701v1`](https://arxiv.org/abs/2612.13701v1) | **Categories**: `cs.CV`
+* **Authors**: Byungjun Kim, Hyunsoo Cha, Shengze Wang, Alex Trevithick
+* **Abstract**: When several people act in a shared virtual world, a change made by one must persist after it leaves view and appear to everyone who looks later. Video generators can synthesize realistic interactions, but maintaining the resulting object states across views and over time remains difficult. We intro...
 
 
-### 📄 PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction
-* **arXiv ID**: [`2612.11717v1`](https://arxiv.org/abs/2612.11717v1) | **Categories**: `cs.CV, cs.AI`
-* **Authors**: Yujie Guo, Lingteng Qiu, Yihui Yang, Yudong Jin
-* **Abstract**: On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward methods rapidly reconstruct scenes by predicting Gaussian representations aligned with individual input...
+### 📄 WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On
+* **arXiv ID**: [`2612.13700v1`](https://arxiv.org/abs/2612.13700v1) | **Categories**: `cs.CV`
+* **Authors**: Mengting Chen, Zuan Gao, Taihang Hu, Yefeng Shen
+* **Abstract**: Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how people try on clothes in practice. In this work, we present WearAct, a streaming, high-quality, and ...
 
 
-### 📄 LoopViM: Looped Visual Memory Transformer
-* **arXiv ID**: [`2612.11715v1`](https://arxiv.org/abs/2612.11715v1) | **Categories**: `cs.CV`
-* **Authors**: Xingyu Chen, Yue Chen, Huachen Gao, Baorui Ma
-* **Abstract**: Looped transformers reuse parameters for iterative reasoning, but full attention incurs costs linear in recurrent depth and quadratic in input token count. We introduce LoopViM, a looped visual memory transformer that supports recurrent visual reasoning through a compact working memory while retaini...
+### 📄 TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images
+* **arXiv ID**: [`2612.13699v1`](https://arxiv.org/abs/2612.13699v1) | **Categories**: `cs.CV`
+* **Authors**: Xiaoyu Liu, Yongdong Luo, Yuhao Chen, YiFan Zhang
+* **Abstract**: Multimodal large language models are evolving from passive visual perceivers into active visual agents that transform images with tools or code, a paradigm known as Think-with-Images (TWI). However, existing evaluations largely center on a single focal image, use small fixed tool inventories, and pr...
 
 
-### 📄 Code Any Shape: Feedforward 3D Program Generation from a Single Image
-* **arXiv ID**: [`2612.11712v1`](https://arxiv.org/abs/2612.11712v1) | **Categories**: `cs.CV`
-* **Authors**: Zehan Zheng, Wei Cao, Chenlong Wang, Xingrui Wang
-* **Abstract**: Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable compositions of parametric operations and can be generated autoregressively by leveraging the priors of...
+### 📄 GeoCompass: A Camera-Aware Geometric VLM for Spatial Perception and Reasoning
+* **arXiv ID**: [`2612.13697v1`](https://arxiv.org/abs/2612.13697v1) | **Categories**: `cs.CV`
+* **Authors**: Yunshan Li, Runyi Yang, Qiaoyu Zhu, Zihao Yan
+* **Abstract**: An image records a projection of a three-dimensional scene, so the apparent positions and sizes of objects depend jointly on scene structure and camera configuration. Viewing geometry therefore provides a common reference for reconstructing the scene and reasoning about its spatial relationships. We...
 
 
-### 📄 How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies
-* **arXiv ID**: [`2612.11710v1`](https://arxiv.org/abs/2612.11710v1) | **Categories**: `cs.CV, cs.AI, cs.LG, cs.RO`
-* **Authors**: Shantanu Jaiswal, Mihir Prabhudesai, Nikash Bhardwaj, Zheyang Qin
-* **Abstract**: Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality. We study this question by systematically evaluating test-time strate...
+### 📄 Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation
+* **arXiv ID**: [`2612.13678v1`](https://arxiv.org/abs/2612.13678v1) | **Categories**: `cs.CV, cs.AI, cs.GR`
+* **Authors**: Niladri Shekhar Dutt, Hyeonho Jeong, Niloy J. Mitra, Jakub Fiser
+* **Abstract**: Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects move together. We a...
 
 
 
