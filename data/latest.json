@@ -3,7 +3,7 @@
   "cadence": "Daily Intelligence Run (3x UTC)",
   "status": "Active / Nominal Baseline",
   "sector": "3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES",
-  "generated_at": "2026-12-08 07:26 UTC",
+  "generated_at": "2026-12-09 00:33 UTC",
   "metrics": {
     "sev_1": {
       "level": "SEV-1: NOMINAL",
@@ -229,84 +229,89 @@
   ],
   "arxiv_research": [
     {
-      "arxiv_id": "2612.11557v1",
-      "title": "Video Forensic Self-Descriptions: Leveraging Temporally Distributed Forensic Microstructures for Zero-Shot Detection of AI-Generated Videos",
-      "categories": [
-        "cs.CV"
-      ],
-      "summary": "AI-generated videos are becoming increasingly realistic, yet most detection methods focus on spatial artifacts within individual frames and require synthetic training data from known generators, causing them to fail on unseen generators. We identify two previously unexplored temporally distributed f...",
-      "authors": [
-        "Aref Azizpour",
-        "Tai D. Nguyen",
-        "Matthew C. Stamm"
-      ],
-      "url": "https://arxiv.org/abs/2612.11557v1",
-      "published_date": "2026-12-07"
-    },
-    {
-      "arxiv_id": "2612.11552v1",
-      "title": "TEMPURA: TEMPoral Understanding via Rerouting of Activations to Deeper Layers in Video MLLMs",
-      "categories": [
-        "cs.CV"
-      ],
-      "summary": "We study how temporal information is represented and flows through Video-MLLMs to explain their poor fine-grained temporal reasoning. Interpretability-based linear probing reveals that, across MLLMs, intermediate visual-encoder layers are temporally rich, but this signal dilutes toward the final lay...",
-      "authors": [
-        "Keanu Nichols",
-        "Dahye Kim",
-        "Zhuoqi Chen",
-        "Bryan A. Plummer"
-      ],
-      "url": "https://arxiv.org/abs/2612.11552v1",
-      "published_date": "2026-12-07"
-    },
-    {
-      "arxiv_id": "2612.11546v1",
-      "title": "Surface-Structured Deformation Graphs for Dynamic 3D Gaussian Splatting in Colonoscopy",
+      "arxiv_id": "2612.11716v1",
+      "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
       "categories": [
         "cs.CV",
-        "cs.RO"
-      ],
-      "summary": "Dynamic three-dimensional (3D) reconstruction from colonoscopy video can support mucosal coverage assessment, retrospective review, and navigation. This is difficult because the wall deforms and folds within a narrow lumen. Existing dynamic 3D Gaussian Splatting methods predict deformation per Gauss...",
-      "authors": [
-        "Van Bang Nguyen",
-        "Duc Manh Do",
-        "Xiem HoangVan",
-        "Thanh Nguyen Canh"
-      ],
-      "url": "https://arxiv.org/abs/2612.11546v1",
-      "published_date": "2026-12-07"
-    },
-    {
-      "arxiv_id": "2612.11545v1",
-      "title": "SpyCraft: Learning Image Retouching Agents through Asymmetric-Information Self-Play",
-      "categories": [
-        "cs.CV"
-      ],
-      "summary": "Image retouching agents edit photographs through executable operations in professional software, yet improving their policies remains challenging without expert demonstrations or reference edits. Self-play offers a promising way for agents to improve through competition without such supervision, yet...",
-      "authors": [
-        "Yujiang Pu",
-        "Zhixin Shu",
-        "Jing Shi",
-        "Gang Wu"
-      ],
-      "url": "https://arxiv.org/abs/2612.11545v1",
-      "published_date": "2026-12-07"
-    },
-    {
-      "arxiv_id": "2612.11542v1",
-      "title": "Learning from Relative Difficulty: Reducing the Sample-Noise Confound in Diffusion Models",
-      "categories": [
-        "cs.CV",
+        "cs.AI",
         "cs.LG"
       ],
-      "summary": "Diffusion and flow matching models are trained using an absolute objective, where each sample's prediction is compared with its own regression target and the batch loss is the average of these errors. However, this objective does not capture how difficult one sample is relative to another. In diffus...",
+      "summary": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping. Generative methods can, but they trade lip accuracy against sample diversity, a...",
       "authors": [
-        "Aryan Das",
-        "Surjo Dey",
-        "Koushik Biswas",
-        "Shubham Kumar Nigam"
+        "Ananta R. Bhattarai",
+        "Helge Rhodin",
+        "Vladislav Golyanik",
+        "Kaede Shiohara"
       ],
-      "url": "https://arxiv.org/abs/2612.11542v1",
+      "url": "https://arxiv.org/abs/2612.11716v1",
+      "published_date": "2026-12-07"
+    },
+    {
+      "arxiv_id": "2612.11717v1",
+      "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "summary": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward methods rapidly reconstruct scenes by predicting Gaussian representations aligned with individual input...",
+      "authors": [
+        "Yujie Guo",
+        "Lingteng Qiu",
+        "Yihui Yang",
+        "Yudong Jin"
+      ],
+      "url": "https://arxiv.org/abs/2612.11717v1",
+      "published_date": "2026-12-07"
+    },
+    {
+      "arxiv_id": "2612.11715v1",
+      "title": "LoopViM: Looped Visual Memory Transformer",
+      "categories": [
+        "cs.CV"
+      ],
+      "summary": "Looped transformers reuse parameters for iterative reasoning, but full attention incurs costs linear in recurrent depth and quadratic in input token count. We introduce LoopViM, a looped visual memory transformer that supports recurrent visual reasoning through a compact working memory while retaini...",
+      "authors": [
+        "Xingyu Chen",
+        "Yue Chen",
+        "Huachen Gao",
+        "Baorui Ma"
+      ],
+      "url": "https://arxiv.org/abs/2612.11715v1",
+      "published_date": "2026-12-07"
+    },
+    {
+      "arxiv_id": "2612.11712v1",
+      "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+      "categories": [
+        "cs.CV"
+      ],
+      "summary": "Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable compositions of parametric operations and can be generated autoregressively by leveraging the priors of...",
+      "authors": [
+        "Zehan Zheng",
+        "Wei Cao",
+        "Chenlong Wang",
+        "Xingrui Wang"
+      ],
+      "url": "https://arxiv.org/abs/2612.11712v1",
+      "published_date": "2026-12-07"
+    },
+    {
+      "arxiv_id": "2612.11710v1",
+      "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "summary": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality. We study this question by systematically evaluating test-time strate...",
+      "authors": [
+        "Shantanu Jaiswal",
+        "Mihir Prabhudesai",
+        "Nikash Bhardwaj",
+        "Zheyang Qin"
+      ],
+      "url": "https://arxiv.org/abs/2612.11710v1",
       "published_date": "2026-12-07"
     }
   ]

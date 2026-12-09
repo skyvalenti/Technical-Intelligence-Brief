@@ -23,7 +23,7 @@ An automated, schema-validated intelligence ingestion engine tracking 3D platfor
 
 > **Dispatch ID**: `SKY-TIB-2026-08-23-0942Z`  
 > **Sector**: `3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES`  
-> **Generated Timestamp**: `2026-12-08 07:26 UTC`  
+> **Generated Timestamp**: `2026-12-09 00:33 UTC`  
 > **Validation Status**: `Active / Nominal Baseline`
 
 ---
@@ -100,34 +100,34 @@ MoonRay ASWF v1.0 MaterialX deployment integrates with ERC-721/ERC-6551 3D asset
 ## 5. Academic Research & Open Lineages
 
 
-### 📄 Video Forensic Self-Descriptions: Leveraging Temporally Distributed Forensic Microstructures for Zero-Shot Detection of AI-Generated Videos
-* **arXiv ID**: [`2612.11557v1`](https://arxiv.org/abs/2612.11557v1) | **Categories**: `cs.CV`
-* **Authors**: Aref Azizpour, Tai D. Nguyen, Matthew C. Stamm
-* **Abstract**: AI-generated videos are becoming increasingly realistic, yet most detection methods focus on spatial artifacts within individual frames and require synthetic training data from known generators, causing them to fail on unseen generators. We identify two previously unexplored temporally distributed f...
+### 📄 EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders
+* **arXiv ID**: [`2612.11716v1`](https://arxiv.org/abs/2612.11716v1) | **Categories**: `cs.CV, cs.AI, cs.LG`
+* **Authors**: Ananta R. Bhattarai, Helge Rhodin, Vladislav Golyanik, Kaede Shiohara
+* **Abstract**: Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping. Generative methods can, but they trade lip accuracy against sample diversity, a...
 
 
-### 📄 TEMPURA: TEMPoral Understanding via Rerouting of Activations to Deeper Layers in Video MLLMs
-* **arXiv ID**: [`2612.11552v1`](https://arxiv.org/abs/2612.11552v1) | **Categories**: `cs.CV`
-* **Authors**: Keanu Nichols, Dahye Kim, Zhuoqi Chen, Bryan A. Plummer
-* **Abstract**: We study how temporal information is represented and flows through Video-MLLMs to explain their poor fine-grained temporal reasoning. Interpretability-based linear probing reveals that, across MLLMs, intermediate visual-encoder layers are temporally rich, but this signal dilutes toward the final lay...
+### 📄 PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction
+* **arXiv ID**: [`2612.11717v1`](https://arxiv.org/abs/2612.11717v1) | **Categories**: `cs.CV, cs.AI`
+* **Authors**: Yujie Guo, Lingteng Qiu, Yihui Yang, Yudong Jin
+* **Abstract**: On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward methods rapidly reconstruct scenes by predicting Gaussian representations aligned with individual input...
 
 
-### 📄 Surface-Structured Deformation Graphs for Dynamic 3D Gaussian Splatting in Colonoscopy
-* **arXiv ID**: [`2612.11546v1`](https://arxiv.org/abs/2612.11546v1) | **Categories**: `cs.CV, cs.RO`
-* **Authors**: Van Bang Nguyen, Duc Manh Do, Xiem HoangVan, Thanh Nguyen Canh
-* **Abstract**: Dynamic three-dimensional (3D) reconstruction from colonoscopy video can support mucosal coverage assessment, retrospective review, and navigation. This is difficult because the wall deforms and folds within a narrow lumen. Existing dynamic 3D Gaussian Splatting methods predict deformation per Gauss...
+### 📄 LoopViM: Looped Visual Memory Transformer
+* **arXiv ID**: [`2612.11715v1`](https://arxiv.org/abs/2612.11715v1) | **Categories**: `cs.CV`
+* **Authors**: Xingyu Chen, Yue Chen, Huachen Gao, Baorui Ma
+* **Abstract**: Looped transformers reuse parameters for iterative reasoning, but full attention incurs costs linear in recurrent depth and quadratic in input token count. We introduce LoopViM, a looped visual memory transformer that supports recurrent visual reasoning through a compact working memory while retaini...
 
 
-### 📄 SpyCraft: Learning Image Retouching Agents through Asymmetric-Information Self-Play
-* **arXiv ID**: [`2612.11545v1`](https://arxiv.org/abs/2612.11545v1) | **Categories**: `cs.CV`
-* **Authors**: Yujiang Pu, Zhixin Shu, Jing Shi, Gang Wu
-* **Abstract**: Image retouching agents edit photographs through executable operations in professional software, yet improving their policies remains challenging without expert demonstrations or reference edits. Self-play offers a promising way for agents to improve through competition without such supervision, yet...
+### 📄 Code Any Shape: Feedforward 3D Program Generation from a Single Image
+* **arXiv ID**: [`2612.11712v1`](https://arxiv.org/abs/2612.11712v1) | **Categories**: `cs.CV`
+* **Authors**: Zehan Zheng, Wei Cao, Chenlong Wang, Xingrui Wang
+* **Abstract**: Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable compositions of parametric operations and can be generated autoregressively by leveraging the priors of...
 
 
-### 📄 Learning from Relative Difficulty: Reducing the Sample-Noise Confound in Diffusion Models
-* **arXiv ID**: [`2612.11542v1`](https://arxiv.org/abs/2612.11542v1) | **Categories**: `cs.CV, cs.LG`
-* **Authors**: Aryan Das, Surjo Dey, Koushik Biswas, Shubham Kumar Nigam
-* **Abstract**: Diffusion and flow matching models are trained using an absolute objective, where each sample's prediction is compared with its own regression target and the batch loss is the average of these errors. However, this objective does not capture how difficult one sample is relative to another. In diffus...
+### 📄 How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies
+* **arXiv ID**: [`2612.11710v1`](https://arxiv.org/abs/2612.11710v1) | **Categories**: `cs.CV, cs.AI, cs.LG, cs.RO`
+* **Authors**: Shantanu Jaiswal, Mihir Prabhudesai, Nikash Bhardwaj, Zheyang Qin
+* **Abstract**: Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality. We study this question by systematically evaluating test-time strate...
 
 
 
