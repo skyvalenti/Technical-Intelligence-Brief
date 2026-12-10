@@ -23,7 +23,7 @@ An automated, schema-validated intelligence ingestion engine tracking 3D platfor
 
 > **Dispatch ID**: `SKY-TIB-2026-08-23-0942Z`  
 > **Sector**: `3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES`  
-> **Generated Timestamp**: `2026-12-09 20:06 UTC`  
+> **Generated Timestamp**: `2026-12-10 10:11 UTC`  
 > **Validation Status**: `Active / Nominal Baseline`
 
 ---
@@ -100,34 +100,34 @@ MoonRay ASWF v1.0 MaterialX deployment integrates with ERC-721/ERC-6551 3D asset
 ## 5. Academic Research & Open Lineages
 
 
-### 📄 Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models
-* **arXiv ID**: [`2612.13701v1`](https://arxiv.org/abs/2612.13701v1) | **Categories**: `cs.CV`
-* **Authors**: Byungjun Kim, Hyunsoo Cha, Shengze Wang, Alex Trevithick
-* **Abstract**: When several people act in a shared virtual world, a change made by one must persist after it leaves view and appear to everyone who looks later. Video generators can synthesize realistic interactions, but maintaining the resulting object states across views and over time remains difficult. We intro...
+### 📄 StreamJIT: Duplex inference for Timely Proactive Video Interaction
+* **arXiv ID**: [`2612.15490v1`](https://arxiv.org/abs/2612.15490v1) | **Categories**: `cs.CV`
+* **Authors**: Xuyi Yang, Xiaohan Wang, Wenhao Zhang, Chenlong Wang
+* **Abstract**: Proactive streaming video interaction requires systems to continuously execute monitoring requests and respond promptly when target events occur. Existing methods leave answer generation on the post-trigger critical path, while event coverage alone does not establish whether notification timing and ...
 
 
-### 📄 WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On
-* **arXiv ID**: [`2612.13700v1`](https://arxiv.org/abs/2612.13700v1) | **Categories**: `cs.CV`
-* **Authors**: Mengting Chen, Zuan Gao, Taihang Hu, Yefeng Shen
-* **Abstract**: Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how people try on clothes in practice. In this work, we present WearAct, a streaming, high-quality, and ...
+### 📄 Learning to Write Contextualized Visual Memories for Personal AI Agents
+* **arXiv ID**: [`2612.15489v1`](https://arxiv.org/abs/2612.15489v1) | **Categories**: `cs.CV`
+* **Authors**: Thao Nguyen, Viet Nguyen, Krishna Kumar Singh, Eli Shechtman
+* **Abstract**: Standard image captioning describes images in isolation, overlooking the personal context and connections across images that make them meaningful. We introduce pix2mem-agent, a memory-writing agent that learns to transform isolated image captions into contextualized visual memories. Our agent autono...
 
 
-### 📄 TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images
-* **arXiv ID**: [`2612.13699v1`](https://arxiv.org/abs/2612.13699v1) | **Categories**: `cs.CV`
-* **Authors**: Xiaoyu Liu, Yongdong Luo, Yuhao Chen, YiFan Zhang
-* **Abstract**: Multimodal large language models are evolving from passive visual perceivers into active visual agents that transform images with tools or code, a paradigm known as Think-with-Images (TWI). However, existing evaluations largely center on a single focal image, use small fixed tool inventories, and pr...
+### 📄 AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim
+* **arXiv ID**: [`2612.15487v1`](https://arxiv.org/abs/2612.15487v1) | **Categories**: `cs.CV, cs.AI, cs.GR`
+* **Authors**: Congrong Xu, Siyuan Bian, Jun Gao
+* **Abstract**: Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with the input and edit ...
 
 
-### 📄 GeoCompass: A Camera-Aware Geometric VLM for Spatial Perception and Reasoning
-* **arXiv ID**: [`2612.13697v1`](https://arxiv.org/abs/2612.13697v1) | **Categories**: `cs.CV`
-* **Authors**: Yunshan Li, Runyi Yang, Qiaoyu Zhu, Zihao Yan
-* **Abstract**: An image records a projection of a three-dimensional scene, so the apparent positions and sizes of objects depend jointly on scene structure and camera configuration. Viewing geometry therefore provides a common reference for reconstructing the scene and reasoning about its spatial relationships. We...
+### 📄 CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction
+* **arXiv ID**: [`2612.15486v1`](https://arxiv.org/abs/2612.15486v1) | **Categories**: `cs.CV`
+* **Authors**: Jisang Han, Pedro Vélez, Mehdi S. M. Sajjadi, Seungryong Kim
+* **Abstract**: Recovering fine geometric detail such as thin structures and sharp object boundaries from videos remains a key challenge for feed-forward 3D and 4D reconstruction models. Reconstruction quality is ultimately bounded by representation quality: No decoder can recover fine details that were never captu...
 
 
-### 📄 Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation
-* **arXiv ID**: [`2612.13678v1`](https://arxiv.org/abs/2612.13678v1) | **Categories**: `cs.CV, cs.AI, cs.GR`
-* **Authors**: Niladri Shekhar Dutt, Hyeonho Jeong, Niloy J. Mitra, Jakub Fiser
-* **Abstract**: Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects move together. We a...
+### 📄 DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion
+* **arXiv ID**: [`2612.15485v1`](https://arxiv.org/abs/2612.15485v1) | **Categories**: `cs.CV`
+* **Authors**: Yeji Choi, Paul Hyunbin Cho, Claire Kim, Jaewon Min
+* **Abstract**: Distractor-free 3D reconstruction aims to recover static scenes from casually captured images, where transient objects, or distractors, cause occlusions. Existing approaches filter out distractors, either as outliers during per-scene optimization, which requires dense captures, or as low-confidence ...
 
 
 
