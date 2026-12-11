@@ -23,7 +23,7 @@ An automated, schema-validated intelligence ingestion engine tracking 3D platfor
 
 > **Dispatch ID**: `SKY-TIB-2026-08-23-0942Z`  
 > **Sector**: `3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES`  
-> **Generated Timestamp**: `2026-12-10 10:11 UTC`  
+> **Generated Timestamp**: `2026-12-11 06:59 UTC`  
 > **Validation Status**: `Active / Nominal Baseline`
 
 ---
@@ -100,34 +100,34 @@ MoonRay ASWF v1.0 MaterialX deployment integrates with ERC-721/ERC-6551 3D asset
 ## 5. Academic Research & Open Lineages
 
 
-### 📄 StreamJIT: Duplex inference for Timely Proactive Video Interaction
-* **arXiv ID**: [`2612.15490v1`](https://arxiv.org/abs/2612.15490v1) | **Categories**: `cs.CV`
-* **Authors**: Xuyi Yang, Xiaohan Wang, Wenhao Zhang, Chenlong Wang
-* **Abstract**: Proactive streaming video interaction requires systems to continuously execute monitoring requests and respond promptly when target events occur. Existing methods leave answer generation on the post-trigger critical path, while event coverage alone does not establish whether notification timing and ...
+### 📄 MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search
+* **arXiv ID**: [`2612.17347v1`](https://arxiv.org/abs/2612.17347v1) | **Categories**: `cs.CV, cs.AI, cs.IR`
+* **Authors**: Kartik Narayan, Tian Cao, Zhen Yang, Peng Zhou
+* **Abstract**: Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and re...
 
 
-### 📄 Learning to Write Contextualized Visual Memories for Personal AI Agents
-* **arXiv ID**: [`2612.15489v1`](https://arxiv.org/abs/2612.15489v1) | **Categories**: `cs.CV`
-* **Authors**: Thao Nguyen, Viet Nguyen, Krishna Kumar Singh, Eli Shechtman
-* **Abstract**: Standard image captioning describes images in isolation, overlooking the personal context and connections across images that make them meaningful. We introduce pix2mem-agent, a memory-writing agent that learns to transform isolated image captions into contextualized visual memories. Our agent autono...
+### 📄 Code as Pixels: Language Model Programs for Better Image Diffusion
+* **arXiv ID**: [`2612.17346v1`](https://arxiv.org/abs/2612.17346v1) | **Categories**: `cs.CV`
+* **Authors**: Hongyang Du, Yunfei Xie, Cheng Wan, Xiaoyan Cong
+* **Abstract**: Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs, co...
 
 
-### 📄 AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim
-* **arXiv ID**: [`2612.15487v1`](https://arxiv.org/abs/2612.15487v1) | **Categories**: `cs.CV, cs.AI, cs.GR`
-* **Authors**: Congrong Xu, Siyuan Bian, Jun Gao
-* **Abstract**: Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with the input and edit ...
+### 📄 VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing
+* **arXiv ID**: [`2612.17345v1`](https://arxiv.org/abs/2612.17345v1) | **Categories**: `cs.CV`
+* **Authors**: Li-Zhong Szu-Tu, Ting-Lin Wu, Chia-Jui Chang, He Syu
+* **Abstract**: Museum specimens sealed in jars of preserving fluid or embedded in resin can only be photographed through their containers, where straight-ray methods bake the refraction into the object. Implicit methods trace refracted rays through a closed container but render at less than one frame per second, w...
 
 
-### 📄 CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction
-* **arXiv ID**: [`2612.15486v1`](https://arxiv.org/abs/2612.15486v1) | **Categories**: `cs.CV`
-* **Authors**: Jisang Han, Pedro Vélez, Mehdi S. M. Sajjadi, Seungryong Kim
-* **Abstract**: Recovering fine geometric detail such as thin structures and sharp object boundaries from videos remains a key challenge for feed-forward 3D and 4D reconstruction models. Reconstruction quality is ultimately bounded by representation quality: No decoder can recover fine details that were never captu...
+### 📄 SoPhy: Physically Plausible Video Generation via Self-Distillation
+* **arXiv ID**: [`2612.17344v1`](https://arxiv.org/abs/2612.17344v1) | **Categories**: `cs.CV, cs.LG`
+* **Authors**: Md Haider Zama, David Romero, Salman Khan, Ivan Laptev
+* **Abstract**: Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. We investigate whether useful physic...
 
 
-### 📄 DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion
-* **arXiv ID**: [`2612.15485v1`](https://arxiv.org/abs/2612.15485v1) | **Categories**: `cs.CV`
-* **Authors**: Yeji Choi, Paul Hyunbin Cho, Claire Kim, Jaewon Min
-* **Abstract**: Distractor-free 3D reconstruction aims to recover static scenes from casually captured images, where transient objects, or distractors, cause occlusions. Existing approaches filter out distractors, either as outliers during per-scene optimization, which requires dense captures, or as low-confidence ...
+### 📄 MAGE: Metric Agentic Geometry Estimation using Accidental Rulers
+* **arXiv ID**: [`2612.17342v1`](https://arxiv.org/abs/2612.17342v1) | **Categories**: `cs.CV`
+* **Authors**: Guangzhao He, Linyi Jin, Pratul P. Srinivasan, Hadar Averbuch-Elor
+* **Abstract**: Modern geometry estimation models can reliably recover relative scene geometry from an image or video, but often struggle to accurately estimate its metric scale. Learning to estimate scale accurately requires large amounts of real-world data, which are difficult to collect outside of controlled ind...
 
 
 

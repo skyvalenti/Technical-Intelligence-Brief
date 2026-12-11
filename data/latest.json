@@ -3,7 +3,7 @@
   "cadence": "Daily Intelligence Run (3x UTC)",
   "status": "Active / Nominal Baseline",
   "sector": "3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES",
-  "generated_at": "2026-12-10 10:11 UTC",
+  "generated_at": "2026-12-11 06:59 UTC",
   "metrics": {
     "sev_1": {
       "level": "SEV-1: NOMINAL",
@@ -229,85 +229,87 @@
   ],
   "arxiv_research": [
     {
-      "arxiv_id": "2612.15490v1",
-      "title": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
-      "categories": [
-        "cs.CV"
-      ],
-      "summary": "Proactive streaming video interaction requires systems to continuously execute monitoring requests and respond promptly when target events occur. Existing methods leave answer generation on the post-trigger critical path, while event coverage alone does not establish whether notification timing and ...",
-      "authors": [
-        "Xuyi Yang",
-        "Xiaohan Wang",
-        "Wenhao Zhang",
-        "Chenlong Wang"
-      ],
-      "url": "https://arxiv.org/abs/2612.15490v1",
-      "published_date": "2026-12-09"
-    },
-    {
-      "arxiv_id": "2612.15489v1",
-      "title": "Learning to Write Contextualized Visual Memories for Personal AI Agents",
-      "categories": [
-        "cs.CV"
-      ],
-      "summary": "Standard image captioning describes images in isolation, overlooking the personal context and connections across images that make them meaningful. We introduce pix2mem-agent, a memory-writing agent that learns to transform isolated image captions into contextualized visual memories. Our agent autono...",
-      "authors": [
-        "Thao Nguyen",
-        "Viet Nguyen",
-        "Krishna Kumar Singh",
-        "Eli Shechtman"
-      ],
-      "url": "https://arxiv.org/abs/2612.15489v1",
-      "published_date": "2026-12-09"
-    },
-    {
-      "arxiv_id": "2612.15487v1",
-      "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+      "arxiv_id": "2612.17347v1",
+      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
       "categories": [
         "cs.CV",
         "cs.AI",
-        "cs.GR"
+        "cs.IR"
       ],
-      "summary": "Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with the input and edit ...",
+      "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and re...",
       "authors": [
-        "Congrong Xu",
-        "Siyuan Bian",
-        "Jun Gao"
+        "Kartik Narayan",
+        "Tian Cao",
+        "Zhen Yang",
+        "Peng Zhou"
       ],
-      "url": "https://arxiv.org/abs/2612.15487v1",
-      "published_date": "2026-12-09"
+      "url": "https://arxiv.org/abs/2612.17347v1",
+      "published_date": "2026-12-10"
     },
     {
-      "arxiv_id": "2612.15486v1",
-      "title": "CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction",
+      "arxiv_id": "2612.17346v1",
+      "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
       "categories": [
         "cs.CV"
       ],
-      "summary": "Recovering fine geometric detail such as thin structures and sharp object boundaries from videos remains a key challenge for feed-forward 3D and 4D reconstruction models. Reconstruction quality is ultimately bounded by representation quality: No decoder can recover fine details that were never captu...",
+      "summary": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs, co...",
       "authors": [
-        "Jisang Han",
-        "Pedro Vélez",
-        "Mehdi S. M. Sajjadi",
-        "Seungryong Kim"
+        "Hongyang Du",
+        "Yunfei Xie",
+        "Cheng Wan",
+        "Xiaoyan Cong"
       ],
-      "url": "https://arxiv.org/abs/2612.15486v1",
-      "published_date": "2026-12-09"
+      "url": "https://arxiv.org/abs/2612.17346v1",
+      "published_date": "2026-12-10"
     },
     {
-      "arxiv_id": "2612.15485v1",
-      "title": "DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion",
+      "arxiv_id": "2612.17345v1",
+      "title": "VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing",
       "categories": [
         "cs.CV"
       ],
-      "summary": "Distractor-free 3D reconstruction aims to recover static scenes from casually captured images, where transient objects, or distractors, cause occlusions. Existing approaches filter out distractors, either as outliers during per-scene optimization, which requires dense captures, or as low-confidence ...",
+      "summary": "Museum specimens sealed in jars of preserving fluid or embedded in resin can only be photographed through their containers, where straight-ray methods bake the refraction into the object. Implicit methods trace refracted rays through a closed container but render at less than one frame per second, w...",
       "authors": [
-        "Yeji Choi",
-        "Paul Hyunbin Cho",
-        "Claire Kim",
-        "Jaewon Min"
+        "Li-Zhong Szu-Tu",
+        "Ting-Lin Wu",
+        "Chia-Jui Chang",
+        "He Syu"
       ],
-      "url": "https://arxiv.org/abs/2612.15485v1",
-      "published_date": "2026-12-09"
+      "url": "https://arxiv.org/abs/2612.17345v1",
+      "published_date": "2026-12-10"
+    },
+    {
+      "arxiv_id": "2612.17344v1",
+      "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "summary": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. We investigate whether useful physic...",
+      "authors": [
+        "Md Haider Zama",
+        "David Romero",
+        "Salman Khan",
+        "Ivan Laptev"
+      ],
+      "url": "https://arxiv.org/abs/2612.17344v1",
+      "published_date": "2026-12-10"
+    },
+    {
+      "arxiv_id": "2612.17342v1",
+      "title": "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
+      "categories": [
+        "cs.CV"
+      ],
+      "summary": "Modern geometry estimation models can reliably recover relative scene geometry from an image or video, but often struggle to accurately estimate its metric scale. Learning to estimate scale accurately requires large amounts of real-world data, which are difficult to collect outside of controlled ind...",
+      "authors": [
+        "Guangzhao He",
+        "Linyi Jin",
+        "Pratul P. Srinivasan",
+        "Hadar Averbuch-Elor"
+      ],
+      "url": "https://arxiv.org/abs/2612.17342v1",
+      "published_date": "2026-12-10"
     }
   ]
 }
