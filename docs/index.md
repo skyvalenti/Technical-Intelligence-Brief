@@ -23,7 +23,7 @@ An automated, schema-validated intelligence ingestion engine tracking 3D platfor
 
 > **Dispatch ID**: `SKY-TIB-2026-08-23-0942Z`  
 > **Sector**: `3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES`  
-> **Generated Timestamp**: `2026-12-13 20:59 UTC`  
+> **Generated Timestamp**: `2026-12-14 09:52 UTC`  
 > **Validation Status**: `Active / Nominal Baseline`
 
 ---
@@ -100,34 +100,34 @@ MoonRay ASWF v1.0 MaterialX deployment integrates with ERC-721/ERC-6551 3D asset
 ## 5. Academic Research & Open Lineages
 
 
-### 📄 MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search
-* **arXiv ID**: [`2612.17347v1`](https://arxiv.org/abs/2612.17347v1) | **Categories**: `cs.CV, cs.AI, cs.IR`
-* **Authors**: Kartik Narayan, Tian Cao, Zhen Yang, Peng Zhou
-* **Abstract**: Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and re...
+### 📄 ArcheOne-3D: Grounding Any 3D Object in the Wild
+* **arXiv ID**: [`2612.19038v1`](https://arxiv.org/abs/2612.19038v1) | **Categories**: `cs.CV`
+* **Authors**: Dingkang Liang, Sifan Tu, Yilin Zhao, Luofei Tan
+* **Abstract**: Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing MLLMs remain fundamentally 2D-centric. These paradigms are insufficient for spatial intelligence sy...
 
 
-### 📄 Code as Pixels: Language Model Programs for Better Image Diffusion
-* **arXiv ID**: [`2612.17346v1`](https://arxiv.org/abs/2612.17346v1) | **Categories**: `cs.CV`
-* **Authors**: Hongyang Du, Yunfei Xie, Cheng Wan, Xiaoyan Cong
-* **Abstract**: Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs, co...
+### 📄 SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images
+* **arXiv ID**: [`2612.19037v1`](https://arxiv.org/abs/2612.19037v1) | **Categories**: `cs.CV, cs.AI`
+* **Authors**: Qinpei Luo, Ruichun Ma, Xinyu Zhang, Lili Qiu
+* **Abstract**: Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how well they can understand complex visual artifacts and construct practical engineering designs. We introduce SCHetch, a benchmark for verifiable printed circuit board (PCB) schematic ...
 
 
-### 📄 VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing
-* **arXiv ID**: [`2612.17345v1`](https://arxiv.org/abs/2612.17345v1) | **Categories**: `cs.CV`
-* **Authors**: Li-Zhong Szu-Tu, Ting-Lin Wu, Chia-Jui Chang, He Syu
-* **Abstract**: Museum specimens sealed in jars of preserving fluid or embedded in resin can only be photographed through their containers, where straight-ray methods bake the refraction into the object. Implicit methods trace refracted rays through a closed container but render at less than one frame per second, w...
+### 📄 PLAMI: Efficient Robot Agents for Long-Horizon Manipulation
+* **arXiv ID**: [`2612.19034v1`](https://arxiv.org/abs/2612.19034v1) | **Categories**: `cs.RO, cs.AI, cs.CV`
+* **Authors**: Sara Pieri, Paul Pacaud, Josef Sivic, Shizhe Chen
+* **Abstract**: Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these...
 
 
-### 📄 SoPhy: Physically Plausible Video Generation via Self-Distillation
-* **arXiv ID**: [`2612.17344v1`](https://arxiv.org/abs/2612.17344v1) | **Categories**: `cs.CV, cs.LG`
-* **Authors**: Md Haider Zama, David Romero, Salman Khan, Ivan Laptev
-* **Abstract**: Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. We investigate whether useful physic...
+### 📄 FaceDiP: Identity-Level Differential Privacy for Massive Scale Open-Set Face Recognition
+* **arXiv ID**: [`2612.19012v1`](https://arxiv.org/abs/2612.19012v1) | **Categories**: `cs.CV`
+* **Authors**: Ünsal Öztürk, Hatef Otroshi Shahreza, Sébastien Marcel
+* **Abstract**: Face recognition (FR) models are trained on millions of images, which creates potential privacy risks for the people in the training data. Differential privacy (DP) limits how much any single entry of the training data can change the trained model, up to a privacy budget $(\varepsilon, δ)$. We propo...
 
 
-### 📄 MAGE: Metric Agentic Geometry Estimation using Accidental Rulers
-* **arXiv ID**: [`2612.17342v1`](https://arxiv.org/abs/2612.17342v1) | **Categories**: `cs.CV`
-* **Authors**: Guangzhao He, Linyi Jin, Pratul P. Srinivasan, Hadar Averbuch-Elor
-* **Abstract**: Modern geometry estimation models can reliably recover relative scene geometry from an image or video, but often struggle to accurately estimate its metric scale. Learning to estimate scale accurately requires large amounts of real-world data, which are difficult to collect outside of controlled ind...
+### 📄 Monocular-Inertial Multi-Gate State Estimation for Real-Time Autonomous Drone Racing
+* **arXiv ID**: [`2612.19001v1`](https://arxiv.org/abs/2612.19001v1) | **Categories**: `cs.RO, cs.CV`
+* **Authors**: Rodrigo Da-Silva-Gomez, Javier Melero-Deza, Rafael Perez-Segui, Miguel Fernandez-Cortizas
+* **Abstract**: Autonomous drone racing requires traversing a known sequence of gates at high speed while localizing onboard without GPS, where small errors rapidly lead to failure. Visual-inertial odometry (VIO), the standard solution, accumulates drift and degrades under motion blur in aggressive flight. Gates at...
 
 
 

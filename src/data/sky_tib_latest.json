@@ -3,7 +3,7 @@
   "cadence": "Daily Intelligence Run (3x UTC)",
   "status": "Active / Nominal Baseline",
   "sector": "3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES",
-  "generated_at": "2026-12-13 20:59 UTC",
+  "generated_at": "2026-12-14 09:52 UTC",
   "metrics": {
     "sev_1": {
       "level": "SEV-1: NOMINAL",
@@ -229,87 +229,87 @@
   ],
   "arxiv_research": [
     {
-      "arxiv_id": "2612.17347v1",
-      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+      "arxiv_id": "2612.19038v1",
+      "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+      "categories": [
+        "cs.CV"
+      ],
+      "summary": "Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing MLLMs remain fundamentally 2D-centric. These paradigms are insufficient for spatial intelligence sy...",
+      "authors": [
+        "Dingkang Liang",
+        "Sifan Tu",
+        "Yilin Zhao",
+        "Luofei Tan"
+      ],
+      "url": "https://arxiv.org/abs/2612.19038v1",
+      "published_date": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2612.19037v1",
+      "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
       "categories": [
         "cs.CV",
+        "cs.AI"
+      ],
+      "summary": "Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how well they can understand complex visual artifacts and construct practical engineering designs. We introduce SCHetch, a benchmark for verifiable printed circuit board (PCB) schematic ...",
+      "authors": [
+        "Qinpei Luo",
+        "Ruichun Ma",
+        "Xinyu Zhang",
+        "Lili Qiu"
+      ],
+      "url": "https://arxiv.org/abs/2612.19037v1",
+      "published_date": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2612.19034v1",
+      "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+      "categories": [
+        "cs.RO",
         "cs.AI",
-        "cs.IR"
+        "cs.CV"
       ],
-      "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and re...",
+      "summary": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these...",
       "authors": [
-        "Kartik Narayan",
-        "Tian Cao",
-        "Zhen Yang",
-        "Peng Zhou"
+        "Sara Pieri",
+        "Paul Pacaud",
+        "Josef Sivic",
+        "Shizhe Chen"
       ],
-      "url": "https://arxiv.org/abs/2612.17347v1",
-      "published_date": "2026-12-10"
+      "url": "https://arxiv.org/abs/2612.19034v1",
+      "published_date": "2026-12-11"
     },
     {
-      "arxiv_id": "2612.17346v1",
-      "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+      "arxiv_id": "2612.19012v1",
+      "title": "FaceDiP: Identity-Level Differential Privacy for Massive Scale Open-Set Face Recognition",
       "categories": [
         "cs.CV"
       ],
-      "summary": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs, co...",
+      "summary": "Face recognition (FR) models are trained on millions of images, which creates potential privacy risks for the people in the training data. Differential privacy (DP) limits how much any single entry of the training data can change the trained model, up to a privacy budget $(\\varepsilon, δ)$. We propo...",
       "authors": [
-        "Hongyang Du",
-        "Yunfei Xie",
-        "Cheng Wan",
-        "Xiaoyan Cong"
+        "Ünsal Öztürk",
+        "Hatef Otroshi Shahreza",
+        "Sébastien Marcel"
       ],
-      "url": "https://arxiv.org/abs/2612.17346v1",
-      "published_date": "2026-12-10"
+      "url": "https://arxiv.org/abs/2612.19012v1",
+      "published_date": "2026-12-11"
     },
     {
-      "arxiv_id": "2612.17345v1",
-      "title": "VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing",
+      "arxiv_id": "2612.19001v1",
+      "title": "Monocular-Inertial Multi-Gate State Estimation for Real-Time Autonomous Drone Racing",
       "categories": [
+        "cs.RO",
         "cs.CV"
       ],
-      "summary": "Museum specimens sealed in jars of preserving fluid or embedded in resin can only be photographed through their containers, where straight-ray methods bake the refraction into the object. Implicit methods trace refracted rays through a closed container but render at less than one frame per second, w...",
+      "summary": "Autonomous drone racing requires traversing a known sequence of gates at high speed while localizing onboard without GPS, where small errors rapidly lead to failure. Visual-inertial odometry (VIO), the standard solution, accumulates drift and degrades under motion blur in aggressive flight. Gates at...",
       "authors": [
-        "Li-Zhong Szu-Tu",
-        "Ting-Lin Wu",
-        "Chia-Jui Chang",
-        "He Syu"
+        "Rodrigo Da-Silva-Gomez",
+        "Javier Melero-Deza",
+        "Rafael Perez-Segui",
+        "Miguel Fernandez-Cortizas"
       ],
-      "url": "https://arxiv.org/abs/2612.17345v1",
-      "published_date": "2026-12-10"
-    },
-    {
-      "arxiv_id": "2612.17344v1",
-      "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
-      "categories": [
-        "cs.CV",
-        "cs.LG"
-      ],
-      "summary": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. We investigate whether useful physic...",
-      "authors": [
-        "Md Haider Zama",
-        "David Romero",
-        "Salman Khan",
-        "Ivan Laptev"
-      ],
-      "url": "https://arxiv.org/abs/2612.17344v1",
-      "published_date": "2026-12-10"
-    },
-    {
-      "arxiv_id": "2612.17342v1",
-      "title": "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
-      "categories": [
-        "cs.CV"
-      ],
-      "summary": "Modern geometry estimation models can reliably recover relative scene geometry from an image or video, but often struggle to accurately estimate its metric scale. Learning to estimate scale accurately requires large amounts of real-world data, which are difficult to collect outside of controlled ind...",
-      "authors": [
-        "Guangzhao He",
-        "Linyi Jin",
-        "Pratul P. Srinivasan",
-        "Hadar Averbuch-Elor"
-      ],
-      "url": "https://arxiv.org/abs/2612.17342v1",
-      "published_date": "2026-12-10"
+      "url": "https://arxiv.org/abs/2612.19001v1",
+      "published_date": "2026-12-11"
     }
   ]
 }
