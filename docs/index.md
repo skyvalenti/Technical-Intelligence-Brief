@@ -23,7 +23,7 @@ An automated, schema-validated intelligence ingestion engine tracking 3D platfor
 
 > **Dispatch ID**: `SKY-TIB-2026-08-23-0942Z`  
 > **Sector**: `3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES`  
-> **Generated Timestamp**: `2026-12-15 01:18 UTC`  
+> **Generated Timestamp**: `2026-12-15 11:12 UTC`  
 > **Validation Status**: `Active / Nominal Baseline`
 
 ---
@@ -100,34 +100,34 @@ MoonRay ASWF v1.0 MaterialX deployment integrates with ERC-721/ERC-6551 3D asset
 ## 5. Academic Research & Open Lineages
 
 
-### 📄 ArcheOne-3D: Grounding Any 3D Object in the Wild
-* **arXiv ID**: [`2612.19038v1`](https://arxiv.org/abs/2612.19038v1) | **Categories**: `cs.CV`
-* **Authors**: Dingkang Liang, Sifan Tu, Yilin Zhao, Luofei Tan
-* **Abstract**: Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing MLLMs remain fundamentally 2D-centric. These paradigms are insufficient for spatial intelligence sy...
+### 📄 Just-in-Time Worlds: An Agentic World Model That Grows Where You Go
+* **arXiv ID**: [`2612.22951v1`](https://arxiv.org/abs/2612.22951v1) | **Categories**: `cs.CV, cs.AI`
+* **Authors**: Canyu Zhao, Xunzhi Xiang, Zhu Yu, Wenbo Hu
+* **Abstract**: We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state...
 
 
-### 📄 SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images
-* **arXiv ID**: [`2612.19037v1`](https://arxiv.org/abs/2612.19037v1) | **Categories**: `cs.CV, cs.AI`
-* **Authors**: Qinpei Luo, Ruichun Ma, Xinyu Zhang, Lili Qiu
-* **Abstract**: Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how well they can understand complex visual artifacts and construct practical engineering designs. We introduce SCHetch, a benchmark for verifiable printed circuit board (PCB) schematic ...
+### 📄 Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy
+* **arXiv ID**: [`2612.22942v1`](https://arxiv.org/abs/2612.22942v1) | **Categories**: `cs.CV`
+* **Authors**: Jini Yang, Chenglin Cui, Seungryong Kim, Changjae Oh
+* **Abstract**: We present Track Action Model (TAM), which repurposes a pretrained video-diffusion 3D point tracker into a manipulation policy. From a single RGB-D observation and an instruction, TAM forecasts dense 3D scene motion anchored to the initial scene, and its action head reads these motion latents at tas...
 
 
-### 📄 PLAMI: Efficient Robot Agents for Long-Horizon Manipulation
-* **arXiv ID**: [`2612.19034v1`](https://arxiv.org/abs/2612.19034v1) | **Categories**: `cs.RO, cs.AI, cs.CV`
-* **Authors**: Sara Pieri, Paul Pacaud, Josef Sivic, Shizhe Chen
-* **Abstract**: Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these...
+### 📄 GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors
+* **arXiv ID**: [`2612.22925v1`](https://arxiv.org/abs/2612.22925v1) | **Categories**: `cs.CV`
+* **Authors**: Qi Wu, Tarasha Khurana, Deva Ramanan, Khiem Vuong
+* **Abstract**: Most multi-view feed-forward 3D reconstruction models build on image encoders pretrained through self-distillation (e.g., DINO). We show that video diffusion models offer a stronger foundation for scaling 3D reconstruction, delivering greater gains in geometric accuracy as pretrained model capacity ...
 
 
-### 📄 FaceDiP: Identity-Level Differential Privacy for Massive Scale Open-Set Face Recognition
-* **arXiv ID**: [`2612.19012v1`](https://arxiv.org/abs/2612.19012v1) | **Categories**: `cs.CV`
-* **Authors**: Ünsal Öztürk, Hatef Otroshi Shahreza, Sébastien Marcel
-* **Abstract**: Face recognition (FR) models are trained on millions of images, which creates potential privacy risks for the people in the training data. Differential privacy (DP) limits how much any single entry of the training data can change the trained model, up to a privacy budget $(\varepsilon, δ)$. We propo...
+### 📄 Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning
+* **arXiv ID**: [`2612.22924v1`](https://arxiv.org/abs/2612.22924v1) | **Categories**: `cs.CV`
+* **Authors**: Khiem Vuong, Nikhil Keetha, Johannes Schönberger, Lorenzo Bertoni
+* **Abstract**: Generating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes. Existing novel-view synthesis (NVS) methods often combine 3D reconstruction with video diffusion priors, but generate perspective videos with a narrow field of view. Current 36...
 
 
-### 📄 Monocular-Inertial Multi-Gate State Estimation for Real-Time Autonomous Drone Racing
-* **arXiv ID**: [`2612.19001v1`](https://arxiv.org/abs/2612.19001v1) | **Categories**: `cs.RO, cs.CV`
-* **Authors**: Rodrigo Da-Silva-Gomez, Javier Melero-Deza, Rafael Perez-Segui, Miguel Fernandez-Cortizas
-* **Abstract**: Autonomous drone racing requires traversing a known sequence of gates at high speed while localizing onboard without GPS, where small errors rapidly lead to failure. Visual-inertial odometry (VIO), the standard solution, accumulates drift and degrades under motion blur in aggressive flight. Gates at...
+### 📄 TorchTomo: Differentiable Scan Geometry for CT Self-Calibration and Motion Recovery
+* **arXiv ID**: [`2612.22915v1`](https://arxiv.org/abs/2612.22915v1) | **Categories**: `eess.IV, cs.CV, cs.MS, physics.med-ph`
+* **Authors**: Mehmet Ozan Unal, Hasan Taşkın, Metin Ertas, Isa Yildirim
+* **Abstract**: Computed tomography (CT) reconstruction assumes a known scan geometry, but a center-of-rotation offset or patient motion violates this assumption and produces double or blurred edges. Prior work derives geometry gradients through filtered backprojection (FBP) and through forward and back projection ...
 
 
 

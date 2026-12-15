@@ -3,7 +3,7 @@
   "cadence": "Daily Intelligence Run (3x UTC)",
   "status": "Active / Nominal Baseline",
   "sector": "3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES",
-  "generated_at": "2026-12-15 01:18 UTC",
+  "generated_at": "2026-12-15 11:12 UTC",
   "metrics": {
     "sev_1": {
       "level": "SEV-1: NOMINAL",
@@ -229,87 +229,88 @@
   ],
   "arxiv_research": [
     {
-      "arxiv_id": "2612.19038v1",
-      "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
-      "categories": [
-        "cs.CV"
-      ],
-      "summary": "Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing MLLMs remain fundamentally 2D-centric. These paradigms are insufficient for spatial intelligence sy...",
-      "authors": [
-        "Dingkang Liang",
-        "Sifan Tu",
-        "Yilin Zhao",
-        "Luofei Tan"
-      ],
-      "url": "https://arxiv.org/abs/2612.19038v1",
-      "published_date": "2026-12-11"
-    },
-    {
-      "arxiv_id": "2612.19037v1",
-      "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
+      "arxiv_id": "2612.22951v1",
+      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
       "categories": [
         "cs.CV",
         "cs.AI"
       ],
-      "summary": "Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how well they can understand complex visual artifacts and construct practical engineering designs. We introduce SCHetch, a benchmark for verifiable printed circuit board (PCB) schematic ...",
+      "summary": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state...",
       "authors": [
-        "Qinpei Luo",
-        "Ruichun Ma",
-        "Xinyu Zhang",
-        "Lili Qiu"
+        "Canyu Zhao",
+        "Xunzhi Xiang",
+        "Zhu Yu",
+        "Wenbo Hu"
       ],
-      "url": "https://arxiv.org/abs/2612.19037v1",
-      "published_date": "2026-12-11"
+      "url": "https://arxiv.org/abs/2612.22951v1",
+      "published_date": "2026-12-14"
     },
     {
-      "arxiv_id": "2612.19034v1",
-      "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
-      "categories": [
-        "cs.RO",
-        "cs.AI",
-        "cs.CV"
-      ],
-      "summary": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these...",
-      "authors": [
-        "Sara Pieri",
-        "Paul Pacaud",
-        "Josef Sivic",
-        "Shizhe Chen"
-      ],
-      "url": "https://arxiv.org/abs/2612.19034v1",
-      "published_date": "2026-12-11"
-    },
-    {
-      "arxiv_id": "2612.19012v1",
-      "title": "FaceDiP: Identity-Level Differential Privacy for Massive Scale Open-Set Face Recognition",
+      "arxiv_id": "2612.22942v1",
+      "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
       "categories": [
         "cs.CV"
       ],
-      "summary": "Face recognition (FR) models are trained on millions of images, which creates potential privacy risks for the people in the training data. Differential privacy (DP) limits how much any single entry of the training data can change the trained model, up to a privacy budget $(\\varepsilon, δ)$. We propo...",
+      "summary": "We present Track Action Model (TAM), which repurposes a pretrained video-diffusion 3D point tracker into a manipulation policy. From a single RGB-D observation and an instruction, TAM forecasts dense 3D scene motion anchored to the initial scene, and its action head reads these motion latents at tas...",
       "authors": [
-        "Ünsal Öztürk",
-        "Hatef Otroshi Shahreza",
-        "Sébastien Marcel"
+        "Jini Yang",
+        "Chenglin Cui",
+        "Seungryong Kim",
+        "Changjae Oh"
       ],
-      "url": "https://arxiv.org/abs/2612.19012v1",
-      "published_date": "2026-12-11"
+      "url": "https://arxiv.org/abs/2612.22942v1",
+      "published_date": "2026-12-14"
     },
     {
-      "arxiv_id": "2612.19001v1",
-      "title": "Monocular-Inertial Multi-Gate State Estimation for Real-Time Autonomous Drone Racing",
+      "arxiv_id": "2612.22925v1",
+      "title": "GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors",
       "categories": [
-        "cs.RO",
         "cs.CV"
       ],
-      "summary": "Autonomous drone racing requires traversing a known sequence of gates at high speed while localizing onboard without GPS, where small errors rapidly lead to failure. Visual-inertial odometry (VIO), the standard solution, accumulates drift and degrades under motion blur in aggressive flight. Gates at...",
+      "summary": "Most multi-view feed-forward 3D reconstruction models build on image encoders pretrained through self-distillation (e.g., DINO). We show that video diffusion models offer a stronger foundation for scaling 3D reconstruction, delivering greater gains in geometric accuracy as pretrained model capacity ...",
       "authors": [
-        "Rodrigo Da-Silva-Gomez",
-        "Javier Melero-Deza",
-        "Rafael Perez-Segui",
-        "Miguel Fernandez-Cortizas"
+        "Qi Wu",
+        "Tarasha Khurana",
+        "Deva Ramanan",
+        "Khiem Vuong"
       ],
-      "url": "https://arxiv.org/abs/2612.19001v1",
-      "published_date": "2026-12-11"
+      "url": "https://arxiv.org/abs/2612.22925v1",
+      "published_date": "2026-12-14"
+    },
+    {
+      "arxiv_id": "2612.22924v1",
+      "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+      "categories": [
+        "cs.CV"
+      ],
+      "summary": "Generating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes. Existing novel-view synthesis (NVS) methods often combine 3D reconstruction with video diffusion priors, but generate perspective videos with a narrow field of view. Current 36...",
+      "authors": [
+        "Khiem Vuong",
+        "Nikhil Keetha",
+        "Johannes Schönberger",
+        "Lorenzo Bertoni"
+      ],
+      "url": "https://arxiv.org/abs/2612.22924v1",
+      "published_date": "2026-12-14"
+    },
+    {
+      "arxiv_id": "2612.22915v1",
+      "title": "TorchTomo: Differentiable Scan Geometry for CT Self-Calibration and Motion Recovery",
+      "categories": [
+        "eess.IV",
+        "cs.CV",
+        "cs.MS",
+        "physics.med-ph"
+      ],
+      "summary": "Computed tomography (CT) reconstruction assumes a known scan geometry, but a center-of-rotation offset or patient motion violates this assumption and produces double or blurred edges. Prior work derives geometry gradients through filtered backprojection (FBP) and through forward and back projection ...",
+      "authors": [
+        "Mehmet Ozan Unal",
+        "Hasan Taşkın",
+        "Metin Ertas",
+        "Isa Yildirim"
+      ],
+      "url": "https://arxiv.org/abs/2612.22915v1",
+      "published_date": "2026-12-14"
     }
   ]
 }
