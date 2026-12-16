@@ -3,7 +3,7 @@
   "cadence": "Daily Intelligence Run (3x UTC)",
   "status": "Active / Nominal Baseline",
   "sector": "3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES",
-  "generated_at": "2026-12-15 11:12 UTC",
+  "generated_at": "2026-12-16 06:54 UTC",
   "metrics": {
     "sev_1": {
       "level": "SEV-1: NOMINAL",
@@ -229,88 +229,87 @@
   ],
   "arxiv_research": [
     {
-      "arxiv_id": "2612.22951v1",
-      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+      "arxiv_id": "2612.25148v1",
+      "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
       "categories": [
         "cs.CV",
         "cs.AI"
       ],
-      "summary": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state...",
+      "summary": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist across many frames. We pr...",
       "authors": [
-        "Canyu Zhao",
-        "Xunzhi Xiang",
-        "Zhu Yu",
-        "Wenbo Hu"
+        "Ardalan Aryashad",
+        "Parsa Razmara",
+        "Tina Khezresmaeilzadeh",
+        "Sajjad Ghiasvand"
       ],
-      "url": "https://arxiv.org/abs/2612.22951v1",
-      "published_date": "2026-12-14"
+      "url": "https://arxiv.org/abs/2612.25148v1",
+      "published_date": "2026-12-15"
     },
     {
-      "arxiv_id": "2612.22942v1",
-      "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+      "arxiv_id": "2612.25145v1",
+      "title": "MapSplat: Feed-Forward Geometry Beyond Visible Surfaces",
       "categories": [
         "cs.CV"
       ],
-      "summary": "We present Track Action Model (TAM), which repurposes a pretrained video-diffusion 3D point tracker into a manipulation policy. From a single RGB-D observation and an instruction, TAM forecasts dense 3D scene motion anchored to the initial scene, and its action head reads these motion latents at tas...",
+      "summary": "Multi-view feed-forward networks have revolutionized the field of geometric reconstruction, typically by predicting depth (or point) maps and cameras for each of N input views. These methods are inherently 2.5D in that they are trained to predict only visible surfaces in each input view, with no sig...",
       "authors": [
-        "Jini Yang",
-        "Chenglin Cui",
-        "Seungryong Kim",
-        "Changjae Oh"
-      ],
-      "url": "https://arxiv.org/abs/2612.22942v1",
-      "published_date": "2026-12-14"
-    },
-    {
-      "arxiv_id": "2612.22925v1",
-      "title": "GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors",
-      "categories": [
-        "cs.CV"
-      ],
-      "summary": "Most multi-view feed-forward 3D reconstruction models build on image encoders pretrained through self-distillation (e.g., DINO). We show that video diffusion models offer a stronger foundation for scaling 3D reconstruction, delivering greater gains in geometric accuracy as pretrained model capacity ...",
-      "authors": [
-        "Qi Wu",
-        "Tarasha Khurana",
-        "Deva Ramanan",
-        "Khiem Vuong"
-      ],
-      "url": "https://arxiv.org/abs/2612.22925v1",
-      "published_date": "2026-12-14"
-    },
-    {
-      "arxiv_id": "2612.22924v1",
-      "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
-      "categories": [
-        "cs.CV"
-      ],
-      "summary": "Generating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes. Existing novel-view synthesis (NVS) methods often combine 3D reconstruction with video diffusion priors, but generate perspective videos with a narrow field of view. Current 36...",
-      "authors": [
-        "Khiem Vuong",
+        "Mehar Khurana",
         "Nikhil Keetha",
-        "Johannes Schönberger",
-        "Lorenzo Bertoni"
+        "Khiem Vuong",
+        "Marcel Schreiber"
       ],
-      "url": "https://arxiv.org/abs/2612.22924v1",
-      "published_date": "2026-12-14"
+      "url": "https://arxiv.org/abs/2612.25145v1",
+      "published_date": "2026-12-15"
     },
     {
-      "arxiv_id": "2612.22915v1",
-      "title": "TorchTomo: Differentiable Scan Geometry for CT Self-Calibration and Motion Recovery",
+      "arxiv_id": "2612.25141v1",
+      "title": "SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards",
       "categories": [
-        "eess.IV",
         "cs.CV",
-        "cs.MS",
-        "physics.med-ph"
+        "cs.CL"
       ],
-      "summary": "Computed tomography (CT) reconstruction assumes a known scan geometry, but a center-of-rotation offset or patient motion violates this assumption and produces double or blurred edges. Prior work derives geometry gradients through filtered backprojection (FBP) and through forward and back projection ...",
+      "summary": "Unified multimodal models (UMMs) integrate multimodal understanding and image generation within a single model, but improving safety across both capabilities while preserving utility remains challenging. Our analysis shows that directly optimizing both tasks with GRPO and safety rewards improves und...",
       "authors": [
-        "Mehmet Ozan Unal",
-        "Hasan Taşkın",
-        "Metin Ertas",
-        "Isa Yildirim"
+        "Viet Nguyen",
+        "Chi Tran",
+        "Anh Nguyen",
+        "Vishal M. Patel"
       ],
-      "url": "https://arxiv.org/abs/2612.22915v1",
-      "published_date": "2026-12-14"
+      "url": "https://arxiv.org/abs/2612.25141v1",
+      "published_date": "2026-12-15"
+    },
+    {
+      "arxiv_id": "2612.25140v1",
+      "title": "Tour the World Using Internet Photos",
+      "categories": [
+        "cs.CV"
+      ],
+      "summary": "Rendering smooth flythroughs from a few Internet photos is hard: the photos cover the scene sparsely and vary in lighting, weather, and transient content. Reconstruction methods are faithful to the observed views but require dense view coverage, while generative models produce sharp frames but can h...",
+      "authors": [
+        "Laith Tahboub",
+        "Vinayak Gupta",
+        "Hadi Alzayer",
+        "Jia-Bin Huang"
+      ],
+      "url": "https://arxiv.org/abs/2612.25140v1",
+      "published_date": "2026-12-15"
+    },
+    {
+      "arxiv_id": "2612.25139v1",
+      "title": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "summary": "Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights separately for each target sparsity, or train the network itself to support several sparsities. We prop...",
+      "authors": [
+        "Walter Simoncini",
+        "Dheeraj Varghese",
+        "Pedro M. P. Curvo",
+        "Gertjan J. Burghouts"
+      ],
+      "url": "https://arxiv.org/abs/2612.25139v1",
+      "published_date": "2026-12-15"
     }
   ]
 }

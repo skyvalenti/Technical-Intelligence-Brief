@@ -23,7 +23,7 @@ An automated, schema-validated intelligence ingestion engine tracking 3D platfor
 
 > **Dispatch ID**: `SKY-TIB-2026-08-23-0942Z`  
 > **Sector**: `3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES`  
-> **Generated Timestamp**: `2026-12-15 11:12 UTC`  
+> **Generated Timestamp**: `2026-12-16 06:54 UTC`  
 > **Validation Status**: `Active / Nominal Baseline`
 
 ---
@@ -100,34 +100,34 @@ MoonRay ASWF v1.0 MaterialX deployment integrates with ERC-721/ERC-6551 3D asset
 ## 5. Academic Research & Open Lineages
 
 
-### 📄 Just-in-Time Worlds: An Agentic World Model That Grows Where You Go
-* **arXiv ID**: [`2612.22951v1`](https://arxiv.org/abs/2612.22951v1) | **Categories**: `cs.CV, cs.AI`
-* **Authors**: Canyu Zhao, Xunzhi Xiang, Zhu Yu, Wenbo Hu
-* **Abstract**: We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state...
+### 📄 ReSight: Agentic Tracking for Referring Video Object Segmentation
+* **arXiv ID**: [`2612.25148v1`](https://arxiv.org/abs/2612.25148v1) | **Categories**: `cs.CV, cs.AI`
+* **Authors**: Ardalan Aryashad, Parsa Razmara, Tina Khezresmaeilzadeh, Sajjad Ghiasvand
+* **Abstract**: Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist across many frames. We pr...
 
 
-### 📄 Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy
-* **arXiv ID**: [`2612.22942v1`](https://arxiv.org/abs/2612.22942v1) | **Categories**: `cs.CV`
-* **Authors**: Jini Yang, Chenglin Cui, Seungryong Kim, Changjae Oh
-* **Abstract**: We present Track Action Model (TAM), which repurposes a pretrained video-diffusion 3D point tracker into a manipulation policy. From a single RGB-D observation and an instruction, TAM forecasts dense 3D scene motion anchored to the initial scene, and its action head reads these motion latents at tas...
+### 📄 MapSplat: Feed-Forward Geometry Beyond Visible Surfaces
+* **arXiv ID**: [`2612.25145v1`](https://arxiv.org/abs/2612.25145v1) | **Categories**: `cs.CV`
+* **Authors**: Mehar Khurana, Nikhil Keetha, Khiem Vuong, Marcel Schreiber
+* **Abstract**: Multi-view feed-forward networks have revolutionized the field of geometric reconstruction, typically by predicting depth (or point) maps and cameras for each of N input views. These methods are inherently 2.5D in that they are trained to predict only visible surfaces in each input view, with no sig...
 
 
-### 📄 GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors
-* **arXiv ID**: [`2612.22925v1`](https://arxiv.org/abs/2612.22925v1) | **Categories**: `cs.CV`
-* **Authors**: Qi Wu, Tarasha Khurana, Deva Ramanan, Khiem Vuong
-* **Abstract**: Most multi-view feed-forward 3D reconstruction models build on image encoders pretrained through self-distillation (e.g., DINO). We show that video diffusion models offer a stronger foundation for scaling 3D reconstruction, delivering greater gains in geometric accuracy as pretrained model capacity ...
+### 📄 SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards
+* **arXiv ID**: [`2612.25141v1`](https://arxiv.org/abs/2612.25141v1) | **Categories**: `cs.CV, cs.CL`
+* **Authors**: Viet Nguyen, Chi Tran, Anh Nguyen, Vishal M. Patel
+* **Abstract**: Unified multimodal models (UMMs) integrate multimodal understanding and image generation within a single model, but improving safety across both capabilities while preserving utility remains challenging. Our analysis shows that directly optimizing both tasks with GRPO and safety rewards improves und...
 
 
-### 📄 Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning
-* **arXiv ID**: [`2612.22924v1`](https://arxiv.org/abs/2612.22924v1) | **Categories**: `cs.CV`
-* **Authors**: Khiem Vuong, Nikhil Keetha, Johannes Schönberger, Lorenzo Bertoni
-* **Abstract**: Generating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes. Existing novel-view synthesis (NVS) methods often combine 3D reconstruction with video diffusion priors, but generate perspective videos with a narrow field of view. Current 36...
+### 📄 Tour the World Using Internet Photos
+* **arXiv ID**: [`2612.25140v1`](https://arxiv.org/abs/2612.25140v1) | **Categories**: `cs.CV`
+* **Authors**: Laith Tahboub, Vinayak Gupta, Hadi Alzayer, Jia-Bin Huang
+* **Abstract**: Rendering smooth flythroughs from a few Internet photos is hard: the photos cover the scene sparsely and vary in lighting, weather, and transient content. Reconstruction methods are faithful to the observed views but require dense view coverage, while generative models produce sharp frames but can h...
 
 
-### 📄 TorchTomo: Differentiable Scan Geometry for CT Self-Calibration and Motion Recovery
-* **arXiv ID**: [`2612.22915v1`](https://arxiv.org/abs/2612.22915v1) | **Categories**: `eess.IV, cs.CV, cs.MS, physics.med-ph`
-* **Authors**: Mehmet Ozan Unal, Hasan Taşkın, Metin Ertas, Isa Yildirim
-* **Abstract**: Computed tomography (CT) reconstruction assumes a known scan geometry, but a center-of-rotation offset or patient motion violates this assumption and produces double or blurred edges. Prior work derives geometry gradients through filtered backprojection (FBP) and through forward and back projection ...
+### 📄 BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget
+* **arXiv ID**: [`2612.25139v1`](https://arxiv.org/abs/2612.25139v1) | **Categories**: `cs.CV, cs.LG`
+* **Authors**: Walter Simoncini, Dheeraj Varghese, Pedro M. P. Curvo, Gertjan J. Burghouts
+* **Abstract**: Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights separately for each target sparsity, or train the network itself to support several sparsities. We prop...
 
 
 
