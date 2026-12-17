@@ -23,7 +23,7 @@ An automated, schema-validated intelligence ingestion engine tracking 3D platfor
 
 > **Dispatch ID**: `SKY-TIB-2026-08-23-0942Z`  
 > **Sector**: `3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES`  
-> **Generated Timestamp**: `2026-12-16 22:04 UTC`  
+> **Generated Timestamp**: `2026-12-17 12:31 UTC`  
 > **Validation Status**: `Active / Nominal Baseline`
 
 ---
@@ -100,34 +100,34 @@ MoonRay ASWF v1.0 MaterialX deployment integrates with ERC-721/ERC-6551 3D asset
 ## 5. Academic Research & Open Lineages
 
 
-### 📄 ReSight: Agentic Tracking for Referring Video Object Segmentation
-* **arXiv ID**: [`2612.25148v1`](https://arxiv.org/abs/2612.25148v1) | **Categories**: `cs.CV, cs.AI`
-* **Authors**: Ardalan Aryashad, Parsa Razmara, Tina Khezresmaeilzadeh, Sajjad Ghiasvand
-* **Abstract**: Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist across many frames. We pr...
+### 📄 Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis
+* **arXiv ID**: [`2612.27231v1`](https://arxiv.org/abs/2612.27231v1) | **Categories**: `cs.CV, cs.AI, cs.MM`
+* **Authors**: Shilong Zhang, Shoufa Chen, Yatai Ji, Hui Ding
+* **Abstract**: The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the ...
 
 
-### 📄 MapSplat: Feed-Forward Geometry Beyond Visible Surfaces
-* **arXiv ID**: [`2612.25145v1`](https://arxiv.org/abs/2612.25145v1) | **Categories**: `cs.CV`
-* **Authors**: Mehar Khurana, Nikhil Keetha, Khiem Vuong, Marcel Schreiber
-* **Abstract**: Multi-view feed-forward networks have revolutionized the field of geometric reconstruction, typically by predicting depth (or point) maps and cameras for each of N input views. These methods are inherently 2.5D in that they are trained to predict only visible surfaces in each input view, with no sig...
+### 📄 Cardea: Learning How Much Robot Policies Should Rely on Imagination
+* **arXiv ID**: [`2612.27229v1`](https://arxiv.org/abs/2612.27229v1) | **Categories**: `cs.RO, cs.CV`
+* **Authors**: Xiuyu Yang, Haoyu Zhen, Yuncong Yang, Junyi Cao
+* **Abstract**: Joint video-action models, or world action models, generate an imagined future with each action chunk, which their actions attend to. The joint-modeling policy always fully relies on it and the video-free policy never does, yet neither is best on every task. We present Cardea, which learns how much ...
 
 
-### 📄 SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards
-* **arXiv ID**: [`2612.25141v1`](https://arxiv.org/abs/2612.25141v1) | **Categories**: `cs.CV, cs.CL`
-* **Authors**: Viet Nguyen, Chi Tran, Anh Nguyen, Vishal M. Patel
-* **Abstract**: Unified multimodal models (UMMs) integrate multimodal understanding and image generation within a single model, but improving safety across both capabilities while preserving utility remains challenging. Our analysis shows that directly optimizing both tasks with GRPO and safety rewards improves und...
+### 📄 OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning
+* **arXiv ID**: [`2612.27228v1`](https://arxiv.org/abs/2612.27228v1) | **Categories**: `cs.CV`
+* **Authors**: Zhongxiao Cong, Alan Z. Song, Andrew Owens, Shubham Tulsiani
+* **Abstract**: Feed-forward visual geometry models have steadily improved by training on ever-larger 3D-labeled datasets, with recent systems using millions of annotated sequences. However, such data is costly to obtain, and often proprietary, making these systems difficult to reproduce and study. We hypothesize t...
 
 
-### 📄 Tour the World Using Internet Photos
-* **arXiv ID**: [`2612.25140v1`](https://arxiv.org/abs/2612.25140v1) | **Categories**: `cs.CV`
-* **Authors**: Laith Tahboub, Vinayak Gupta, Hadi Alzayer, Jia-Bin Huang
-* **Abstract**: Rendering smooth flythroughs from a few Internet photos is hard: the photos cover the scene sparsely and vary in lighting, weather, and transient content. Reconstruction methods are faithful to the observed views but require dense view coverage, while generative models produce sharp frames but can h...
+### 📄 MOSAIC: Benchmarking Late-Bound Robotic Manipulation
+* **arXiv ID**: [`2612.27226v1`](https://arxiv.org/abs/2612.27226v1) | **Categories**: `cs.RO, cs.AI, cs.CV`
+* **Authors**: Tingyi Yang, Yinghua Zhou, Hao Gu, Hao Dong
+* **Abstract**: Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a t...
 
 
-### 📄 BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget
-* **arXiv ID**: [`2612.25139v1`](https://arxiv.org/abs/2612.25139v1) | **Categories**: `cs.CV, cs.LG`
-* **Authors**: Walter Simoncini, Dheeraj Varghese, Pedro M. P. Curvo, Gertjan J. Burghouts
-* **Abstract**: Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights separately for each target sparsity, or train the network itself to support several sparsities. We prop...
+### 📄 NanoRelive: Interactive Video Replay in Real Time
+* **arXiv ID**: [`2612.27224v1`](https://arxiv.org/abs/2612.27224v1) | **Categories**: `cs.CV`
+* **Authors**: Yue Chen, Xingyu Chen, Kaicheng Yu, Gerard Pons-Moll
+* **Abstract**: Interacting with a captured video requires faithful visual feedback as users change the camera, revisit moments, and edit objects. We present NanoRelive, a framework for real-time video replay across diverse real-world scenes. Our key insight is to store the world in an editable scene proxy and comp...
 
 
 

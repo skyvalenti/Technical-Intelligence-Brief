@@ -3,7 +3,7 @@
   "cadence": "Daily Intelligence Run (3x UTC)",
   "status": "Active / Nominal Baseline",
   "sector": "3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES",
-  "generated_at": "2026-12-16 22:04 UTC",
+  "generated_at": "2026-12-17 12:31 UTC",
   "metrics": {
     "sev_1": {
       "level": "SEV-1: NOMINAL",
@@ -229,87 +229,89 @@
   ],
   "arxiv_research": [
     {
-      "arxiv_id": "2612.25148v1",
-      "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
+      "arxiv_id": "2612.27231v1",
+      "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
       "categories": [
         "cs.CV",
-        "cs.AI"
+        "cs.AI",
+        "cs.MM"
       ],
-      "summary": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist across many frames. We pr...",
+      "summary": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the ...",
       "authors": [
-        "Ardalan Aryashad",
-        "Parsa Razmara",
-        "Tina Khezresmaeilzadeh",
-        "Sajjad Ghiasvand"
+        "Shilong Zhang",
+        "Shoufa Chen",
+        "Yatai Ji",
+        "Hui Ding"
       ],
-      "url": "https://arxiv.org/abs/2612.25148v1",
-      "published_date": "2026-12-15"
+      "url": "https://arxiv.org/abs/2612.27231v1",
+      "published_date": "2026-12-16"
     },
     {
-      "arxiv_id": "2612.25145v1",
-      "title": "MapSplat: Feed-Forward Geometry Beyond Visible Surfaces",
+      "arxiv_id": "2612.27229v1",
+      "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "summary": "Joint video-action models, or world action models, generate an imagined future with each action chunk, which their actions attend to. The joint-modeling policy always fully relies on it and the video-free policy never does, yet neither is best on every task. We present Cardea, which learns how much ...",
+      "authors": [
+        "Xiuyu Yang",
+        "Haoyu Zhen",
+        "Yuncong Yang",
+        "Junyi Cao"
+      ],
+      "url": "https://arxiv.org/abs/2612.27229v1",
+      "published_date": "2026-12-16"
+    },
+    {
+      "arxiv_id": "2612.27228v1",
+      "title": "OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning",
       "categories": [
         "cs.CV"
       ],
-      "summary": "Multi-view feed-forward networks have revolutionized the field of geometric reconstruction, typically by predicting depth (or point) maps and cameras for each of N input views. These methods are inherently 2.5D in that they are trained to predict only visible surfaces in each input view, with no sig...",
+      "summary": "Feed-forward visual geometry models have steadily improved by training on ever-larger 3D-labeled datasets, with recent systems using millions of annotated sequences. However, such data is costly to obtain, and often proprietary, making these systems difficult to reproduce and study. We hypothesize t...",
       "authors": [
-        "Mehar Khurana",
-        "Nikhil Keetha",
-        "Khiem Vuong",
-        "Marcel Schreiber"
+        "Zhongxiao Cong",
+        "Alan Z. Song",
+        "Andrew Owens",
+        "Shubham Tulsiani"
       ],
-      "url": "https://arxiv.org/abs/2612.25145v1",
-      "published_date": "2026-12-15"
+      "url": "https://arxiv.org/abs/2612.27228v1",
+      "published_date": "2026-12-16"
     },
     {
-      "arxiv_id": "2612.25141v1",
-      "title": "SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards",
+      "arxiv_id": "2612.27226v1",
+      "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
       "categories": [
-        "cs.CV",
-        "cs.CL"
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
       ],
-      "summary": "Unified multimodal models (UMMs) integrate multimodal understanding and image generation within a single model, but improving safety across both capabilities while preserving utility remains challenging. Our analysis shows that directly optimizing both tasks with GRPO and safety rewards improves und...",
+      "summary": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a t...",
       "authors": [
-        "Viet Nguyen",
-        "Chi Tran",
-        "Anh Nguyen",
-        "Vishal M. Patel"
+        "Tingyi Yang",
+        "Yinghua Zhou",
+        "Hao Gu",
+        "Hao Dong"
       ],
-      "url": "https://arxiv.org/abs/2612.25141v1",
-      "published_date": "2026-12-15"
+      "url": "https://arxiv.org/abs/2612.27226v1",
+      "published_date": "2026-12-16"
     },
     {
-      "arxiv_id": "2612.25140v1",
-      "title": "Tour the World Using Internet Photos",
+      "arxiv_id": "2612.27224v1",
+      "title": "NanoRelive: Interactive Video Replay in Real Time",
       "categories": [
         "cs.CV"
       ],
-      "summary": "Rendering smooth flythroughs from a few Internet photos is hard: the photos cover the scene sparsely and vary in lighting, weather, and transient content. Reconstruction methods are faithful to the observed views but require dense view coverage, while generative models produce sharp frames but can h...",
+      "summary": "Interacting with a captured video requires faithful visual feedback as users change the camera, revisit moments, and edit objects. We present NanoRelive, a framework for real-time video replay across diverse real-world scenes. Our key insight is to store the world in an editable scene proxy and comp...",
       "authors": [
-        "Laith Tahboub",
-        "Vinayak Gupta",
-        "Hadi Alzayer",
-        "Jia-Bin Huang"
+        "Yue Chen",
+        "Xingyu Chen",
+        "Kaicheng Yu",
+        "Gerard Pons-Moll"
       ],
-      "url": "https://arxiv.org/abs/2612.25140v1",
-      "published_date": "2026-12-15"
-    },
-    {
-      "arxiv_id": "2612.25139v1",
-      "title": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
-      "categories": [
-        "cs.CV",
-        "cs.LG"
-      ],
-      "summary": "Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights separately for each target sparsity, or train the network itself to support several sparsities. We prop...",
-      "authors": [
-        "Walter Simoncini",
-        "Dheeraj Varghese",
-        "Pedro M. P. Curvo",
-        "Gertjan J. Burghouts"
-      ],
-      "url": "https://arxiv.org/abs/2612.25139v1",
-      "published_date": "2026-12-15"
+      "url": "https://arxiv.org/abs/2612.27224v1",
+      "published_date": "2026-12-16"
     }
   ]
 }
