@@ -23,7 +23,7 @@ An automated, schema-validated intelligence ingestion engine tracking 3D platfor
 
 > **Dispatch ID**: `SKY-TIB-2026-08-23-0942Z`  
 > **Sector**: `3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES`  
-> **Generated Timestamp**: `2026-12-19 01:02 UTC`  
+> **Generated Timestamp**: `2026-12-19 11:36 UTC`  
 > **Validation Status**: `Active / Nominal Baseline`
 
 ---
@@ -100,22 +100,34 @@ MoonRay ASWF v1.0 MaterialX deployment integrates with ERC-721/ERC-6551 3D asset
 ## 5. Academic Research & Open Lineages
 
 
-### 📄 Continuous Normalization in Neural Radiance Relighting
-* **arXiv ID**: [`2502.14890`](https://arxiv.org/abs/2502.14890) | **Categories**: `cs.GR, cs.CV`
-* **Authors**: V. Chen, K. Sunder, A. Mercier
-* **Abstract**: Presents exact gradient reconstruction for hybrid multi-bounce radiance caching across real-time neural viewport delegates.
+### 📄 AMoMo: The Future as a Query for World Motion Models
+* **arXiv ID**: [`2612.29449v1`](https://arxiv.org/abs/2612.29449v1) | **Categories**: `cs.CV`
+* **Authors**: Xiaoqian Liang, Hongyuan Chen, Yongshan Zhu, Binbin Huang
+* **Abstract**: We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the ob...
 
 
-### 📄 Sparse Kernel Voxelization for OpenVDB Hierarchies
-* **arXiv ID**: [`2502.09102`](https://arxiv.org/abs/2502.09102) | **Categories**: `cs.GR, cs.DC`
-* **Authors**: E. Rostova, L. Thorne
-* **Abstract**: Accelerates hierarchical level-set sparse grid conversions by 4.2x utilizing direct unified memory addressing on Hopper architectures.
+### 📄 RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking
+* **arXiv ID**: [`2612.29448v1`](https://arxiv.org/abs/2612.29448v1) | **Categories**: `cs.CV`
+* **Authors**: Connor Dunlop, Pinar Yanardag
+* **Abstract**: Group Relative Policy Optimization (GRPO) has driven remarkable progress in aligning large language models, but extending it to video diffusion models remains a severe bottleneck. The most efficient video samplers are flow-matching models built on deterministic ODE-based generative processes, and th...
 
 
-### 📄 Deterministic MaterialX Shader Translation in WebGPU
-* **arXiv ID**: [`2501.19230`](https://arxiv.org/abs/2501.19230) | **Categories**: `cs.GR`
-* **Authors**: M. Tanaka, J. Doe
-* **Abstract**: A zero-runtime WebAssembly transpiler for MaterialX standard node graphs targeting WGSL rasterization pipelines.
+### 📄 Self-Sparsifying Representations in Joint-Embedding Predictive Architectures
+* **arXiv ID**: [`2612.29447v1`](https://arxiv.org/abs/2612.29447v1) | **Categories**: `cs.CV, cs.LG`
+* **Authors**: Shravan Venkatraman, Abdelrahman Shaker, Rao Muhammad Anwer, Salman Khan
+* **Abstract**: Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of this degradation is an optimization cost rather than a limit of the sparse code, as...
+
+
+### 📄 Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring
+* **arXiv ID**: [`2612.29444v1`](https://arxiv.org/abs/2612.29444v1) | **Categories**: `cs.CV, cs.AI`
+* **Authors**: Umair Nawaz, Ufaq Khan, Abdelrahman M. Shaker, Muhammad Haris Khan
+* **Abstract**: Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defect-Adaptive Reanchori...
+
+
+### 📄 OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation
+* **arXiv ID**: [`2612.29445v1`](https://arxiv.org/abs/2612.29445v1) | **Categories**: `cs.CV`
+* **Authors**: Tahira Kazimi, Connor Dunlop, Shubhankar Borse, Munawar Hayat
+* **Abstract**: Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynamics. This challenge becomes more pronounced when multiple physical events unfold simultaneously: models may entangle distinct behaviors, assigning the effects of one event t...
 
 
 
