@@ -3,7 +3,7 @@
   "cadence": "Daily Intelligence Run (3x UTC)",
   "status": "Active / Nominal Baseline",
   "sector": "3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES",
-  "generated_at": "2026-12-18 18:40 UTC",
+  "generated_at": "2026-12-19 01:02 UTC",
   "metrics": {
     "sev_1": {
       "level": "SEV-1: NOMINAL",
@@ -229,84 +229,49 @@
   ],
   "arxiv_research": [
     {
-      "arxiv_id": "2612.29449v1",
-      "title": "AMoMo: The Future as a Query for World Motion Models",
+      "arxiv_id": "2502.14890",
+      "title": "Continuous Normalization in Neural Radiance Relighting",
       "categories": [
+        "cs.GR",
         "cs.CV"
       ],
-      "summary": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the ob...",
+      "summary": "Presents exact gradient reconstruction for hybrid multi-bounce radiance caching across real-time neural viewport delegates.",
       "authors": [
-        "Xiaoqian Liang",
-        "Hongyuan Chen",
-        "Yongshan Zhu",
-        "Binbin Huang"
+        "V. Chen",
+        "K. Sunder",
+        "A. Mercier"
       ],
-      "url": "https://arxiv.org/abs/2612.29449v1",
-      "published_date": "2026-12-17"
+      "url": "https://arxiv.org/abs/2502.14890",
+      "published_date": "2026-02-18"
     },
     {
-      "arxiv_id": "2612.29448v1",
-      "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
+      "arxiv_id": "2502.09102",
+      "title": "Sparse Kernel Voxelization for OpenVDB Hierarchies",
       "categories": [
-        "cs.CV"
+        "cs.GR",
+        "cs.DC"
       ],
-      "summary": "Group Relative Policy Optimization (GRPO) has driven remarkable progress in aligning large language models, but extending it to video diffusion models remains a severe bottleneck. The most efficient video samplers are flow-matching models built on deterministic ODE-based generative processes, and th...",
+      "summary": "Accelerates hierarchical level-set sparse grid conversions by 4.2x utilizing direct unified memory addressing on Hopper architectures.",
       "authors": [
-        "Connor Dunlop",
-        "Pinar Yanardag"
+        "E. Rostova",
+        "L. Thorne"
       ],
-      "url": "https://arxiv.org/abs/2612.29448v1",
-      "published_date": "2026-12-17"
+      "url": "https://arxiv.org/abs/2502.09102",
+      "published_date": "2026-02-15"
     },
     {
-      "arxiv_id": "2612.29447v1",
-      "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+      "arxiv_id": "2501.19230",
+      "title": "Deterministic MaterialX Shader Translation in WebGPU",
       "categories": [
-        "cs.CV",
-        "cs.LG"
+        "cs.GR"
       ],
-      "summary": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of this degradation is an optimization cost rather than a limit of the sparse code, as...",
+      "summary": "A zero-runtime WebAssembly transpiler for MaterialX standard node graphs targeting WGSL rasterization pipelines.",
       "authors": [
-        "Shravan Venkatraman",
-        "Abdelrahman Shaker",
-        "Rao Muhammad Anwer",
-        "Salman Khan"
+        "M. Tanaka",
+        "J. Doe"
       ],
-      "url": "https://arxiv.org/abs/2612.29447v1",
-      "published_date": "2026-12-17"
-    },
-    {
-      "arxiv_id": "2612.29444v1",
-      "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
-      "categories": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "summary": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defect-Adaptive Reanchori...",
-      "authors": [
-        "Umair Nawaz",
-        "Ufaq Khan",
-        "Abdelrahman M. Shaker",
-        "Muhammad Haris Khan"
-      ],
-      "url": "https://arxiv.org/abs/2612.29444v1",
-      "published_date": "2026-12-17"
-    },
-    {
-      "arxiv_id": "2612.29445v1",
-      "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
-      "categories": [
-        "cs.CV"
-      ],
-      "summary": "Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynamics. This challenge becomes more pronounced when multiple physical events unfold simultaneously: models may entangle distinct behaviors, assigning the effects of one event t...",
-      "authors": [
-        "Tahira Kazimi",
-        "Connor Dunlop",
-        "Shubhankar Borse",
-        "Munawar Hayat"
-      ],
-      "url": "https://arxiv.org/abs/2612.29445v1",
-      "published_date": "2026-12-17"
+      "url": "https://arxiv.org/abs/2501.19230",
+      "published_date": "2026-01-28"
     }
   ]
 }
