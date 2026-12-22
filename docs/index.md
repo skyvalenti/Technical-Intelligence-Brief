@@ -23,7 +23,7 @@ An automated, schema-validated intelligence ingestion engine tracking 3D platfor
 
 > **Dispatch ID**: `SKY-TIB-2026-08-23-0942Z`  
 > **Sector**: `3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES`  
-> **Generated Timestamp**: `2026-12-22 03:04 UTC`  
+> **Generated Timestamp**: `2026-12-22 13:37 UTC`  
 > **Validation Status**: `Active / Nominal Baseline`
 
 ---
@@ -100,22 +100,34 @@ MoonRay ASWF v1.0 MaterialX deployment integrates with ERC-721/ERC-6551 3D asset
 ## 5. Academic Research & Open Lineages
 
 
-### 📄 Continuous Normalization in Neural Radiance Relighting
-* **arXiv ID**: [`2502.14890`](https://arxiv.org/abs/2502.14890) | **Categories**: `cs.GR, cs.CV`
-* **Authors**: V. Chen, K. Sunder, A. Mercier
-* **Abstract**: Presents exact gradient reconstruction for hybrid multi-bounce radiance caching across real-time neural viewport delegates.
+### 📄 Atlas: Persistent Spatial Memory for Map-Grounded World Generation
+* **arXiv ID**: [`2612.35528v1`](https://arxiv.org/abs/2612.35528v1) | **Categories**: `cs.CV, cs.AI, cs.LG`
+* **Authors**: Alexander Pondaven, Jenny Seidenschwarz, Sirish Srinivasan, Philip Torr
+* **Abstract**: Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving...
 
 
-### 📄 Sparse Kernel Voxelization for OpenVDB Hierarchies
-* **arXiv ID**: [`2502.09102`](https://arxiv.org/abs/2502.09102) | **Categories**: `cs.GR, cs.DC`
-* **Authors**: E. Rostova, L. Thorne
-* **Abstract**: Accelerates hierarchical level-set sparse grid conversions by 4.2x utilizing direct unified memory addressing on Hopper architectures.
+### 📄 TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models
+* **arXiv ID**: [`2612.35525v1`](https://arxiv.org/abs/2612.35525v1) | **Categories**: `cs.CV`
+* **Authors**: Yufeng Yuan, Shuaiting Li, Jiahao Wang, Jingye Chen
+* **Abstract**: Causal world models enable interactive video generation under camera and action control, yet their Diffusion Transformer (DiT) backbones incur prohibitive memory footprints and strict latency bottlenecks. While weight-activation quantization effectively alleviates both costs in bi-directional video ...
 
 
-### 📄 Deterministic MaterialX Shader Translation in WebGPU
-* **arXiv ID**: [`2501.19230`](https://arxiv.org/abs/2501.19230) | **Categories**: `cs.GR`
-* **Authors**: M. Tanaka, J. Doe
-* **Abstract**: A zero-runtime WebAssembly transpiler for MaterialX standard node graphs targeting WGSL rasterization pipelines.
+### 📄 Omni-Agent: Harnessing Agents for Any Modality
+* **arXiv ID**: [`2612.35524v1`](https://arxiv.org/abs/2612.35524v1) | **Categories**: `cs.CV`
+* **Authors**: Hao Fei, Mingyang Hao, Tianjie Ju, Bobo Li
+* **Abstract**: The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open alm...
+
+
+### 📄 States Before Pixels: Large-scale Text-to-Video Generation in Representation Space
+* **arXiv ID**: [`2612.35523v1`](https://arxiv.org/abs/2612.35523v1) | **Categories**: `cs.CV`
+* **Authors**: Tianxing Wu, Yuanzheng Ci, Kaixin Ding, Xin Tao
+* **Abstract**: Video representations learned by vision foundation models encode scene semantics and dynamics as spatiotemporal world states beyond pixel appearance. While representation autoencoders have shown promise for image generation, representation-space video generation remains largely underexplored, with t...
+
+
+### 📄 Driving-LRM: 4D Large Reconstruction Model for Driving Scenes
+* **arXiv ID**: [`2612.35513v1`](https://arxiv.org/abs/2612.35513v1) | **Categories**: `cs.CV, cs.RO`
+* **Authors**: Junge Zhang, Yanqi Jia, Runze Liao, Xiangbo Gao
+* **Abstract**: High-fidelity driving simulation is essential for advancing autonomous driving systems in perception, planning, and policy learning. As simulation becomes a scalable alternative to real-world data collection, photorealistic and spatio-temporally consistent rendering is critical for bridging the sim-...
 
 
 

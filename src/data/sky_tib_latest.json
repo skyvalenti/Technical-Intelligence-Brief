@@ -3,7 +3,7 @@
   "cadence": "Daily Intelligence Run (3x UTC)",
   "status": "Active / Nominal Baseline",
   "sector": "3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES",
-  "generated_at": "2026-12-22 03:04 UTC",
+  "generated_at": "2026-12-22 13:37 UTC",
   "metrics": {
     "sev_1": {
       "level": "SEV-1: NOMINAL",
@@ -229,49 +229,87 @@
   ],
   "arxiv_research": [
     {
-      "arxiv_id": "2502.14890",
-      "title": "Continuous Normalization in Neural Radiance Relighting",
+      "arxiv_id": "2612.35528v1",
+      "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
       "categories": [
-        "cs.GR",
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "summary": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving...",
+      "authors": [
+        "Alexander Pondaven",
+        "Jenny Seidenschwarz",
+        "Sirish Srinivasan",
+        "Philip Torr"
+      ],
+      "url": "https://arxiv.org/abs/2612.35528v1",
+      "published_date": "2026-12-21"
+    },
+    {
+      "arxiv_id": "2612.35525v1",
+      "title": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
+      "categories": [
         "cs.CV"
       ],
-      "summary": "Presents exact gradient reconstruction for hybrid multi-bounce radiance caching across real-time neural viewport delegates.",
+      "summary": "Causal world models enable interactive video generation under camera and action control, yet their Diffusion Transformer (DiT) backbones incur prohibitive memory footprints and strict latency bottlenecks. While weight-activation quantization effectively alleviates both costs in bi-directional video ...",
       "authors": [
-        "V. Chen",
-        "K. Sunder",
-        "A. Mercier"
+        "Yufeng Yuan",
+        "Shuaiting Li",
+        "Jiahao Wang",
+        "Jingye Chen"
       ],
-      "url": "https://arxiv.org/abs/2502.14890",
-      "published_date": "2026-02-18"
+      "url": "https://arxiv.org/abs/2612.35525v1",
+      "published_date": "2026-12-21"
     },
     {
-      "arxiv_id": "2502.09102",
-      "title": "Sparse Kernel Voxelization for OpenVDB Hierarchies",
+      "arxiv_id": "2612.35524v1",
+      "title": "Omni-Agent: Harnessing Agents for Any Modality",
       "categories": [
-        "cs.GR",
-        "cs.DC"
+        "cs.CV"
       ],
-      "summary": "Accelerates hierarchical level-set sparse grid conversions by 4.2x utilizing direct unified memory addressing on Hopper architectures.",
+      "summary": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open alm...",
       "authors": [
-        "E. Rostova",
-        "L. Thorne"
+        "Hao Fei",
+        "Mingyang Hao",
+        "Tianjie Ju",
+        "Bobo Li"
       ],
-      "url": "https://arxiv.org/abs/2502.09102",
-      "published_date": "2026-02-15"
+      "url": "https://arxiv.org/abs/2612.35524v1",
+      "published_date": "2026-12-21"
     },
     {
-      "arxiv_id": "2501.19230",
-      "title": "Deterministic MaterialX Shader Translation in WebGPU",
+      "arxiv_id": "2612.35523v1",
+      "title": "States Before Pixels: Large-scale Text-to-Video Generation in Representation Space",
       "categories": [
-        "cs.GR"
+        "cs.CV"
       ],
-      "summary": "A zero-runtime WebAssembly transpiler for MaterialX standard node graphs targeting WGSL rasterization pipelines.",
+      "summary": "Video representations learned by vision foundation models encode scene semantics and dynamics as spatiotemporal world states beyond pixel appearance. While representation autoencoders have shown promise for image generation, representation-space video generation remains largely underexplored, with t...",
       "authors": [
-        "M. Tanaka",
-        "J. Doe"
+        "Tianxing Wu",
+        "Yuanzheng Ci",
+        "Kaixin Ding",
+        "Xin Tao"
       ],
-      "url": "https://arxiv.org/abs/2501.19230",
-      "published_date": "2026-01-28"
+      "url": "https://arxiv.org/abs/2612.35523v1",
+      "published_date": "2026-12-21"
+    },
+    {
+      "arxiv_id": "2612.35513v1",
+      "title": "Driving-LRM: 4D Large Reconstruction Model for Driving Scenes",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "summary": "High-fidelity driving simulation is essential for advancing autonomous driving systems in perception, planning, and policy learning. As simulation becomes a scalable alternative to real-world data collection, photorealistic and spatio-temporally consistent rendering is critical for bridging the sim-...",
+      "authors": [
+        "Junge Zhang",
+        "Yanqi Jia",
+        "Runze Liao",
+        "Xiangbo Gao"
+      ],
+      "url": "https://arxiv.org/abs/2612.35513v1",
+      "published_date": "2026-12-21"
     }
   ]
 }
