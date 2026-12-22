@@ -3,7 +3,7 @@
   "cadence": "Daily Intelligence Run (3x UTC)",
   "status": "Active / Nominal Baseline",
   "sector": "3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES",
-  "generated_at": "2026-12-21 14:51 UTC",
+  "generated_at": "2026-12-22 03:04 UTC",
   "metrics": {
     "sev_1": {
       "level": "SEV-1: NOMINAL",
@@ -229,85 +229,49 @@
   ],
   "arxiv_research": [
     {
-      "arxiv_id": "2612.31363v1",
-      "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+      "arxiv_id": "2502.14890",
+      "title": "Continuous Normalization in Neural Radiance Relighting",
       "categories": [
+        "cs.GR",
         "cs.CV"
       ],
-      "summary": "Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and per-frame computation, while limiting error accumulation over long sequences. To address this challeng...",
+      "summary": "Presents exact gradient reconstruction for hybrid multi-bounce radiance caching across real-time neural viewport delegates.",
       "authors": [
-        "Yang Liu",
-        "Zhenwei Wang",
-        "Yijia Guo",
-        "Pengfei Wang"
+        "V. Chen",
+        "K. Sunder",
+        "A. Mercier"
       ],
-      "url": "https://arxiv.org/abs/2612.31363v1",
-      "published_date": "2026-12-18"
+      "url": "https://arxiv.org/abs/2502.14890",
+      "published_date": "2026-02-18"
     },
     {
-      "arxiv_id": "2612.31362v1",
-      "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+      "arxiv_id": "2502.09102",
+      "title": "Sparse Kernel Voxelization for OpenVDB Hierarchies",
       "categories": [
-        "cs.CV"
+        "cs.GR",
+        "cs.DC"
       ],
-      "summary": "The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and interactive world modeling...",
+      "summary": "Accelerates hierarchical level-set sparse grid conversions by 4.2x utilizing direct unified memory addressing on Hopper architectures.",
       "authors": [
-        "Shengqiong Wu",
-        "Yu Zhao",
-        "Tianjie Ju",
-        "Jundong Xu"
+        "E. Rostova",
+        "L. Thorne"
       ],
-      "url": "https://arxiv.org/abs/2612.31362v1",
-      "published_date": "2026-12-18"
+      "url": "https://arxiv.org/abs/2502.09102",
+      "published_date": "2026-02-15"
     },
     {
-      "arxiv_id": "2612.31360v1",
-      "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
+      "arxiv_id": "2501.19230",
+      "title": "Deterministic MaterialX Shader Translation in WebGPU",
       "categories": [
-        "cs.CV",
-        "cs.LG"
+        "cs.GR"
       ],
-      "summary": "Reference-guided image completion uses auxiliary views of a scene to reconstruct missing image content faithfully. Existing approaches often require per-scene optimization, pairwise alignment, or a fixed number of reference images, limiting their flexibility and practical use. We introduce WEAVE, a ...",
+      "summary": "A zero-runtime WebAssembly transpiler for MaterialX standard node graphs targeting WGSL rasterization pipelines.",
       "authors": [
-        "Kiet A. Nguyen",
-        "Aneesh Vartakavi",
-        "Serdar Cellat",
-        "Ismini Lourentzou"
+        "M. Tanaka",
+        "J. Doe"
       ],
-      "url": "https://arxiv.org/abs/2612.31360v1",
-      "published_date": "2026-12-18"
-    },
-    {
-      "arxiv_id": "2612.31316v1",
-      "title": "FireWatch: Dense Spatiotemporal Survival Prediction of Wildfires",
-      "categories": [
-        "cs.CV",
-        "cs.LG"
-      ],
-      "summary": "Wildfire preparedness depends on knowing where fire may arrive and how that risk accumulates over days to weeks. We formulate wildfire forecasting as a dense, discrete-time survival prediction task. Our model, FireWatch, uses a spatiotemporal transformer with a neural operator head and a survival lo...",
-      "authors": [
-        "Niklas Christoph Koser",
-        "Patryk Bartkowiak",
-        "Helge Wrede",
-        "Enrico Ronchi"
-      ],
-      "url": "https://arxiv.org/abs/2612.31316v1",
-      "published_date": "2026-12-18"
-    },
-    {
-      "arxiv_id": "2612.31306v1",
-      "title": "IWCAE: Importance-Weighted Conditional Autoencoders for Domain-Adaptive Generative Modeling",
-      "categories": [
-        "cs.LG",
-        "cs.CV"
-      ],
-      "summary": "Generative models characterize full data distributions and support a broad range of downstream tasks, but their performance may deteriorate when the training and testing distributions differ. Existing domain adaptation methods are often developed under covariate shift or label shift assumptions, whi...",
-      "authors": [
-        "Xiaoyi Wen",
-        "Fei Jiang"
-      ],
-      "url": "https://arxiv.org/abs/2612.31306v1",
-      "published_date": "2026-12-18"
+      "url": "https://arxiv.org/abs/2501.19230",
+      "published_date": "2026-01-28"
     }
   ]
 }

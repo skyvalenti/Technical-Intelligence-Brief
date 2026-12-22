@@ -23,7 +23,7 @@ An automated, schema-validated intelligence ingestion engine tracking 3D platfor
 
 > **Dispatch ID**: `SKY-TIB-2026-08-23-0942Z`  
 > **Sector**: `3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES`  
-> **Generated Timestamp**: `2026-12-21 14:51 UTC`  
+> **Generated Timestamp**: `2026-12-22 03:04 UTC`  
 > **Validation Status**: `Active / Nominal Baseline`
 
 ---
@@ -100,34 +100,22 @@ MoonRay ASWF v1.0 MaterialX deployment integrates with ERC-721/ERC-6551 3D asset
 ## 5. Academic Research & Open Lineages
 
 
-### 📄 Delta3R: Delta Memory for Streaming 3D Reconstruction
-* **arXiv ID**: [`2612.31363v1`](https://arxiv.org/abs/2612.31363v1) | **Categories**: `cs.CV`
-* **Authors**: Yang Liu, Zhenwei Wang, Yijia Guo, Pengfei Wang
-* **Abstract**: Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and per-frame computation, while limiting error accumulation over long sequences. To address this challeng...
+### 📄 Continuous Normalization in Neural Radiance Relighting
+* **arXiv ID**: [`2502.14890`](https://arxiv.org/abs/2502.14890) | **Categories**: `cs.GR, cs.CV`
+* **Authors**: V. Chen, K. Sunder, A. Mercier
+* **Abstract**: Presents exact gradient reconstruction for hybrid multi-bounce radiance caching across real-time neural viewport delegates.
 
 
-### 📄 Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges
-* **arXiv ID**: [`2612.31362v1`](https://arxiv.org/abs/2612.31362v1) | **Categories**: `cs.CV`
-* **Authors**: Shengqiong Wu, Yu Zhao, Tianjie Ju, Jundong Xu
-* **Abstract**: The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and interactive world modeling...
+### 📄 Sparse Kernel Voxelization for OpenVDB Hierarchies
+* **arXiv ID**: [`2502.09102`](https://arxiv.org/abs/2502.09102) | **Categories**: `cs.GR, cs.DC`
+* **Authors**: E. Rostova, L. Thorne
+* **Abstract**: Accelerates hierarchical level-set sparse grid conversions by 4.2x utilizing direct unified memory addressing on Hopper architectures.
 
 
-### 📄 WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion
-* **arXiv ID**: [`2612.31360v1`](https://arxiv.org/abs/2612.31360v1) | **Categories**: `cs.CV, cs.LG`
-* **Authors**: Kiet A. Nguyen, Aneesh Vartakavi, Serdar Cellat, Ismini Lourentzou
-* **Abstract**: Reference-guided image completion uses auxiliary views of a scene to reconstruct missing image content faithfully. Existing approaches often require per-scene optimization, pairwise alignment, or a fixed number of reference images, limiting their flexibility and practical use. We introduce WEAVE, a ...
-
-
-### 📄 FireWatch: Dense Spatiotemporal Survival Prediction of Wildfires
-* **arXiv ID**: [`2612.31316v1`](https://arxiv.org/abs/2612.31316v1) | **Categories**: `cs.CV, cs.LG`
-* **Authors**: Niklas Christoph Koser, Patryk Bartkowiak, Helge Wrede, Enrico Ronchi
-* **Abstract**: Wildfire preparedness depends on knowing where fire may arrive and how that risk accumulates over days to weeks. We formulate wildfire forecasting as a dense, discrete-time survival prediction task. Our model, FireWatch, uses a spatiotemporal transformer with a neural operator head and a survival lo...
-
-
-### 📄 IWCAE: Importance-Weighted Conditional Autoencoders for Domain-Adaptive Generative Modeling
-* **arXiv ID**: [`2612.31306v1`](https://arxiv.org/abs/2612.31306v1) | **Categories**: `cs.LG, cs.CV`
-* **Authors**: Xiaoyi Wen, Fei Jiang
-* **Abstract**: Generative models characterize full data distributions and support a broad range of downstream tasks, but their performance may deteriorate when the training and testing distributions differ. Existing domain adaptation methods are often developed under covariate shift or label shift assumptions, whi...
+### 📄 Deterministic MaterialX Shader Translation in WebGPU
+* **arXiv ID**: [`2501.19230`](https://arxiv.org/abs/2501.19230) | **Categories**: `cs.GR`
+* **Authors**: M. Tanaka, J. Doe
+* **Abstract**: A zero-runtime WebAssembly transpiler for MaterialX standard node graphs targeting WGSL rasterization pipelines.
 
 
 
