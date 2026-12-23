@@ -23,7 +23,7 @@ An automated, schema-validated intelligence ingestion engine tracking 3D platfor
 
 > **Dispatch ID**: `SKY-TIB-2026-08-23-0942Z`  
 > **Sector**: `3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES`  
-> **Generated Timestamp**: `2026-12-23 01:58 UTC`  
+> **Generated Timestamp**: `2026-12-23 13:14 UTC`  
 > **Validation Status**: `Active / Nominal Baseline`
 
 ---
@@ -100,34 +100,34 @@ MoonRay ASWF v1.0 MaterialX deployment integrates with ERC-721/ERC-6551 3D asset
 ## 5. Academic Research & Open Lineages
 
 
-### 📄 Atlas: Persistent Spatial Memory for Map-Grounded World Generation
-* **arXiv ID**: [`2612.35528v1`](https://arxiv.org/abs/2612.35528v1) | **Categories**: `cs.CV, cs.AI, cs.LG`
-* **Authors**: Alexander Pondaven, Jenny Seidenschwarz, Sirish Srinivasan, Philip Torr
-* **Abstract**: Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving...
+### 📄 EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations
+* **arXiv ID**: [`2612.37754v1`](https://arxiv.org/abs/2612.37754v1) | **Categories**: `cs.CV`
+* **Authors**: Kyungwon Cho, Byungjun Kim, Shengze Wang, Taeksoo Kim
+* **Abstract**: In an egocentric video, the wearer's motion shapes both the camera trajectory and the visual observations, inherently coupling video, camera, and full-body motion. We present EgoUniVerse, a unified egocentric world model that jointly models video, metric head-camera trajectory, and gravity-aligned f...
 
 
-### 📄 TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models
-* **arXiv ID**: [`2612.35525v1`](https://arxiv.org/abs/2612.35525v1) | **Categories**: `cs.CV`
-* **Authors**: Yufeng Yuan, Shuaiting Li, Jiahao Wang, Jingye Chen
-* **Abstract**: Causal world models enable interactive video generation under camera and action control, yet their Diffusion Transformer (DiT) backbones incur prohibitive memory footprints and strict latency bottlenecks. While weight-activation quantization effectively alleviates both costs in bi-directional video ...
+### 📄 ConvNets Beat Transformers in Parameter-Matched Looped Vision Models
+* **arXiv ID**: [`2612.37755v1`](https://arxiv.org/abs/2612.37755v1) | **Categories**: `cs.CV`
+* **Authors**: Chaohao Yang, Jin Hong Moon, Anand Bhattad
+* **Abstract**: Do looped vision models need self-attention? No. One of the longstanding limitations of convolution is its local receptive field. While global self-attention allows distant parts of an image to interact in a single layer, a conventional ConvNet typically requires many layers to do the same. Looping ...
 
 
-### 📄 Omni-Agent: Harnessing Agents for Any Modality
-* **arXiv ID**: [`2612.35524v1`](https://arxiv.org/abs/2612.35524v1) | **Categories**: `cs.CV`
-* **Authors**: Hao Fei, Mingyang Hao, Tianjie Ju, Bobo Li
-* **Abstract**: The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open alm...
+### 📄 UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation
+* **arXiv ID**: [`2612.37753v1`](https://arxiv.org/abs/2612.37753v1) | **Categories**: `cs.CV`
+* **Authors**: Minghui Guo, Linghao Liu, Meng Luo, Bobo Li
+* **Abstract**: Video models can now render shots that hold up in an advertisement or a short film. A single prompt still rarely yields a film that a client would accept. Commercial work must follow the brief, keep production craft consistent across shots, and remain accountable and editable after delivery. We pres...
 
 
-### 📄 States Before Pixels: Large-scale Text-to-Video Generation in Representation Space
-* **arXiv ID**: [`2612.35523v1`](https://arxiv.org/abs/2612.35523v1) | **Categories**: `cs.CV`
-* **Authors**: Tianxing Wu, Yuanzheng Ci, Kaixin Ding, Xin Tao
-* **Abstract**: Video representations learned by vision foundation models encode scene semantics and dynamics as spatiotemporal world states beyond pixel appearance. While representation autoencoders have shown promise for image generation, representation-space video generation remains largely underexplored, with t...
+### 📄 CoWTracker2: Motion-Aware Sparse Point Tracking by Warping
+* **arXiv ID**: [`2612.37752v1`](https://arxiv.org/abs/2612.37752v1) | **Categories**: `cs.CV`
+* **Authors**: Zihang Lai, Tom Monnier, Andrea Vedaldi
+* **Abstract**: Feature warping has emerged as an excellent alternative to correlation volumes for dense point tracking. Yet many applications need tracks for only a few points, which sparse trackers provide more efficiently, flexibly and precisely. We thus introduce CoWTracker2, which ports warping to sparse track...
 
 
-### 📄 Driving-LRM: 4D Large Reconstruction Model for Driving Scenes
-* **arXiv ID**: [`2612.35513v1`](https://arxiv.org/abs/2612.35513v1) | **Categories**: `cs.CV, cs.RO`
-* **Authors**: Junge Zhang, Yanqi Jia, Runze Liao, Xiangbo Gao
-* **Abstract**: High-fidelity driving simulation is essential for advancing autonomous driving systems in perception, planning, and policy learning. As simulation becomes a scalable alternative to real-world data collection, photorealistic and spatio-temporally consistent rendering is critical for bridging the sim-...
+### 📄 Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE
+* **arXiv ID**: [`2612.37744v1`](https://arxiv.org/abs/2612.37744v1) | **Categories**: `cs.LG, cs.CV`
+* **Authors**: Chongjun Tu, Wei Cheng, Peng Ye, Yicheng Rong
+* **Abstract**: Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruner...
 
 
 
