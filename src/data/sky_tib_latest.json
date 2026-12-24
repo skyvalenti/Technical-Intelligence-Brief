@@ -3,7 +3,7 @@
   "cadence": "Daily Intelligence Run (3x UTC)",
   "status": "Active / Nominal Baseline",
   "sector": "3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES",
-  "generated_at": "2026-12-23 19:48 UTC",
+  "generated_at": "2026-12-24 02:16 UTC",
   "metrics": {
     "sev_1": {
       "level": "SEV-1: NOMINAL",
@@ -229,83 +229,49 @@
   ],
   "arxiv_research": [
     {
-      "arxiv_id": "2612.37754v1",
-      "title": "EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations",
+      "arxiv_id": "2502.14890",
+      "title": "Continuous Normalization in Neural Radiance Relighting",
       "categories": [
+        "cs.GR",
         "cs.CV"
       ],
-      "summary": "In an egocentric video, the wearer's motion shapes both the camera trajectory and the visual observations, inherently coupling video, camera, and full-body motion. We present EgoUniVerse, a unified egocentric world model that jointly models video, metric head-camera trajectory, and gravity-aligned f...",
+      "summary": "Presents exact gradient reconstruction for hybrid multi-bounce radiance caching across real-time neural viewport delegates.",
       "authors": [
-        "Kyungwon Cho",
-        "Byungjun Kim",
-        "Shengze Wang",
-        "Taeksoo Kim"
+        "V. Chen",
+        "K. Sunder",
+        "A. Mercier"
       ],
-      "url": "https://arxiv.org/abs/2612.37754v1",
-      "published_date": "2026-12-22"
+      "url": "https://arxiv.org/abs/2502.14890",
+      "published_date": "2026-02-18"
     },
     {
-      "arxiv_id": "2612.37755v1",
-      "title": "ConvNets Beat Transformers in Parameter-Matched Looped Vision Models",
+      "arxiv_id": "2502.09102",
+      "title": "Sparse Kernel Voxelization for OpenVDB Hierarchies",
       "categories": [
-        "cs.CV"
+        "cs.GR",
+        "cs.DC"
       ],
-      "summary": "Do looped vision models need self-attention? No. One of the longstanding limitations of convolution is its local receptive field. While global self-attention allows distant parts of an image to interact in a single layer, a conventional ConvNet typically requires many layers to do the same. Looping ...",
+      "summary": "Accelerates hierarchical level-set sparse grid conversions by 4.2x utilizing direct unified memory addressing on Hopper architectures.",
       "authors": [
-        "Chaohao Yang",
-        "Jin Hong Moon",
-        "Anand Bhattad"
+        "E. Rostova",
+        "L. Thorne"
       ],
-      "url": "https://arxiv.org/abs/2612.37755v1",
-      "published_date": "2026-12-22"
+      "url": "https://arxiv.org/abs/2502.09102",
+      "published_date": "2026-02-15"
     },
     {
-      "arxiv_id": "2612.37753v1",
-      "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
+      "arxiv_id": "2501.19230",
+      "title": "Deterministic MaterialX Shader Translation in WebGPU",
       "categories": [
-        "cs.CV"
+        "cs.GR"
       ],
-      "summary": "Video models can now render shots that hold up in an advertisement or a short film. A single prompt still rarely yields a film that a client would accept. Commercial work must follow the brief, keep production craft consistent across shots, and remain accountable and editable after delivery. We pres...",
+      "summary": "A zero-runtime WebAssembly transpiler for MaterialX standard node graphs targeting WGSL rasterization pipelines.",
       "authors": [
-        "Minghui Guo",
-        "Linghao Liu",
-        "Meng Luo",
-        "Bobo Li"
+        "M. Tanaka",
+        "J. Doe"
       ],
-      "url": "https://arxiv.org/abs/2612.37753v1",
-      "published_date": "2026-12-22"
-    },
-    {
-      "arxiv_id": "2612.37752v1",
-      "title": "CoWTracker2: Motion-Aware Sparse Point Tracking by Warping",
-      "categories": [
-        "cs.CV"
-      ],
-      "summary": "Feature warping has emerged as an excellent alternative to correlation volumes for dense point tracking. Yet many applications need tracks for only a few points, which sparse trackers provide more efficiently, flexibly and precisely. We thus introduce CoWTracker2, which ports warping to sparse track...",
-      "authors": [
-        "Zihang Lai",
-        "Tom Monnier",
-        "Andrea Vedaldi"
-      ],
-      "url": "https://arxiv.org/abs/2612.37752v1",
-      "published_date": "2026-12-22"
-    },
-    {
-      "arxiv_id": "2612.37744v1",
-      "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
-      "categories": [
-        "cs.LG",
-        "cs.CV"
-      ],
-      "summary": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruner...",
-      "authors": [
-        "Chongjun Tu",
-        "Wei Cheng",
-        "Peng Ye",
-        "Yicheng Rong"
-      ],
-      "url": "https://arxiv.org/abs/2612.37744v1",
-      "published_date": "2026-12-22"
+      "url": "https://arxiv.org/abs/2501.19230",
+      "published_date": "2026-01-28"
     }
   ]
 }

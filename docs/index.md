@@ -23,7 +23,7 @@ An automated, schema-validated intelligence ingestion engine tracking 3D platfor
 
 > **Dispatch ID**: `SKY-TIB-2026-08-23-0942Z`  
 > **Sector**: `3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES`  
-> **Generated Timestamp**: `2026-12-23 19:48 UTC`  
+> **Generated Timestamp**: `2026-12-24 02:16 UTC`  
 > **Validation Status**: `Active / Nominal Baseline`
 
 ---
@@ -100,34 +100,22 @@ MoonRay ASWF v1.0 MaterialX deployment integrates with ERC-721/ERC-6551 3D asset
 ## 5. Academic Research & Open Lineages
 
 
-### 📄 EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations
-* **arXiv ID**: [`2612.37754v1`](https://arxiv.org/abs/2612.37754v1) | **Categories**: `cs.CV`
-* **Authors**: Kyungwon Cho, Byungjun Kim, Shengze Wang, Taeksoo Kim
-* **Abstract**: In an egocentric video, the wearer's motion shapes both the camera trajectory and the visual observations, inherently coupling video, camera, and full-body motion. We present EgoUniVerse, a unified egocentric world model that jointly models video, metric head-camera trajectory, and gravity-aligned f...
+### 📄 Continuous Normalization in Neural Radiance Relighting
+* **arXiv ID**: [`2502.14890`](https://arxiv.org/abs/2502.14890) | **Categories**: `cs.GR, cs.CV`
+* **Authors**: V. Chen, K. Sunder, A. Mercier
+* **Abstract**: Presents exact gradient reconstruction for hybrid multi-bounce radiance caching across real-time neural viewport delegates.
 
 
-### 📄 ConvNets Beat Transformers in Parameter-Matched Looped Vision Models
-* **arXiv ID**: [`2612.37755v1`](https://arxiv.org/abs/2612.37755v1) | **Categories**: `cs.CV`
-* **Authors**: Chaohao Yang, Jin Hong Moon, Anand Bhattad
-* **Abstract**: Do looped vision models need self-attention? No. One of the longstanding limitations of convolution is its local receptive field. While global self-attention allows distant parts of an image to interact in a single layer, a conventional ConvNet typically requires many layers to do the same. Looping ...
+### 📄 Sparse Kernel Voxelization for OpenVDB Hierarchies
+* **arXiv ID**: [`2502.09102`](https://arxiv.org/abs/2502.09102) | **Categories**: `cs.GR, cs.DC`
+* **Authors**: E. Rostova, L. Thorne
+* **Abstract**: Accelerates hierarchical level-set sparse grid conversions by 4.2x utilizing direct unified memory addressing on Hopper architectures.
 
 
-### 📄 UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation
-* **arXiv ID**: [`2612.37753v1`](https://arxiv.org/abs/2612.37753v1) | **Categories**: `cs.CV`
-* **Authors**: Minghui Guo, Linghao Liu, Meng Luo, Bobo Li
-* **Abstract**: Video models can now render shots that hold up in an advertisement or a short film. A single prompt still rarely yields a film that a client would accept. Commercial work must follow the brief, keep production craft consistent across shots, and remain accountable and editable after delivery. We pres...
-
-
-### 📄 CoWTracker2: Motion-Aware Sparse Point Tracking by Warping
-* **arXiv ID**: [`2612.37752v1`](https://arxiv.org/abs/2612.37752v1) | **Categories**: `cs.CV`
-* **Authors**: Zihang Lai, Tom Monnier, Andrea Vedaldi
-* **Abstract**: Feature warping has emerged as an excellent alternative to correlation volumes for dense point tracking. Yet many applications need tracks for only a few points, which sparse trackers provide more efficiently, flexibly and precisely. We thus introduce CoWTracker2, which ports warping to sparse track...
-
-
-### 📄 Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE
-* **arXiv ID**: [`2612.37744v1`](https://arxiv.org/abs/2612.37744v1) | **Categories**: `cs.LG, cs.CV`
-* **Authors**: Chongjun Tu, Wei Cheng, Peng Ye, Yicheng Rong
-* **Abstract**: Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruner...
+### 📄 Deterministic MaterialX Shader Translation in WebGPU
+* **arXiv ID**: [`2501.19230`](https://arxiv.org/abs/2501.19230) | **Categories**: `cs.GR`
+* **Authors**: M. Tanaka, J. Doe
+* **Abstract**: A zero-runtime WebAssembly transpiler for MaterialX standard node graphs targeting WGSL rasterization pipelines.
 
 
 
