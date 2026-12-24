@@ -23,7 +23,7 @@ An automated, schema-validated intelligence ingestion engine tracking 3D platfor
 
 > **Dispatch ID**: `SKY-TIB-2026-08-23-0942Z`  
 > **Sector**: `3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES`  
-> **Generated Timestamp**: `2026-12-24 02:16 UTC`  
+> **Generated Timestamp**: `2026-12-24 13:24 UTC`  
 > **Validation Status**: `Active / Nominal Baseline`
 
 ---
@@ -100,22 +100,34 @@ MoonRay ASWF v1.0 MaterialX deployment integrates with ERC-721/ERC-6551 3D asset
 ## 5. Academic Research & Open Lineages
 
 
-### 📄 Continuous Normalization in Neural Radiance Relighting
-* **arXiv ID**: [`2502.14890`](https://arxiv.org/abs/2502.14890) | **Categories**: `cs.GR, cs.CV`
-* **Authors**: V. Chen, K. Sunder, A. Mercier
-* **Abstract**: Presents exact gradient reconstruction for hybrid multi-bounce radiance caching across real-time neural viewport delegates.
+### 📄 SolarWM-Lite: Less Is More for Interactive World Models
+* **arXiv ID**: [`2612.39765v1`](https://arxiv.org/abs/2612.39765v1) | **Categories**: `cs.CV`
+* **Authors**: Junchao Huang, Shengju Qian, Zixin Zhang, Zhuoran Zhao
+* **Abstract**: Interactive video world models are usually improved with more data and more training steps, and each new capability often requires re-running the full pipeline of bidirectional training, teacher-forced training, and DMD. We present SolarWM-Lite, a training framework, and SolarWM-H3-Lite, its 33B cam...
 
 
-### 📄 Sparse Kernel Voxelization for OpenVDB Hierarchies
-* **arXiv ID**: [`2502.09102`](https://arxiv.org/abs/2502.09102) | **Categories**: `cs.GR, cs.DC`
-* **Authors**: E. Rostova, L. Thorne
-* **Abstract**: Accelerates hierarchical level-set sparse grid conversions by 4.2x utilizing direct unified memory addressing on Hopper architectures.
+### 📄 ALBUM: Asset Localization By Unified Matching
+* **arXiv ID**: [`2612.39740v1`](https://arxiv.org/abs/2612.39740v1) | **Categories**: `cs.CV`
+* **Authors**: Huachen Gao, Xin Zhang, Youjia Zhang, Sibo Wu
+* **Abstract**: We introduce ALBUM, a feed-forward model for instance-level geometric reconstruction from multi-view RGB images, point prompts, and an asset library. Each reconstructed object is represented by a library asset placed in a shared scene coordinate frame using predicted 7-DoF pose (translation, rotatio...
 
 
-### 📄 Deterministic MaterialX Shader Translation in WebGPU
-* **arXiv ID**: [`2501.19230`](https://arxiv.org/abs/2501.19230) | **Categories**: `cs.GR`
-* **Authors**: M. Tanaka, J. Doe
-* **Abstract**: A zero-runtime WebAssembly transpiler for MaterialX standard node graphs targeting WGSL rasterization pipelines.
+### 📄 The Harness: One Agent Harness for Anything that Acts
+* **arXiv ID**: [`2612.39739v1`](https://arxiv.org/abs/2612.39739v1) | **Categories**: `cs.AI, cs.CV`
+* **Authors**: Sihan Xu, Zilin Wang, Hui Shen, Zhengjie Xu
+* **Abstract**: Agents that act from pixels, whether they move a robot arm or operate desktop applications, are usually built around one model in one role: a trained action model maps observations to actions, or a foundation model is asked for every action. Trained models are skilled and fast but narrow; foundation...
+
+
+### 📄 Code2Object : Benchmarking and Harnessing Agentic 3D Code Generation
+* **arXiv ID**: [`2612.39734v1`](https://arxiv.org/abs/2612.39734v1) | **Categories**: `cs.CV`
+* **Authors**: Qinfeng Xiao, Chenhan Jiang, Wenyi Li, Xinyuan Zhang
+* **Abstract**: Frontier MLLMs excel at structured mechanical CAD modeling, yet how well they transcribe arbitrary, in-the-wild 3D objects into artist-grade procedural code remains unclear. To bridge this gap, we introduce Code2Object across three core contributions. First, we construct Code2Object-Bench for wild-t...
+
+
+### 📄 TriCycleJEPA: Committing Skeleton Tokens to a Recurrent Tri-Modal Human State
+* **arXiv ID**: [`2612.39669v1`](https://arxiv.org/abs/2612.39669v1) | **Categories**: `cs.CV`
+* **Authors**: Xinshun Wang, Yangting Lin, Jincheng Li, Zhichao Deng
+* **Abstract**: Autoregressive skeleton models unify 3-D pose estimation, forecasting and in-betweening through discrete code generation. We present TriCycleJEPA, which couples code commitment with a recurrent human state trained by tri-modal joint-embedding prediction. Frame-level transitions advance the state, an...
 
 
 
