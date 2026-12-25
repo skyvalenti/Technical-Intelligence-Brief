@@ -3,7 +3,7 @@
   "cadence": "Daily Intelligence Run (3x UTC)",
   "status": "Active / Nominal Baseline",
   "sector": "3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES",
-  "generated_at": "2026-12-25 02:12 UTC",
+  "generated_at": "2026-12-25 13:13 UTC",
   "metrics": {
     "sev_1": {
       "level": "SEV-1: NOMINAL",
@@ -229,81 +229,85 @@
   ],
   "arxiv_research": [
     {
-      "arxiv_id": "2612.40294v1",
-      "title": "Should You Train Your Surgical VFM? An Empirical Study of Freezing, Finetuning, and In-Domain Pretraining",
+      "arxiv_id": "2612.41457v1",
+      "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
       "categories": [
         "cs.CV"
       ],
-      "summary": "Practitioners applying vision foundation models (VFMs) to surgical tasks face a growing set of design choices they rarely have the compute to validate: which pretraining recipe to use, whether to freeze the backbone or finetune end-to-end, and whether to train from scratch or adapt an off-the-shelf ...",
+      "summary": "Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to states over which embodied agents plan and act. Multimodal foundation models ar...",
       "authors": [
-        "John J. Han",
-        "Adam Schmidt",
-        "Muhammad Abdullah Jamal",
-        "Chinedu Nwoye"
+        "Shengqiong Wu",
+        "Michael Ying Yang",
+        "Long Chen",
+        "Angela Dai"
       ],
-      "url": "https://arxiv.org/abs/2612.40294v1",
+      "url": "https://arxiv.org/abs/2612.41457v1",
       "published_date": "2026-12-24"
     },
     {
-      "arxiv_id": "2612.40291v1",
-      "title": "SpecDrive: Selective Distillation from Perception Specialists for End-to-End Driving",
+      "arxiv_id": "2612.41456v1",
+      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
       "categories": [
         "cs.CV"
       ],
-      "summary": "Standalone perception models encode object geometry and road structure, yet their representations are not optimized for trajectory planning. Transferring this knowledge to an end-to-end driving system requires identifying planning-relevant information and teaching the planner how to use it. We propo...",
+      "summary": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only parti...",
       "authors": [
-        "Yongjae Cho",
-        "Byounggun Park",
-        "Kyungmin Kim",
-        "Chanyoung Lee"
+        "Yiran Guan",
+        "Cheng Wang",
+        "Yuhan Liu",
+        "Pei Fu"
       ],
-      "url": "https://arxiv.org/abs/2612.40291v1",
+      "url": "https://arxiv.org/abs/2612.41456v1",
       "published_date": "2026-12-24"
     },
     {
-      "arxiv_id": "2612.40282v1",
-      "title": "Polarity-Aware Interactive Routing for VLA-Based Autonomous Driving",
+      "arxiv_id": "2612.41455v1",
+      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. ...",
+      "authors": [
+        "Kiymet Akdemir",
+        "Yusuf Dalva",
+        "Pinar Yanardag"
+      ],
+      "url": "https://arxiv.org/abs/2612.41455v1",
+      "published_date": "2026-12-24"
+    },
+    {
+      "arxiv_id": "2612.41454v1",
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
       "categories": [
         "cs.RO",
+        "cs.AI",
         "cs.CV"
       ],
-      "summary": "Vision-Language-Action (VLA) models provide a unified framework for autonomous driving, yet existing approaches often rely on implicit attention to fuse latent world states with ego-motion information, without explicitly modeling their planning-relevant interactions. We propose Polarity-Aware Intera...",
+      "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B w...",
       "authors": [
-        "Xin Li",
-        "Changmook Kang"
+        "Ying Wu",
+        "Boxuan Dong",
+        "Heshuai Li",
+        "Xuanchen Liu"
       ],
-      "url": "https://arxiv.org/abs/2612.40282v1",
+      "url": "https://arxiv.org/abs/2612.41454v1",
       "published_date": "2026-12-24"
     },
     {
-      "arxiv_id": "2612.40267v1",
-      "title": "Dormant Traits: Distilled Image Generators Silently Inherit Their Teachers' Hidden Behaviour",
+      "arxiv_id": "2612.41453v1",
+      "title": "StreamFork: Ultra-Fast Parallel Streaming Video Reasoning",
       "categories": [
         "cs.CV"
       ],
-      "summary": "Distilled image generators are judged by their samples. We show that a student can inherit a behaviour of its teacher that the distillation data never exercise and that its own samples never show. We distil a teacher that draws cats blue on images without cats. The student draws ordinary cats, but w...",
+      "summary": "Streaming video assistants decide at every update whether to stay silent, record or reply, but replies are rare, so their cost is dominated by waiting. Common proactive designs call the answer generator for each waiting decision, and separate monitors for concurrent requests re-encode the same frame...",
       "authors": [
-        "Yixuan Luo",
-        "Tiancheng Zheng",
-        "Yanjing Li"
+        "You Qin",
+        "Bobo Li",
+        "Roger Zimmermann",
+        "Hao Fei"
       ],
-      "url": "https://arxiv.org/abs/2612.40267v1",
-      "published_date": "2026-12-24"
-    },
-    {
-      "arxiv_id": "2612.40242v1",
-      "title": "Fetch, Frame, and Focus: Retrieval-Augmented Panoramic-Spotlight Memory for Scalable Vector Graphics Generation",
-      "categories": [
-        "cs.CV"
-      ],
-      "summary": "Current autoregressive generation of scalable vector graphics (SVG) often struggles to maintain structural coherence and geometric fidelity, leading to part omission, layout drift, and repetitive strokes. This limitation arises from their purely text-conditioned decoders that decode SVGs directly fr...",
-      "authors": [
-        "Qingman Wu",
-        "Hanhui Li",
-        "Xujie Zhang",
-        "Kun Xiang"
-      ],
-      "url": "https://arxiv.org/abs/2612.40242v1",
+      "url": "https://arxiv.org/abs/2612.41453v1",
       "published_date": "2026-12-24"
     }
   ]
