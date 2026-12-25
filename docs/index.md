@@ -23,7 +23,7 @@ An automated, schema-validated intelligence ingestion engine tracking 3D platfor
 
 > **Dispatch ID**: `SKY-TIB-2026-08-23-0942Z`  
 > **Sector**: `3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES`  
-> **Generated Timestamp**: `2026-12-24 19:48 UTC`  
+> **Generated Timestamp**: `2026-12-25 02:12 UTC`  
 > **Validation Status**: `Active / Nominal Baseline`
 
 ---
@@ -100,34 +100,34 @@ MoonRay ASWF v1.0 MaterialX deployment integrates with ERC-721/ERC-6551 3D asset
 ## 5. Academic Research & Open Lineages
 
 
-### 📄 SolarWM-Lite: Less Is More for Interactive World Models
-* **arXiv ID**: [`2612.39765v1`](https://arxiv.org/abs/2612.39765v1) | **Categories**: `cs.CV`
-* **Authors**: Junchao Huang, Shengju Qian, Zixin Zhang, Zhuoran Zhao
-* **Abstract**: Interactive video world models are usually improved with more data and more training steps, and each new capability often requires re-running the full pipeline of bidirectional training, teacher-forced training, and DMD. We present SolarWM-Lite, a training framework, and SolarWM-H3-Lite, its 33B cam...
+### 📄 Should You Train Your Surgical VFM? An Empirical Study of Freezing, Finetuning, and In-Domain Pretraining
+* **arXiv ID**: [`2612.40294v1`](https://arxiv.org/abs/2612.40294v1) | **Categories**: `cs.CV`
+* **Authors**: John J. Han, Adam Schmidt, Muhammad Abdullah Jamal, Chinedu Nwoye
+* **Abstract**: Practitioners applying vision foundation models (VFMs) to surgical tasks face a growing set of design choices they rarely have the compute to validate: which pretraining recipe to use, whether to freeze the backbone or finetune end-to-end, and whether to train from scratch or adapt an off-the-shelf ...
 
 
-### 📄 ALBUM: Asset Localization By Unified Matching
-* **arXiv ID**: [`2612.39740v1`](https://arxiv.org/abs/2612.39740v1) | **Categories**: `cs.CV`
-* **Authors**: Huachen Gao, Xin Zhang, Youjia Zhang, Sibo Wu
-* **Abstract**: We introduce ALBUM, a feed-forward model for instance-level geometric reconstruction from multi-view RGB images, point prompts, and an asset library. Each reconstructed object is represented by a library asset placed in a shared scene coordinate frame using predicted 7-DoF pose (translation, rotatio...
+### 📄 SpecDrive: Selective Distillation from Perception Specialists for End-to-End Driving
+* **arXiv ID**: [`2612.40291v1`](https://arxiv.org/abs/2612.40291v1) | **Categories**: `cs.CV`
+* **Authors**: Yongjae Cho, Byounggun Park, Kyungmin Kim, Chanyoung Lee
+* **Abstract**: Standalone perception models encode object geometry and road structure, yet their representations are not optimized for trajectory planning. Transferring this knowledge to an end-to-end driving system requires identifying planning-relevant information and teaching the planner how to use it. We propo...
 
 
-### 📄 The Harness: One Agent Harness for Anything that Acts
-* **arXiv ID**: [`2612.39739v1`](https://arxiv.org/abs/2612.39739v1) | **Categories**: `cs.AI, cs.CV`
-* **Authors**: Sihan Xu, Zilin Wang, Hui Shen, Zhengjie Xu
-* **Abstract**: Agents that act from pixels, whether they move a robot arm or operate desktop applications, are usually built around one model in one role: a trained action model maps observations to actions, or a foundation model is asked for every action. Trained models are skilled and fast but narrow; foundation...
+### 📄 Polarity-Aware Interactive Routing for VLA-Based Autonomous Driving
+* **arXiv ID**: [`2612.40282v1`](https://arxiv.org/abs/2612.40282v1) | **Categories**: `cs.RO, cs.CV`
+* **Authors**: Xin Li, Changmook Kang
+* **Abstract**: Vision-Language-Action (VLA) models provide a unified framework for autonomous driving, yet existing approaches often rely on implicit attention to fuse latent world states with ego-motion information, without explicitly modeling their planning-relevant interactions. We propose Polarity-Aware Intera...
 
 
-### 📄 Code2Object : Benchmarking and Harnessing Agentic 3D Code Generation
-* **arXiv ID**: [`2612.39734v1`](https://arxiv.org/abs/2612.39734v1) | **Categories**: `cs.CV`
-* **Authors**: Qinfeng Xiao, Chenhan Jiang, Wenyi Li, Xinyuan Zhang
-* **Abstract**: Frontier MLLMs excel at structured mechanical CAD modeling, yet how well they transcribe arbitrary, in-the-wild 3D objects into artist-grade procedural code remains unclear. To bridge this gap, we introduce Code2Object across three core contributions. First, we construct Code2Object-Bench for wild-t...
+### 📄 Dormant Traits: Distilled Image Generators Silently Inherit Their Teachers' Hidden Behaviour
+* **arXiv ID**: [`2612.40267v1`](https://arxiv.org/abs/2612.40267v1) | **Categories**: `cs.CV`
+* **Authors**: Yixuan Luo, Tiancheng Zheng, Yanjing Li
+* **Abstract**: Distilled image generators are judged by their samples. We show that a student can inherit a behaviour of its teacher that the distillation data never exercise and that its own samples never show. We distil a teacher that draws cats blue on images without cats. The student draws ordinary cats, but w...
 
 
-### 📄 TriCycleJEPA: Committing Skeleton Tokens to a Recurrent Tri-Modal Human State
-* **arXiv ID**: [`2612.39669v1`](https://arxiv.org/abs/2612.39669v1) | **Categories**: `cs.CV`
-* **Authors**: Xinshun Wang, Yangting Lin, Jincheng Li, Zhichao Deng
-* **Abstract**: Autoregressive skeleton models unify 3-D pose estimation, forecasting and in-betweening through discrete code generation. We present TriCycleJEPA, which couples code commitment with a recurrent human state trained by tri-modal joint-embedding prediction. Frame-level transitions advance the state, an...
+### 📄 Fetch, Frame, and Focus: Retrieval-Augmented Panoramic-Spotlight Memory for Scalable Vector Graphics Generation
+* **arXiv ID**: [`2612.40242v1`](https://arxiv.org/abs/2612.40242v1) | **Categories**: `cs.CV`
+* **Authors**: Qingman Wu, Hanhui Li, Xujie Zhang, Kun Xiang
+* **Abstract**: Current autoregressive generation of scalable vector graphics (SVG) often struggles to maintain structural coherence and geometric fidelity, leading to part omission, layout drift, and repetitive strokes. This limitation arises from their purely text-conditioned decoders that decode SVGs directly fr...
 
 
 

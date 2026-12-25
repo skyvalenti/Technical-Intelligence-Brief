@@ -3,7 +3,7 @@
   "cadence": "Daily Intelligence Run (3x UTC)",
   "status": "Active / Nominal Baseline",
   "sector": "3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES",
-  "generated_at": "2026-12-24 19:48 UTC",
+  "generated_at": "2026-12-25 02:12 UTC",
   "metrics": {
     "sev_1": {
       "level": "SEV-1: NOMINAL",
@@ -229,85 +229,82 @@
   ],
   "arxiv_research": [
     {
-      "arxiv_id": "2612.39765v1",
-      "title": "SolarWM-Lite: Less Is More for Interactive World Models",
+      "arxiv_id": "2612.40294v1",
+      "title": "Should You Train Your Surgical VFM? An Empirical Study of Freezing, Finetuning, and In-Domain Pretraining",
       "categories": [
         "cs.CV"
       ],
-      "summary": "Interactive video world models are usually improved with more data and more training steps, and each new capability often requires re-running the full pipeline of bidirectional training, teacher-forced training, and DMD. We present SolarWM-Lite, a training framework, and SolarWM-H3-Lite, its 33B cam...",
+      "summary": "Practitioners applying vision foundation models (VFMs) to surgical tasks face a growing set of design choices they rarely have the compute to validate: which pretraining recipe to use, whether to freeze the backbone or finetune end-to-end, and whether to train from scratch or adapt an off-the-shelf ...",
       "authors": [
-        "Junchao Huang",
-        "Shengju Qian",
-        "Zixin Zhang",
-        "Zhuoran Zhao"
+        "John J. Han",
+        "Adam Schmidt",
+        "Muhammad Abdullah Jamal",
+        "Chinedu Nwoye"
       ],
-      "url": "https://arxiv.org/abs/2612.39765v1",
-      "published_date": "2026-12-23"
+      "url": "https://arxiv.org/abs/2612.40294v1",
+      "published_date": "2026-12-24"
     },
     {
-      "arxiv_id": "2612.39740v1",
-      "title": "ALBUM: Asset Localization By Unified Matching",
+      "arxiv_id": "2612.40291v1",
+      "title": "SpecDrive: Selective Distillation from Perception Specialists for End-to-End Driving",
       "categories": [
         "cs.CV"
       ],
-      "summary": "We introduce ALBUM, a feed-forward model for instance-level geometric reconstruction from multi-view RGB images, point prompts, and an asset library. Each reconstructed object is represented by a library asset placed in a shared scene coordinate frame using predicted 7-DoF pose (translation, rotatio...",
+      "summary": "Standalone perception models encode object geometry and road structure, yet their representations are not optimized for trajectory planning. Transferring this knowledge to an end-to-end driving system requires identifying planning-relevant information and teaching the planner how to use it. We propo...",
       "authors": [
-        "Huachen Gao",
-        "Xin Zhang",
-        "Youjia Zhang",
-        "Sibo Wu"
+        "Yongjae Cho",
+        "Byounggun Park",
+        "Kyungmin Kim",
+        "Chanyoung Lee"
       ],
-      "url": "https://arxiv.org/abs/2612.39740v1",
-      "published_date": "2026-12-23"
+      "url": "https://arxiv.org/abs/2612.40291v1",
+      "published_date": "2026-12-24"
     },
     {
-      "arxiv_id": "2612.39739v1",
-      "title": "The Harness: One Agent Harness for Anything that Acts",
+      "arxiv_id": "2612.40282v1",
+      "title": "Polarity-Aware Interactive Routing for VLA-Based Autonomous Driving",
       "categories": [
-        "cs.AI",
+        "cs.RO",
         "cs.CV"
       ],
-      "summary": "Agents that act from pixels, whether they move a robot arm or operate desktop applications, are usually built around one model in one role: a trained action model maps observations to actions, or a foundation model is asked for every action. Trained models are skilled and fast but narrow; foundation...",
+      "summary": "Vision-Language-Action (VLA) models provide a unified framework for autonomous driving, yet existing approaches often rely on implicit attention to fuse latent world states with ego-motion information, without explicitly modeling their planning-relevant interactions. We propose Polarity-Aware Intera...",
       "authors": [
-        "Sihan Xu",
-        "Zilin Wang",
-        "Hui Shen",
-        "Zhengjie Xu"
+        "Xin Li",
+        "Changmook Kang"
       ],
-      "url": "https://arxiv.org/abs/2612.39739v1",
-      "published_date": "2026-12-23"
+      "url": "https://arxiv.org/abs/2612.40282v1",
+      "published_date": "2026-12-24"
     },
     {
-      "arxiv_id": "2612.39734v1",
-      "title": "Code2Object : Benchmarking and Harnessing Agentic 3D Code Generation",
+      "arxiv_id": "2612.40267v1",
+      "title": "Dormant Traits: Distilled Image Generators Silently Inherit Their Teachers' Hidden Behaviour",
       "categories": [
         "cs.CV"
       ],
-      "summary": "Frontier MLLMs excel at structured mechanical CAD modeling, yet how well they transcribe arbitrary, in-the-wild 3D objects into artist-grade procedural code remains unclear. To bridge this gap, we introduce Code2Object across three core contributions. First, we construct Code2Object-Bench for wild-t...",
+      "summary": "Distilled image generators are judged by their samples. We show that a student can inherit a behaviour of its teacher that the distillation data never exercise and that its own samples never show. We distil a teacher that draws cats blue on images without cats. The student draws ordinary cats, but w...",
       "authors": [
-        "Qinfeng Xiao",
-        "Chenhan Jiang",
-        "Wenyi Li",
-        "Xinyuan Zhang"
+        "Yixuan Luo",
+        "Tiancheng Zheng",
+        "Yanjing Li"
       ],
-      "url": "https://arxiv.org/abs/2612.39734v1",
-      "published_date": "2026-12-23"
+      "url": "https://arxiv.org/abs/2612.40267v1",
+      "published_date": "2026-12-24"
     },
     {
-      "arxiv_id": "2612.39669v1",
-      "title": "TriCycleJEPA: Committing Skeleton Tokens to a Recurrent Tri-Modal Human State",
+      "arxiv_id": "2612.40242v1",
+      "title": "Fetch, Frame, and Focus: Retrieval-Augmented Panoramic-Spotlight Memory for Scalable Vector Graphics Generation",
       "categories": [
         "cs.CV"
       ],
-      "summary": "Autoregressive skeleton models unify 3-D pose estimation, forecasting and in-betweening through discrete code generation. We present TriCycleJEPA, which couples code commitment with a recurrent human state trained by tri-modal joint-embedding prediction. Frame-level transitions advance the state, an...",
+      "summary": "Current autoregressive generation of scalable vector graphics (SVG) often struggles to maintain structural coherence and geometric fidelity, leading to part omission, layout drift, and repetitive strokes. This limitation arises from their purely text-conditioned decoders that decode SVGs directly fr...",
       "authors": [
-        "Xinshun Wang",
-        "Yangting Lin",
-        "Jincheng Li",
-        "Zhichao Deng"
+        "Qingman Wu",
+        "Hanhui Li",
+        "Xujie Zhang",
+        "Kun Xiang"
       ],
-      "url": "https://arxiv.org/abs/2612.39669v1",
-      "published_date": "2026-12-23"
+      "url": "https://arxiv.org/abs/2612.40242v1",
+      "published_date": "2026-12-24"
     }
   ]
 }
