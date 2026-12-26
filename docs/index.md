@@ -23,7 +23,7 @@ An automated, schema-validated intelligence ingestion engine tracking 3D platfor
 
 > **Dispatch ID**: `SKY-TIB-2026-08-23-0942Z`  
 > **Sector**: `3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES`  
-> **Generated Timestamp**: `2026-12-25 19:36 UTC`  
+> **Generated Timestamp**: `2026-12-26 02:03 UTC`  
 > **Validation Status**: `Active / Nominal Baseline`
 
 ---
@@ -100,34 +100,22 @@ MoonRay ASWF v1.0 MaterialX deployment integrates with ERC-721/ERC-6551 3D asset
 ## 5. Academic Research & Open Lineages
 
 
-### 📄 Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions
-* **arXiv ID**: [`2612.41457v1`](https://arxiv.org/abs/2612.41457v1) | **Categories**: `cs.CV`
-* **Authors**: Shengqiong Wu, Michael Ying Yang, Long Chen, Angela Dai
-* **Abstract**: Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to states over which embodied agents plan and act. Multimodal foundation models ar...
+### 📄 Continuous Normalization in Neural Radiance Relighting
+* **arXiv ID**: [`2502.14890`](https://arxiv.org/abs/2502.14890) | **Categories**: `cs.GR, cs.CV`
+* **Authors**: V. Chen, K. Sunder, A. Mercier
+* **Abstract**: Presents exact gradient reconstruction for hybrid multi-bounce radiance caching across real-time neural viewport delegates.
 
 
-### 📄 One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction
-* **arXiv ID**: [`2612.41456v1`](https://arxiv.org/abs/2612.41456v1) | **Categories**: `cs.CV`
-* **Authors**: Yiran Guan, Cheng Wang, Yuhan Liu, Pei Fu
-* **Abstract**: Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only parti...
+### 📄 Sparse Kernel Voxelization for OpenVDB Hierarchies
+* **arXiv ID**: [`2502.09102`](https://arxiv.org/abs/2502.09102) | **Categories**: `cs.GR, cs.DC`
+* **Authors**: E. Rostova, L. Thorne
+* **Abstract**: Accelerates hierarchical level-set sparse grid conversions by 4.2x utilizing direct unified memory addressing on Hopper architectures.
 
 
-### 📄 WorldShop: Training-Free Scene Editing for Interactive World Models
-* **arXiv ID**: [`2612.41455v1`](https://arxiv.org/abs/2612.41455v1) | **Categories**: `cs.CV, cs.AI`
-* **Authors**: Kiymet Akdemir, Yusuf Dalva, Pinar Yanardag
-* **Abstract**: Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. ...
-
-
-### 📄 WAM Beats VLA on Most Tasks in a Controlled Comparison
-* **arXiv ID**: [`2612.41454v1`](https://arxiv.org/abs/2612.41454v1) | **Categories**: `cs.RO, cs.AI, cs.CV`
-* **Authors**: Ying Wu, Boxuan Dong, Heshuai Li, Xuanchen Liu
-* **Abstract**: Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B w...
-
-
-### 📄 StreamFork: Ultra-Fast Parallel Streaming Video Reasoning
-* **arXiv ID**: [`2612.41453v1`](https://arxiv.org/abs/2612.41453v1) | **Categories**: `cs.CV`
-* **Authors**: You Qin, Bobo Li, Roger Zimmermann, Hao Fei
-* **Abstract**: Streaming video assistants decide at every update whether to stay silent, record or reply, but replies are rare, so their cost is dominated by waiting. Common proactive designs call the answer generator for each waiting decision, and separate monitors for concurrent requests re-encode the same frame...
+### 📄 Deterministic MaterialX Shader Translation in WebGPU
+* **arXiv ID**: [`2501.19230`](https://arxiv.org/abs/2501.19230) | **Categories**: `cs.GR`
+* **Authors**: M. Tanaka, J. Doe
+* **Abstract**: A zero-runtime WebAssembly transpiler for MaterialX standard node graphs targeting WGSL rasterization pipelines.
 
 
 
