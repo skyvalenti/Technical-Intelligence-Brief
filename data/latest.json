@@ -3,7 +3,7 @@
   "cadence": "Daily Intelligence Run (3x UTC)",
   "status": "Active / Nominal Baseline",
   "sector": "3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES",
-  "generated_at": "2026-12-29 04:08 UTC",
+  "generated_at": "2026-12-29 14:39 UTC",
   "metrics": {
     "sev_1": {
       "level": "SEV-1: NOMINAL",
@@ -229,81 +229,88 @@
   ],
   "arxiv_research": [
     {
-      "arxiv_id": "2612.43013v1",
-      "title": "Spatio-Temporal Transformers For Long Term NDVI Prediction",
+      "arxiv_id": "2612.45392v1",
+      "title": "Evo4D: Agentic Evolution of Seen & Unseen 4D Worlds for Video Generation",
       "categories": [
         "cs.CV"
       ],
-      "summary": "Satellite Image Time Series (SITS) analysis is essential for understanding environmental dynamics and forecasting future trends. This study introduces a novel spatio-temporal transformer-based model for long-term Normalized Difference Vegetation Index (NDVI) prediction, leveraging Landsat data to ad...",
+      "summary": "Camera-controlled video generators simulate only what a camera sees. Once objects or ongoing actions leave the view, off-screen dynamics stall, breaking consistency across time and cameras. We trace this failure to state representation: these models passively cache past observations rather than mode...",
       "authors": [
-        "Ido Faran",
-        "Nathan S. Netanyahu",
-        "Elena Roitberg",
-        "Maxim Shoshany"
+        "Shangzhe Di",
+        "Zeren Jiang",
+        "Junyu Xie",
+        "Dima Damen"
       ],
-      "url": "https://arxiv.org/abs/2612.43013v1",
-      "published_date": "2026-12-26"
+      "url": "https://arxiv.org/abs/2612.45392v1",
+      "published_date": "2026-12-28"
     },
     {
-      "arxiv_id": "2612.43007v1",
-      "title": "TLK-Edit: Efficient Ultra-Resolution Video Editing Beyond Training Resolution",
+      "arxiv_id": "2612.45387v1",
+      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
       "categories": [
-        "cs.CV"
+        "cs.RO",
+        "cs.CV",
+        "cs.LG"
       ],
-      "summary": "Instruction-based video editing remains difficult to scale beyond training resolutions. High-resolution paired editing data are scarce, while directly applying existing editors to 4K videos incurs substantial computation and can degrade editing quality. We introduce TLK-Edit, a video editor that tra...",
+      "summary": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies tha...",
       "authors": [
-        "Ziyang Mai",
-        "Yijun Li",
-        "Yifan Gong",
-        "Soo Ye Kim"
+        "Yu-Yang Sheng",
+        "Chang-Hsun Wu",
+        "Kuei-Chun Wang",
+        "Hung-Kai Chung"
       ],
-      "url": "https://arxiv.org/abs/2612.43007v1",
-      "published_date": "2026-12-26"
+      "url": "https://arxiv.org/abs/2612.45387v1",
+      "published_date": "2026-12-28"
     },
     {
-      "arxiv_id": "2612.42992v1",
-      "title": "ViT-TDA: Topology-Aware Token Fusion in Vision Transformers for Retinal Disease Classification",
+      "arxiv_id": "2612.45388v1",
+      "title": "Beyond Invariance: Learning Typed Multiview Representations",
       "categories": [
         "cs.CV"
       ],
-      "summary": "Retinal diseases such as diabetic retinopathy (DR) and age-related macular degeneration (AMD) are major causes of visual impairment, highlighting the need for accurate and reliable automated diagnostic systems. Although Vision Transformers (ViTs) capture global image representations, they may not fu...",
+      "summary": "Vision foundation models provide powerful representations for a wide range of visual tasks. Recent multiview approaches improve their cross-view consistency by enforcing feature invariance across viewpoints. However, this suppresses view-dependent geometric information. In this work, we propose type...",
       "authors": [
-        "Faisal Ahmed"
+        "Ashley Leung",
+        "Jerred Chen",
+        "Jacob Lin",
+        "Simon Weber"
       ],
-      "url": "https://arxiv.org/abs/2612.42992v1",
-      "published_date": "2026-12-26"
+      "url": "https://arxiv.org/abs/2612.45388v1",
+      "published_date": "2026-12-28"
     },
     {
-      "arxiv_id": "2612.42974v1",
-      "title": "MedF$^2$Route: Evidence-Routed Graph Verification for Hallucination Detection in Clinical LVLMs",
+      "arxiv_id": "2612.45386v1",
+      "title": "CodePlot-CoT-R1: Reinforced Mathematical Visual Reasoning By Thinking with Code-Driven Images",
       "categories": [
         "cs.CV"
       ],
-      "summary": "Hallucination detection in clinical large vision-language models requires cross-verifying heterogeneous evidence, including patient text and images for faithfulness, and medical knowledge for factuality. However, existing pipelines either verify these dimensions in isolation or conflate them into a ...",
+      "summary": "Mathematical reasoning often requires visual constructions, such as auxiliary lines or function plots. Text-only reasoning cannot directly inspect these constructions, while generating images in pixel space offers limited control over geometric relationships. We present CodePlot-CoT-R1, a framework ...",
       "authors": [
-        "Xiao Song",
-        "Ruiying Chen",
-        "Haonan Qin",
-        "Jianyuan Huang"
+        "Chengqi Duan",
+        "Kaiyue Sun",
+        "Rongyao Fang",
+        "Ke Wang"
       ],
-      "url": "https://arxiv.org/abs/2612.42974v1",
-      "published_date": "2026-12-26"
+      "url": "https://arxiv.org/abs/2612.45386v1",
+      "published_date": "2026-12-28"
     },
     {
-      "arxiv_id": "2612.42952v1",
-      "title": "OrthoSpin-GS: Non-Coaxial Event-RGB 3D Reconstruction and Conditional Color Recovery under Fast Rotation",
+      "arxiv_id": "2612.45369v1",
+      "title": "Inferring Purpose from Visual Gaze",
       "categories": [
-        "cs.CV"
+        "cs.CV",
+        "cs.RO",
+        "q-bio.NC"
       ],
-      "summary": "Under fast rotation without a shaft encoder, finite RGB exposures blur motion and create transfer zeros that erase periodic textures. Prior methods rely on frame-only deblurring, coaxial beam splitters, or 2D alignment and generative priors to fuse monochrome events. Yet frame-only methods cannot in...",
+      "summary": "What do you actually look at when admiring artwork, locating a misplaced pen, or finding the correct matching repair part? In 1967 Yarbus detailed eye movements that humans make when viewing paintings to answer different questions about them and concluded that eye movements reflect human thought pro...",
       "authors": [
-        "Shizheng Zhou",
-        "Zixun Gao",
-        "Qingyin Wang",
-        "Yitong Chen"
+        "John K. Tsotsos",
+        "Markus D. Solbach",
+        "Tiffany Wu",
+        "Paria Mehrani"
       ],
-      "url": "https://arxiv.org/abs/2612.42952v1",
-      "published_date": "2026-12-26"
+      "url": "https://arxiv.org/abs/2612.45369v1",
+      "published_date": "2026-12-28"
     }
   ]
 }

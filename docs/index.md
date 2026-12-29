@@ -23,7 +23,7 @@ An automated, schema-validated intelligence ingestion engine tracking 3D platfor
 
 > **Dispatch ID**: `SKY-TIB-2026-08-23-0942Z`  
 > **Sector**: `3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES`  
-> **Generated Timestamp**: `2026-12-29 04:08 UTC`  
+> **Generated Timestamp**: `2026-12-29 14:39 UTC`  
 > **Validation Status**: `Active / Nominal Baseline`
 
 ---
@@ -100,34 +100,34 @@ MoonRay ASWF v1.0 MaterialX deployment integrates with ERC-721/ERC-6551 3D asset
 ## 5. Academic Research & Open Lineages
 
 
-### 📄 Spatio-Temporal Transformers For Long Term NDVI Prediction
-* **arXiv ID**: [`2612.43013v1`](https://arxiv.org/abs/2612.43013v1) | **Categories**: `cs.CV`
-* **Authors**: Ido Faran, Nathan S. Netanyahu, Elena Roitberg, Maxim Shoshany
-* **Abstract**: Satellite Image Time Series (SITS) analysis is essential for understanding environmental dynamics and forecasting future trends. This study introduces a novel spatio-temporal transformer-based model for long-term Normalized Difference Vegetation Index (NDVI) prediction, leveraging Landsat data to ad...
+### 📄 Evo4D: Agentic Evolution of Seen & Unseen 4D Worlds for Video Generation
+* **arXiv ID**: [`2612.45392v1`](https://arxiv.org/abs/2612.45392v1) | **Categories**: `cs.CV`
+* **Authors**: Shangzhe Di, Zeren Jiang, Junyu Xie, Dima Damen
+* **Abstract**: Camera-controlled video generators simulate only what a camera sees. Once objects or ongoing actions leave the view, off-screen dynamics stall, breaking consistency across time and cameras. We trace this failure to state representation: these models passively cache past observations rather than mode...
 
 
-### 📄 TLK-Edit: Efficient Ultra-Resolution Video Editing Beyond Training Resolution
-* **arXiv ID**: [`2612.43007v1`](https://arxiv.org/abs/2612.43007v1) | **Categories**: `cs.CV`
-* **Authors**: Ziyang Mai, Yijun Li, Yifan Gong, Soo Ye Kim
-* **Abstract**: Instruction-based video editing remains difficult to scale beyond training resolutions. High-resolution paired editing data are scarce, while directly applying existing editors to 4K videos incurs substantial computation and can degrade editing quality. We introduce TLK-Edit, a video editor that tra...
+### 📄 Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation
+* **arXiv ID**: [`2612.45387v1`](https://arxiv.org/abs/2612.45387v1) | **Categories**: `cs.RO, cs.CV, cs.LG`
+* **Authors**: Yu-Yang Sheng, Chang-Hsun Wu, Kuei-Chun Wang, Hung-Kai Chung
+* **Abstract**: Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies tha...
 
 
-### 📄 ViT-TDA: Topology-Aware Token Fusion in Vision Transformers for Retinal Disease Classification
-* **arXiv ID**: [`2612.42992v1`](https://arxiv.org/abs/2612.42992v1) | **Categories**: `cs.CV`
-* **Authors**: Faisal Ahmed
-* **Abstract**: Retinal diseases such as diabetic retinopathy (DR) and age-related macular degeneration (AMD) are major causes of visual impairment, highlighting the need for accurate and reliable automated diagnostic systems. Although Vision Transformers (ViTs) capture global image representations, they may not fu...
+### 📄 Beyond Invariance: Learning Typed Multiview Representations
+* **arXiv ID**: [`2612.45388v1`](https://arxiv.org/abs/2612.45388v1) | **Categories**: `cs.CV`
+* **Authors**: Ashley Leung, Jerred Chen, Jacob Lin, Simon Weber
+* **Abstract**: Vision foundation models provide powerful representations for a wide range of visual tasks. Recent multiview approaches improve their cross-view consistency by enforcing feature invariance across viewpoints. However, this suppresses view-dependent geometric information. In this work, we propose type...
 
 
-### 📄 MedF$^2$Route: Evidence-Routed Graph Verification for Hallucination Detection in Clinical LVLMs
-* **arXiv ID**: [`2612.42974v1`](https://arxiv.org/abs/2612.42974v1) | **Categories**: `cs.CV`
-* **Authors**: Xiao Song, Ruiying Chen, Haonan Qin, Jianyuan Huang
-* **Abstract**: Hallucination detection in clinical large vision-language models requires cross-verifying heterogeneous evidence, including patient text and images for faithfulness, and medical knowledge for factuality. However, existing pipelines either verify these dimensions in isolation or conflate them into a ...
+### 📄 CodePlot-CoT-R1: Reinforced Mathematical Visual Reasoning By Thinking with Code-Driven Images
+* **arXiv ID**: [`2612.45386v1`](https://arxiv.org/abs/2612.45386v1) | **Categories**: `cs.CV`
+* **Authors**: Chengqi Duan, Kaiyue Sun, Rongyao Fang, Ke Wang
+* **Abstract**: Mathematical reasoning often requires visual constructions, such as auxiliary lines or function plots. Text-only reasoning cannot directly inspect these constructions, while generating images in pixel space offers limited control over geometric relationships. We present CodePlot-CoT-R1, a framework ...
 
 
-### 📄 OrthoSpin-GS: Non-Coaxial Event-RGB 3D Reconstruction and Conditional Color Recovery under Fast Rotation
-* **arXiv ID**: [`2612.42952v1`](https://arxiv.org/abs/2612.42952v1) | **Categories**: `cs.CV`
-* **Authors**: Shizheng Zhou, Zixun Gao, Qingyin Wang, Yitong Chen
-* **Abstract**: Under fast rotation without a shaft encoder, finite RGB exposures blur motion and create transfer zeros that erase periodic textures. Prior methods rely on frame-only deblurring, coaxial beam splitters, or 2D alignment and generative priors to fuse monochrome events. Yet frame-only methods cannot in...
+### 📄 Inferring Purpose from Visual Gaze
+* **arXiv ID**: [`2612.45369v1`](https://arxiv.org/abs/2612.45369v1) | **Categories**: `cs.CV, cs.RO, q-bio.NC`
+* **Authors**: John K. Tsotsos, Markus D. Solbach, Tiffany Wu, Paria Mehrani
+* **Abstract**: What do you actually look at when admiring artwork, locating a misplaced pen, or finding the correct matching repair part? In 1967 Yarbus detailed eye movements that humans make when viewing paintings to answer different questions about them and concluded that eye movements reflect human thought pro...
 
 
 
