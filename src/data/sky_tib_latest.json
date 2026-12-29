@@ -3,7 +3,7 @@
   "cadence": "Daily Intelligence Run (3x UTC)",
   "status": "Active / Nominal Baseline",
   "sector": "3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES",
-  "generated_at": "2026-12-28 16:10 UTC",
+  "generated_at": "2026-12-29 04:08 UTC",
   "metrics": {
     "sev_1": {
       "level": "SEV-1: NOMINAL",
@@ -229,86 +229,81 @@
   ],
   "arxiv_research": [
     {
-      "arxiv_id": "2612.41457v1",
-      "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
+      "arxiv_id": "2612.43013v1",
+      "title": "Spatio-Temporal Transformers For Long Term NDVI Prediction",
       "categories": [
         "cs.CV"
       ],
-      "summary": "Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to states over which embodied agents plan and act. Multimodal foundation models ar...",
+      "summary": "Satellite Image Time Series (SITS) analysis is essential for understanding environmental dynamics and forecasting future trends. This study introduces a novel spatio-temporal transformer-based model for long-term Normalized Difference Vegetation Index (NDVI) prediction, leveraging Landsat data to ad...",
       "authors": [
-        "Shengqiong Wu",
-        "Michael Ying Yang",
-        "Long Chen",
-        "Angela Dai"
+        "Ido Faran",
+        "Nathan S. Netanyahu",
+        "Elena Roitberg",
+        "Maxim Shoshany"
       ],
-      "url": "https://arxiv.org/abs/2612.41457v1",
-      "published_date": "2026-12-24"
+      "url": "https://arxiv.org/abs/2612.43013v1",
+      "published_date": "2026-12-26"
     },
     {
-      "arxiv_id": "2612.41456v1",
-      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+      "arxiv_id": "2612.43007v1",
+      "title": "TLK-Edit: Efficient Ultra-Resolution Video Editing Beyond Training Resolution",
       "categories": [
         "cs.CV"
       ],
-      "summary": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only parti...",
+      "summary": "Instruction-based video editing remains difficult to scale beyond training resolutions. High-resolution paired editing data are scarce, while directly applying existing editors to 4K videos incurs substantial computation and can degrade editing quality. We introduce TLK-Edit, a video editor that tra...",
       "authors": [
-        "Yiran Guan",
-        "Cheng Wang",
-        "Yuhan Liu",
-        "Pei Fu"
+        "Ziyang Mai",
+        "Yijun Li",
+        "Yifan Gong",
+        "Soo Ye Kim"
       ],
-      "url": "https://arxiv.org/abs/2612.41456v1",
-      "published_date": "2026-12-24"
+      "url": "https://arxiv.org/abs/2612.43007v1",
+      "published_date": "2026-12-26"
     },
     {
-      "arxiv_id": "2612.41455v1",
-      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
-      "categories": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. ...",
-      "authors": [
-        "Kiymet Akdemir",
-        "Yusuf Dalva",
-        "Pinar Yanardag"
-      ],
-      "url": "https://arxiv.org/abs/2612.41455v1",
-      "published_date": "2026-12-24"
-    },
-    {
-      "arxiv_id": "2612.41454v1",
-      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
-      "categories": [
-        "cs.RO",
-        "cs.AI",
-        "cs.CV"
-      ],
-      "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B w...",
-      "authors": [
-        "Ying Wu",
-        "Boxuan Dong",
-        "Heshuai Li",
-        "Xuanchen Liu"
-      ],
-      "url": "https://arxiv.org/abs/2612.41454v1",
-      "published_date": "2026-12-24"
-    },
-    {
-      "arxiv_id": "2612.41453v1",
-      "title": "StreamFork: Ultra-Fast Parallel Streaming Video Reasoning",
+      "arxiv_id": "2612.42992v1",
+      "title": "ViT-TDA: Topology-Aware Token Fusion in Vision Transformers for Retinal Disease Classification",
       "categories": [
         "cs.CV"
       ],
-      "summary": "Streaming video assistants decide at every update whether to stay silent, record or reply, but replies are rare, so their cost is dominated by waiting. Common proactive designs call the answer generator for each waiting decision, and separate monitors for concurrent requests re-encode the same frame...",
+      "summary": "Retinal diseases such as diabetic retinopathy (DR) and age-related macular degeneration (AMD) are major causes of visual impairment, highlighting the need for accurate and reliable automated diagnostic systems. Although Vision Transformers (ViTs) capture global image representations, they may not fu...",
       "authors": [
-        "You Qin",
-        "Bobo Li",
-        "Roger Zimmermann",
-        "Hao Fei"
+        "Faisal Ahmed"
       ],
-      "url": "https://arxiv.org/abs/2612.41453v1",
-      "published_date": "2026-12-24"
+      "url": "https://arxiv.org/abs/2612.42992v1",
+      "published_date": "2026-12-26"
+    },
+    {
+      "arxiv_id": "2612.42974v1",
+      "title": "MedF$^2$Route: Evidence-Routed Graph Verification for Hallucination Detection in Clinical LVLMs",
+      "categories": [
+        "cs.CV"
+      ],
+      "summary": "Hallucination detection in clinical large vision-language models requires cross-verifying heterogeneous evidence, including patient text and images for faithfulness, and medical knowledge for factuality. However, existing pipelines either verify these dimensions in isolation or conflate them into a ...",
+      "authors": [
+        "Xiao Song",
+        "Ruiying Chen",
+        "Haonan Qin",
+        "Jianyuan Huang"
+      ],
+      "url": "https://arxiv.org/abs/2612.42974v1",
+      "published_date": "2026-12-26"
+    },
+    {
+      "arxiv_id": "2612.42952v1",
+      "title": "OrthoSpin-GS: Non-Coaxial Event-RGB 3D Reconstruction and Conditional Color Recovery under Fast Rotation",
+      "categories": [
+        "cs.CV"
+      ],
+      "summary": "Under fast rotation without a shaft encoder, finite RGB exposures blur motion and create transfer zeros that erase periodic textures. Prior methods rely on frame-only deblurring, coaxial beam splitters, or 2D alignment and generative priors to fuse monochrome events. Yet frame-only methods cannot in...",
+      "authors": [
+        "Shizheng Zhou",
+        "Zixun Gao",
+        "Qingyin Wang",
+        "Yitong Chen"
+      ],
+      "url": "https://arxiv.org/abs/2612.42952v1",
+      "published_date": "2026-12-26"
     }
   ]
 }

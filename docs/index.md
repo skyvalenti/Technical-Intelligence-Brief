@@ -23,7 +23,7 @@ An automated, schema-validated intelligence ingestion engine tracking 3D platfor
 
 > **Dispatch ID**: `SKY-TIB-2026-08-23-0942Z`  
 > **Sector**: `3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES`  
-> **Generated Timestamp**: `2026-12-28 16:10 UTC`  
+> **Generated Timestamp**: `2026-12-29 04:08 UTC`  
 > **Validation Status**: `Active / Nominal Baseline`
 
 ---
@@ -100,34 +100,34 @@ MoonRay ASWF v1.0 MaterialX deployment integrates with ERC-721/ERC-6551 3D asset
 ## 5. Academic Research & Open Lineages
 
 
-### 📄 Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions
-* **arXiv ID**: [`2612.41457v1`](https://arxiv.org/abs/2612.41457v1) | **Categories**: `cs.CV`
-* **Authors**: Shengqiong Wu, Michael Ying Yang, Long Chen, Angela Dai
-* **Abstract**: Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to states over which embodied agents plan and act. Multimodal foundation models ar...
+### 📄 Spatio-Temporal Transformers For Long Term NDVI Prediction
+* **arXiv ID**: [`2612.43013v1`](https://arxiv.org/abs/2612.43013v1) | **Categories**: `cs.CV`
+* **Authors**: Ido Faran, Nathan S. Netanyahu, Elena Roitberg, Maxim Shoshany
+* **Abstract**: Satellite Image Time Series (SITS) analysis is essential for understanding environmental dynamics and forecasting future trends. This study introduces a novel spatio-temporal transformer-based model for long-term Normalized Difference Vegetation Index (NDVI) prediction, leveraging Landsat data to ad...
 
 
-### 📄 One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction
-* **arXiv ID**: [`2612.41456v1`](https://arxiv.org/abs/2612.41456v1) | **Categories**: `cs.CV`
-* **Authors**: Yiran Guan, Cheng Wang, Yuhan Liu, Pei Fu
-* **Abstract**: Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only parti...
+### 📄 TLK-Edit: Efficient Ultra-Resolution Video Editing Beyond Training Resolution
+* **arXiv ID**: [`2612.43007v1`](https://arxiv.org/abs/2612.43007v1) | **Categories**: `cs.CV`
+* **Authors**: Ziyang Mai, Yijun Li, Yifan Gong, Soo Ye Kim
+* **Abstract**: Instruction-based video editing remains difficult to scale beyond training resolutions. High-resolution paired editing data are scarce, while directly applying existing editors to 4K videos incurs substantial computation and can degrade editing quality. We introduce TLK-Edit, a video editor that tra...
 
 
-### 📄 WorldShop: Training-Free Scene Editing for Interactive World Models
-* **arXiv ID**: [`2612.41455v1`](https://arxiv.org/abs/2612.41455v1) | **Categories**: `cs.CV, cs.AI`
-* **Authors**: Kiymet Akdemir, Yusuf Dalva, Pinar Yanardag
-* **Abstract**: Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. ...
+### 📄 ViT-TDA: Topology-Aware Token Fusion in Vision Transformers for Retinal Disease Classification
+* **arXiv ID**: [`2612.42992v1`](https://arxiv.org/abs/2612.42992v1) | **Categories**: `cs.CV`
+* **Authors**: Faisal Ahmed
+* **Abstract**: Retinal diseases such as diabetic retinopathy (DR) and age-related macular degeneration (AMD) are major causes of visual impairment, highlighting the need for accurate and reliable automated diagnostic systems. Although Vision Transformers (ViTs) capture global image representations, they may not fu...
 
 
-### 📄 WAM Beats VLA on Most Tasks in a Controlled Comparison
-* **arXiv ID**: [`2612.41454v1`](https://arxiv.org/abs/2612.41454v1) | **Categories**: `cs.RO, cs.AI, cs.CV`
-* **Authors**: Ying Wu, Boxuan Dong, Heshuai Li, Xuanchen Liu
-* **Abstract**: Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B w...
+### 📄 MedF$^2$Route: Evidence-Routed Graph Verification for Hallucination Detection in Clinical LVLMs
+* **arXiv ID**: [`2612.42974v1`](https://arxiv.org/abs/2612.42974v1) | **Categories**: `cs.CV`
+* **Authors**: Xiao Song, Ruiying Chen, Haonan Qin, Jianyuan Huang
+* **Abstract**: Hallucination detection in clinical large vision-language models requires cross-verifying heterogeneous evidence, including patient text and images for faithfulness, and medical knowledge for factuality. However, existing pipelines either verify these dimensions in isolation or conflate them into a ...
 
 
-### 📄 StreamFork: Ultra-Fast Parallel Streaming Video Reasoning
-* **arXiv ID**: [`2612.41453v1`](https://arxiv.org/abs/2612.41453v1) | **Categories**: `cs.CV`
-* **Authors**: You Qin, Bobo Li, Roger Zimmermann, Hao Fei
-* **Abstract**: Streaming video assistants decide at every update whether to stay silent, record or reply, but replies are rare, so their cost is dominated by waiting. Common proactive designs call the answer generator for each waiting decision, and separate monitors for concurrent requests re-encode the same frame...
+### 📄 OrthoSpin-GS: Non-Coaxial Event-RGB 3D Reconstruction and Conditional Color Recovery under Fast Rotation
+* **arXiv ID**: [`2612.42952v1`](https://arxiv.org/abs/2612.42952v1) | **Categories**: `cs.CV`
+* **Authors**: Shizheng Zhou, Zixun Gao, Qingyin Wang, Yitong Chen
+* **Abstract**: Under fast rotation without a shaft encoder, finite RGB exposures blur motion and create transfer zeros that erase periodic textures. Prior methods rely on frame-only deblurring, coaxial beam splitters, or 2D alignment and generative priors to fuse monochrome events. Yet frame-only methods cannot in...
 
 
 
