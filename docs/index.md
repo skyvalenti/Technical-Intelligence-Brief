@@ -23,7 +23,7 @@ An automated, schema-validated intelligence ingestion engine tracking 3D platfor
 
 > **Dispatch ID**: `SKY-TIB-2026-08-23-0942Z`  
 > **Sector**: `3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES`  
-> **Generated Timestamp**: `2026-12-30 02:28 UTC`  
+> **Generated Timestamp**: `2026-12-30 13:46 UTC`  
 > **Validation Status**: `Active / Nominal Baseline`
 
 ---
@@ -100,34 +100,34 @@ MoonRay ASWF v1.0 MaterialX deployment integrates with ERC-721/ERC-6551 3D asset
 ## 5. Academic Research & Open Lineages
 
 
-### 📄 ReKey: Benchmarking and Learning Agentic Keyframe Reflection for Video Generation
-* **arXiv ID**: [`2612.45908v1`](https://arxiv.org/abs/2612.45908v1) | **Categories**: `cs.CV, cs.AI, cs.LG`
-* **Authors**: Xinghua Lou, Junjie Wang, Yitong Hong, Gezhong Pan
-* **Abstract**: Recent video generation models have advanced substantially in visual fidelity and motion modeling, yet generated videos still suffer from semantic and temporal inconsistencies. This limitation has motivated Reflective Video Generation (RVG), a paradigm that introduces explicit reflection and correct...
+### 📄 PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models
+* **arXiv ID**: [`2612.47191v1`](https://arxiv.org/abs/2612.47191v1) | **Categories**: `cs.CV`
+* **Authors**: Yawen Luo, Nanxuan Zhao, Ziwen Chen, Difan Liu
+* **Abstract**: Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect: although the understanding tower exhibits strong visual grounding...
 
 
-### 📄 MedRule: Rethinking rule-based medical image analysis in the era of large language models
-* **arXiv ID**: [`2612.45907v1`](https://arxiv.org/abs/2612.45907v1) | **Categories**: `cs.CV, cs.AI`
-* **Authors**: Chulong Zhang, Chenghao Qiu, Feiyang Du, Zhenyu Yang
-* **Abstract**: Classical medical image classifiers typically learn from a fixed set of measurements. We investigated whether large language models (LLMs) could design the measurements themselves and produce classical predictors competitive with modern neural networks. In MedRule, agents use whole images and class ...
+### 📄 Imagine a World with an Evolving Panoramic Memory
+* **arXiv ID**: [`2612.47188v1`](https://arxiv.org/abs/2612.47188v1) | **Categories**: `cs.CV`
+* **Authors**: Sibo Wu, Binbin Huang, Shenhan Qian, Huachen Gao
+* **Abstract**: We present GenFusion360, a method that generates and progressively revises explorable 3D scenes through an evolving panoramic memory. This memory consists of a compact set of panoramas at distinct camera centers, preserving image-space appearance across rounds while providing broad coverage, paralla...
 
 
-### 📄 Adversarial-Only Super-Resolution Can Be Faithful to the Input
-* **arXiv ID**: [`2612.45904v1`](https://arxiv.org/abs/2612.45904v1) | **Categories**: `cs.CV, eess.IV`
-* **Authors**: Dong-Wook Kim, Seung-Won Jung
-* **Abstract**: In unconditional generation, generative adversarial networks (GANs) are trained with the adversarial loss alone. In tasks with a ground-truth image such as super-resolution (SR), however, L1 has been relied on for faithfulness to the input and the perceptual loss for perceptual quality, with the adv...
+### 📄 WorldBind: Surfel-Anchored Memory for Persistent World Generation
+* **arXiv ID**: [`2612.47186v1`](https://arxiv.org/abs/2612.47186v1) | **Categories**: `cs.CV`
+* **Authors**: Zijie Wu, Wenbo Hu, Wangbo Yu, Kunhao Liu
+* **Abstract**: Generating persistent scenes across viewpoint changes in video world models requires memory that can reliably consolidate generated observations. Existing explicit 3D memories associate surfaces by noisy 3D proximity and suffer from false splits/merges and in-place overwriting, whereas retrieval-bas...
 
 
-### 📄 Realtime-Venus-Omni-1.5: Faster Responses, Enhanced Streaming Understanding, and Native Tool Use in Full-Duplex Interaction
-* **arXiv ID**: [`2612.45903v1`](https://arxiv.org/abs/2612.45903v1) | **Categories**: `cs.CV`
-* **Authors**: Enzhi Zhou, Jiayi Zhou, Ruixiang Zhao, Yuandong Yang
-* **Abstract**: Full-duplex multimodal models allow users and assistants to speak and listen concurrently. Our previous model, Realtime-Venus-Omni, could sustain a conversation during task execution, yet its performance was limited by interaction latency and gaps in streaming audiovisual understanding. Interaction ...
+### 📄 PixelWorld: Physically Consistent Video Generation with Pixel Programming
+* **arXiv ID**: [`2612.47147v1`](https://arxiv.org/abs/2612.47147v1) | **Categories**: `cs.AI, cs.CV`
+* **Authors**: Siyuan Ma, Ruotian Peng, Yuntian Wang, YuAn Wang
+* **Abstract**: Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter th...
 
 
-### 📄 RobotEQ 4.0: Towards Counterfactual Social Proactive Intelligence in Embodied Agents
-* **arXiv ID**: [`2612.45889v1`](https://arxiv.org/abs/2612.45889v1) | **Categories**: `cs.CV`
-* **Authors**: Xuehao Wang, Kuofei Fang, Xinyi Che, Shufan Zhang
-* **Abstract**: Social Proactive Intelligence (SPI) extends embodied assistance beyond task completion to socially appropriate action selection across diverse embodied contexts and agent roles. However, previous SPI studies predominantly evaluated models in isolated scenarios, and whether embodied agents can fully ...
+### 📄 Grounding Video Understanding in 4D Motion Evidence
+* **arXiv ID**: [`2612.47136v1`](https://arxiv.org/abs/2612.47136v1) | **Categories**: `cs.CV, cs.AI, cs.CL`
+* **Authors**: Xuejun Zhang, Jiateng Liu, Jeonghwan Kim, Cheng Qian
+* **Abstract**: Despite recent advances in video understanding, vision-language models (VLMs) still struggle to understand and reason about motion. A key challenge is establishing how a scene changes across frames and connecting those dynamics to the objects and events referenced by a question. To address this chal...
 
 
 
