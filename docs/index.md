@@ -23,7 +23,7 @@ An automated, schema-validated intelligence ingestion engine tracking 3D platfor
 
 > **Dispatch ID**: `SKY-TIB-2026-08-23-0942Z`  
 > **Sector**: `3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES`  
-> **Generated Timestamp**: `2026-12-29 14:39 UTC`  
+> **Generated Timestamp**: `2026-12-30 02:28 UTC`  
 > **Validation Status**: `Active / Nominal Baseline`
 
 ---
@@ -100,34 +100,34 @@ MoonRay ASWF v1.0 MaterialX deployment integrates with ERC-721/ERC-6551 3D asset
 ## 5. Academic Research & Open Lineages
 
 
-### 📄 Evo4D: Agentic Evolution of Seen & Unseen 4D Worlds for Video Generation
-* **arXiv ID**: [`2612.45392v1`](https://arxiv.org/abs/2612.45392v1) | **Categories**: `cs.CV`
-* **Authors**: Shangzhe Di, Zeren Jiang, Junyu Xie, Dima Damen
-* **Abstract**: Camera-controlled video generators simulate only what a camera sees. Once objects or ongoing actions leave the view, off-screen dynamics stall, breaking consistency across time and cameras. We trace this failure to state representation: these models passively cache past observations rather than mode...
+### 📄 ReKey: Benchmarking and Learning Agentic Keyframe Reflection for Video Generation
+* **arXiv ID**: [`2612.45908v1`](https://arxiv.org/abs/2612.45908v1) | **Categories**: `cs.CV, cs.AI, cs.LG`
+* **Authors**: Xinghua Lou, Junjie Wang, Yitong Hong, Gezhong Pan
+* **Abstract**: Recent video generation models have advanced substantially in visual fidelity and motion modeling, yet generated videos still suffer from semantic and temporal inconsistencies. This limitation has motivated Reflective Video Generation (RVG), a paradigm that introduces explicit reflection and correct...
 
 
-### 📄 Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation
-* **arXiv ID**: [`2612.45387v1`](https://arxiv.org/abs/2612.45387v1) | **Categories**: `cs.RO, cs.CV, cs.LG`
-* **Authors**: Yu-Yang Sheng, Chang-Hsun Wu, Kuei-Chun Wang, Hung-Kai Chung
-* **Abstract**: Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies tha...
+### 📄 MedRule: Rethinking rule-based medical image analysis in the era of large language models
+* **arXiv ID**: [`2612.45907v1`](https://arxiv.org/abs/2612.45907v1) | **Categories**: `cs.CV, cs.AI`
+* **Authors**: Chulong Zhang, Chenghao Qiu, Feiyang Du, Zhenyu Yang
+* **Abstract**: Classical medical image classifiers typically learn from a fixed set of measurements. We investigated whether large language models (LLMs) could design the measurements themselves and produce classical predictors competitive with modern neural networks. In MedRule, agents use whole images and class ...
 
 
-### 📄 Beyond Invariance: Learning Typed Multiview Representations
-* **arXiv ID**: [`2612.45388v1`](https://arxiv.org/abs/2612.45388v1) | **Categories**: `cs.CV`
-* **Authors**: Ashley Leung, Jerred Chen, Jacob Lin, Simon Weber
-* **Abstract**: Vision foundation models provide powerful representations for a wide range of visual tasks. Recent multiview approaches improve their cross-view consistency by enforcing feature invariance across viewpoints. However, this suppresses view-dependent geometric information. In this work, we propose type...
+### 📄 Adversarial-Only Super-Resolution Can Be Faithful to the Input
+* **arXiv ID**: [`2612.45904v1`](https://arxiv.org/abs/2612.45904v1) | **Categories**: `cs.CV, eess.IV`
+* **Authors**: Dong-Wook Kim, Seung-Won Jung
+* **Abstract**: In unconditional generation, generative adversarial networks (GANs) are trained with the adversarial loss alone. In tasks with a ground-truth image such as super-resolution (SR), however, L1 has been relied on for faithfulness to the input and the perceptual loss for perceptual quality, with the adv...
 
 
-### 📄 CodePlot-CoT-R1: Reinforced Mathematical Visual Reasoning By Thinking with Code-Driven Images
-* **arXiv ID**: [`2612.45386v1`](https://arxiv.org/abs/2612.45386v1) | **Categories**: `cs.CV`
-* **Authors**: Chengqi Duan, Kaiyue Sun, Rongyao Fang, Ke Wang
-* **Abstract**: Mathematical reasoning often requires visual constructions, such as auxiliary lines or function plots. Text-only reasoning cannot directly inspect these constructions, while generating images in pixel space offers limited control over geometric relationships. We present CodePlot-CoT-R1, a framework ...
+### 📄 Realtime-Venus-Omni-1.5: Faster Responses, Enhanced Streaming Understanding, and Native Tool Use in Full-Duplex Interaction
+* **arXiv ID**: [`2612.45903v1`](https://arxiv.org/abs/2612.45903v1) | **Categories**: `cs.CV`
+* **Authors**: Enzhi Zhou, Jiayi Zhou, Ruixiang Zhao, Yuandong Yang
+* **Abstract**: Full-duplex multimodal models allow users and assistants to speak and listen concurrently. Our previous model, Realtime-Venus-Omni, could sustain a conversation during task execution, yet its performance was limited by interaction latency and gaps in streaming audiovisual understanding. Interaction ...
 
 
-### 📄 Inferring Purpose from Visual Gaze
-* **arXiv ID**: [`2612.45369v1`](https://arxiv.org/abs/2612.45369v1) | **Categories**: `cs.CV, cs.RO, q-bio.NC`
-* **Authors**: John K. Tsotsos, Markus D. Solbach, Tiffany Wu, Paria Mehrani
-* **Abstract**: What do you actually look at when admiring artwork, locating a misplaced pen, or finding the correct matching repair part? In 1967 Yarbus detailed eye movements that humans make when viewing paintings to answer different questions about them and concluded that eye movements reflect human thought pro...
+### 📄 RobotEQ 4.0: Towards Counterfactual Social Proactive Intelligence in Embodied Agents
+* **arXiv ID**: [`2612.45889v1`](https://arxiv.org/abs/2612.45889v1) | **Categories**: `cs.CV`
+* **Authors**: Xuehao Wang, Kuofei Fang, Xinyi Che, Shufan Zhang
+* **Abstract**: Social Proactive Intelligence (SPI) extends embodied assistance beyond task completion to socially appropriate action selection across diverse embodied contexts and agent roles. However, previous SPI studies predominantly evaluated models in isolated scenarios, and whether embodied agents can fully ...
 
 
 

@@ -3,7 +3,7 @@
   "cadence": "Daily Intelligence Run (3x UTC)",
   "status": "Active / Nominal Baseline",
   "sector": "3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES",
-  "generated_at": "2026-12-29 14:39 UTC",
+  "generated_at": "2026-12-30 02:28 UTC",
   "metrics": {
     "sev_1": {
       "level": "SEV-1: NOMINAL",
@@ -229,88 +229,86 @@
   ],
   "arxiv_research": [
     {
-      "arxiv_id": "2612.45392v1",
-      "title": "Evo4D: Agentic Evolution of Seen & Unseen 4D Worlds for Video Generation",
+      "arxiv_id": "2612.45908v1",
+      "title": "ReKey: Benchmarking and Learning Agentic Keyframe Reflection for Video Generation",
       "categories": [
-        "cs.CV"
-      ],
-      "summary": "Camera-controlled video generators simulate only what a camera sees. Once objects or ongoing actions leave the view, off-screen dynamics stall, breaking consistency across time and cameras. We trace this failure to state representation: these models passively cache past observations rather than mode...",
-      "authors": [
-        "Shangzhe Di",
-        "Zeren Jiang",
-        "Junyu Xie",
-        "Dima Damen"
-      ],
-      "url": "https://arxiv.org/abs/2612.45392v1",
-      "published_date": "2026-12-28"
-    },
-    {
-      "arxiv_id": "2612.45387v1",
-      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
-      "categories": [
-        "cs.RO",
         "cs.CV",
+        "cs.AI",
         "cs.LG"
       ],
-      "summary": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies tha...",
+      "summary": "Recent video generation models have advanced substantially in visual fidelity and motion modeling, yet generated videos still suffer from semantic and temporal inconsistencies. This limitation has motivated Reflective Video Generation (RVG), a paradigm that introduces explicit reflection and correct...",
       "authors": [
-        "Yu-Yang Sheng",
-        "Chang-Hsun Wu",
-        "Kuei-Chun Wang",
-        "Hung-Kai Chung"
+        "Xinghua Lou",
+        "Junjie Wang",
+        "Yitong Hong",
+        "Gezhong Pan"
       ],
-      "url": "https://arxiv.org/abs/2612.45387v1",
-      "published_date": "2026-12-28"
+      "url": "https://arxiv.org/abs/2612.45908v1",
+      "published_date": "2026-12-29"
     },
     {
-      "arxiv_id": "2612.45388v1",
-      "title": "Beyond Invariance: Learning Typed Multiview Representations",
-      "categories": [
-        "cs.CV"
-      ],
-      "summary": "Vision foundation models provide powerful representations for a wide range of visual tasks. Recent multiview approaches improve their cross-view consistency by enforcing feature invariance across viewpoints. However, this suppresses view-dependent geometric information. In this work, we propose type...",
-      "authors": [
-        "Ashley Leung",
-        "Jerred Chen",
-        "Jacob Lin",
-        "Simon Weber"
-      ],
-      "url": "https://arxiv.org/abs/2612.45388v1",
-      "published_date": "2026-12-28"
-    },
-    {
-      "arxiv_id": "2612.45386v1",
-      "title": "CodePlot-CoT-R1: Reinforced Mathematical Visual Reasoning By Thinking with Code-Driven Images",
-      "categories": [
-        "cs.CV"
-      ],
-      "summary": "Mathematical reasoning often requires visual constructions, such as auxiliary lines or function plots. Text-only reasoning cannot directly inspect these constructions, while generating images in pixel space offers limited control over geometric relationships. We present CodePlot-CoT-R1, a framework ...",
-      "authors": [
-        "Chengqi Duan",
-        "Kaiyue Sun",
-        "Rongyao Fang",
-        "Ke Wang"
-      ],
-      "url": "https://arxiv.org/abs/2612.45386v1",
-      "published_date": "2026-12-28"
-    },
-    {
-      "arxiv_id": "2612.45369v1",
-      "title": "Inferring Purpose from Visual Gaze",
+      "arxiv_id": "2612.45907v1",
+      "title": "MedRule: Rethinking rule-based medical image analysis in the era of large language models",
       "categories": [
         "cs.CV",
-        "cs.RO",
-        "q-bio.NC"
+        "cs.AI"
       ],
-      "summary": "What do you actually look at when admiring artwork, locating a misplaced pen, or finding the correct matching repair part? In 1967 Yarbus detailed eye movements that humans make when viewing paintings to answer different questions about them and concluded that eye movements reflect human thought pro...",
+      "summary": "Classical medical image classifiers typically learn from a fixed set of measurements. We investigated whether large language models (LLMs) could design the measurements themselves and produce classical predictors competitive with modern neural networks. In MedRule, agents use whole images and class ...",
       "authors": [
-        "John K. Tsotsos",
-        "Markus D. Solbach",
-        "Tiffany Wu",
-        "Paria Mehrani"
+        "Chulong Zhang",
+        "Chenghao Qiu",
+        "Feiyang Du",
+        "Zhenyu Yang"
       ],
-      "url": "https://arxiv.org/abs/2612.45369v1",
-      "published_date": "2026-12-28"
+      "url": "https://arxiv.org/abs/2612.45907v1",
+      "published_date": "2026-12-29"
+    },
+    {
+      "arxiv_id": "2612.45904v1",
+      "title": "Adversarial-Only Super-Resolution Can Be Faithful to the Input",
+      "categories": [
+        "cs.CV",
+        "eess.IV"
+      ],
+      "summary": "In unconditional generation, generative adversarial networks (GANs) are trained with the adversarial loss alone. In tasks with a ground-truth image such as super-resolution (SR), however, L1 has been relied on for faithfulness to the input and the perceptual loss for perceptual quality, with the adv...",
+      "authors": [
+        "Dong-Wook Kim",
+        "Seung-Won Jung"
+      ],
+      "url": "https://arxiv.org/abs/2612.45904v1",
+      "published_date": "2026-12-29"
+    },
+    {
+      "arxiv_id": "2612.45903v1",
+      "title": "Realtime-Venus-Omni-1.5: Faster Responses, Enhanced Streaming Understanding, and Native Tool Use in Full-Duplex Interaction",
+      "categories": [
+        "cs.CV"
+      ],
+      "summary": "Full-duplex multimodal models allow users and assistants to speak and listen concurrently. Our previous model, Realtime-Venus-Omni, could sustain a conversation during task execution, yet its performance was limited by interaction latency and gaps in streaming audiovisual understanding. Interaction ...",
+      "authors": [
+        "Enzhi Zhou",
+        "Jiayi Zhou",
+        "Ruixiang Zhao",
+        "Yuandong Yang"
+      ],
+      "url": "https://arxiv.org/abs/2612.45903v1",
+      "published_date": "2026-12-29"
+    },
+    {
+      "arxiv_id": "2612.45889v1",
+      "title": "RobotEQ 4.0: Towards Counterfactual Social Proactive Intelligence in Embodied Agents",
+      "categories": [
+        "cs.CV"
+      ],
+      "summary": "Social Proactive Intelligence (SPI) extends embodied assistance beyond task completion to socially appropriate action selection across diverse embodied contexts and agent roles. However, previous SPI studies predominantly evaluated models in isolated scenarios, and whether embodied agents can fully ...",
+      "authors": [
+        "Xuehao Wang",
+        "Kuofei Fang",
+        "Xinyi Che",
+        "Shufan Zhang"
+      ],
+      "url": "https://arxiv.org/abs/2612.45889v1",
+      "published_date": "2026-12-29"
     }
   ]
 }
