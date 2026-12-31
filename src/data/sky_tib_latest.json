@@ -3,7 +3,7 @@
   "cadence": "Daily Intelligence Run (3x UTC)",
   "status": "Active / Nominal Baseline",
   "sector": "3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES",
-  "generated_at": "2026-12-30 20:34 UTC",
+  "generated_at": "2026-12-31 02:14 UTC",
   "metrics": {
     "sev_1": {
       "level": "SEV-1: NOMINAL",
@@ -229,87 +229,86 @@
   ],
   "arxiv_research": [
     {
-      "arxiv_id": "2612.47191v1",
-      "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+      "arxiv_id": "2612.47764v1",
+      "title": "Fine-grained Safety-Critical Event Generation via a Vision-as-Inverse Graphics pipeline with Verifiable Feedback",
       "categories": [
         "cs.CV"
       ],
-      "summary": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect: although the understanding tower exhibits strong visual grounding...",
+      "summary": "Deployment of physical AI in settings like autonomous driving, warehouse automation and surgical robotics, face safety-critical scenarios that manifest in the long-tail and are rarely encountered, yet incredibly costly when they occur. Synthesizing such rare, out-of-distribution data is one way to m...",
       "authors": [
-        "Yawen Luo",
-        "Nanxuan Zhao",
-        "Ziwen Chen",
-        "Difan Liu"
+        "Raahim Arbaz",
+        "Walid Khalid",
+        "Muhammad Ibrahim Khalid",
+        "Daneyal Rafique"
       ],
-      "url": "https://arxiv.org/abs/2612.47191v1",
-      "published_date": "2026-12-29"
+      "url": "https://arxiv.org/abs/2612.47764v1",
+      "published_date": "2026-12-30"
     },
     {
-      "arxiv_id": "2612.47188v1",
-      "title": "Imagine a World with an Evolving Panoramic Memory",
+      "arxiv_id": "2612.47762v1",
+      "title": "DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation",
       "categories": [
         "cs.CV"
       ],
-      "summary": "We present GenFusion360, a method that generates and progressively revises explorable 3D scenes through an evolving panoramic memory. This memory consists of a compact set of panoramas at distinct camera centers, preserving image-space appearance across rounds while providing broad coverage, paralla...",
+      "summary": "Recent advances in avatar generation have improved visual quality and motion control, but real-time deployment remains computationally expensive. To solve this problem, we present DofiAvatar, a multimodal framework that combines strong generation quality with low deployment cost. It supports audio-d...",
       "authors": [
-        "Sibo Wu",
-        "Binbin Huang",
-        "Shenhan Qian",
-        "Huachen Gao"
+        "Xulu Zhang",
+        "Yuanhang Li",
+        "Taiheng Zhang",
+        "Shujie Luo"
       ],
-      "url": "https://arxiv.org/abs/2612.47188v1",
-      "published_date": "2026-12-29"
+      "url": "https://arxiv.org/abs/2612.47762v1",
+      "published_date": "2026-12-30"
     },
     {
-      "arxiv_id": "2612.47186v1",
-      "title": "WorldBind: Surfel-Anchored Memory for Persistent World Generation",
-      "categories": [
-        "cs.CV"
-      ],
-      "summary": "Generating persistent scenes across viewpoint changes in video world models requires memory that can reliably consolidate generated observations. Existing explicit 3D memories associate surfaces by noisy 3D proximity and suffer from false splits/merges and in-place overwriting, whereas retrieval-bas...",
-      "authors": [
-        "Zijie Wu",
-        "Wenbo Hu",
-        "Wangbo Yu",
-        "Kunhao Liu"
-      ],
-      "url": "https://arxiv.org/abs/2612.47186v1",
-      "published_date": "2026-12-29"
-    },
-    {
-      "arxiv_id": "2612.47147v1",
-      "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
-      "categories": [
-        "cs.AI",
-        "cs.CV"
-      ],
-      "summary": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter th...",
-      "authors": [
-        "Siyuan Ma",
-        "Ruotian Peng",
-        "Yuntian Wang",
-        "YuAn Wang"
-      ],
-      "url": "https://arxiv.org/abs/2612.47147v1",
-      "published_date": "2026-12-29"
-    },
-    {
-      "arxiv_id": "2612.47136v1",
-      "title": "Grounding Video Understanding in 4D Motion Evidence",
+      "arxiv_id": "2612.47753v1",
+      "title": "Predictive Energy-Based Attractors for Open-Ended Streaming Visual Memory",
       "categories": [
         "cs.CV",
         "cs.AI",
-        "cs.CL"
+        "cs.LG",
+        "cs.RO"
       ],
-      "summary": "Despite recent advances in video understanding, vision-language models (VLMs) still struggle to understand and reason about motion. A key challenge is establishing how a scene changes across frames and connecting those dynamics to the objects and events referenced by a question. To address this chal...",
+      "summary": "Long-horizon perception from monocular RGB streams requires organizing observations online into persistent, content-addressable scene memories--without 3D sensors, camera pose, segmentation masks, or a preset scene count. Existing memory mechanisms face three structural bottlenecks: (i) competitive ...",
       "authors": [
-        "Xuejun Zhang",
-        "Jiateng Liu",
-        "Jeonghwan Kim",
-        "Cheng Qian"
+        "Qing Su",
+        "Jiaxin Yuan",
+        "Shihao Ji"
       ],
-      "url": "https://arxiv.org/abs/2612.47136v1",
-      "published_date": "2026-12-29"
+      "url": "https://arxiv.org/abs/2612.47753v1",
+      "published_date": "2026-12-30"
+    },
+    {
+      "arxiv_id": "2612.47751v1",
+      "title": "Stratified Pixel Supervision for Adapting Pretrained Semantic Segmentation Models",
+      "categories": [
+        "cs.CV"
+      ],
+      "summary": "A pretrained segmentation model can assign several different incorrect labels to pixels of the same class. When only a small sample of pixels contributes to the loss, stratifying by ground-truth class alone can leave rare errors unsampled. We propose Pretrained Decision-Guided Stratified Supervision...",
+      "authors": [
+        "Yi Liu",
+        "Delin Qu",
+        "Taofei Jiang",
+        "Jing Jin"
+      ],
+      "url": "https://arxiv.org/abs/2612.47751v1",
+      "published_date": "2026-12-30"
+    },
+    {
+      "arxiv_id": "2612.47746v1",
+      "title": "PATCH: Patch Attacks, Transfer, Controls, and Hardening",
+      "categories": [
+        "cs.CV",
+        "cs.CR",
+        "cs.LG"
+      ],
+      "summary": "Adversarial patches are a form of attack that changes a small portion of an image, which can cause a classifier to misclassify it. Prior work on printed patches motivates this study. We reproduce and extend patch attacks across architectures and defenses in digital experiments on CIFAR-10 and Imagen...",
+      "authors": [
+        "Nathanael Ren",
+        "Mathew Chu"
+      ],
+      "url": "https://arxiv.org/abs/2612.47746v1",
+      "published_date": "2026-12-30"
     }
   ]
 }

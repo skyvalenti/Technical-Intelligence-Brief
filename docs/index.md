@@ -23,7 +23,7 @@ An automated, schema-validated intelligence ingestion engine tracking 3D platfor
 
 > **Dispatch ID**: `SKY-TIB-2026-08-23-0942Z`  
 > **Sector**: `3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES`  
-> **Generated Timestamp**: `2026-12-30 20:34 UTC`  
+> **Generated Timestamp**: `2026-12-31 02:14 UTC`  
 > **Validation Status**: `Active / Nominal Baseline`
 
 ---
@@ -100,34 +100,34 @@ MoonRay ASWF v1.0 MaterialX deployment integrates with ERC-721/ERC-6551 3D asset
 ## 5. Academic Research & Open Lineages
 
 
-### 📄 PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models
-* **arXiv ID**: [`2612.47191v1`](https://arxiv.org/abs/2612.47191v1) | **Categories**: `cs.CV`
-* **Authors**: Yawen Luo, Nanxuan Zhao, Ziwen Chen, Difan Liu
-* **Abstract**: Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect: although the understanding tower exhibits strong visual grounding...
+### 📄 Fine-grained Safety-Critical Event Generation via a Vision-as-Inverse Graphics pipeline with Verifiable Feedback
+* **arXiv ID**: [`2612.47764v1`](https://arxiv.org/abs/2612.47764v1) | **Categories**: `cs.CV`
+* **Authors**: Raahim Arbaz, Walid Khalid, Muhammad Ibrahim Khalid, Daneyal Rafique
+* **Abstract**: Deployment of physical AI in settings like autonomous driving, warehouse automation and surgical robotics, face safety-critical scenarios that manifest in the long-tail and are rarely encountered, yet incredibly costly when they occur. Synthesizing such rare, out-of-distribution data is one way to m...
 
 
-### 📄 Imagine a World with an Evolving Panoramic Memory
-* **arXiv ID**: [`2612.47188v1`](https://arxiv.org/abs/2612.47188v1) | **Categories**: `cs.CV`
-* **Authors**: Sibo Wu, Binbin Huang, Shenhan Qian, Huachen Gao
-* **Abstract**: We present GenFusion360, a method that generates and progressively revises explorable 3D scenes through an evolving panoramic memory. This memory consists of a compact set of panoramas at distinct camera centers, preserving image-space appearance across rounds while providing broad coverage, paralla...
+### 📄 DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation
+* **arXiv ID**: [`2612.47762v1`](https://arxiv.org/abs/2612.47762v1) | **Categories**: `cs.CV`
+* **Authors**: Xulu Zhang, Yuanhang Li, Taiheng Zhang, Shujie Luo
+* **Abstract**: Recent advances in avatar generation have improved visual quality and motion control, but real-time deployment remains computationally expensive. To solve this problem, we present DofiAvatar, a multimodal framework that combines strong generation quality with low deployment cost. It supports audio-d...
 
 
-### 📄 WorldBind: Surfel-Anchored Memory for Persistent World Generation
-* **arXiv ID**: [`2612.47186v1`](https://arxiv.org/abs/2612.47186v1) | **Categories**: `cs.CV`
-* **Authors**: Zijie Wu, Wenbo Hu, Wangbo Yu, Kunhao Liu
-* **Abstract**: Generating persistent scenes across viewpoint changes in video world models requires memory that can reliably consolidate generated observations. Existing explicit 3D memories associate surfaces by noisy 3D proximity and suffer from false splits/merges and in-place overwriting, whereas retrieval-bas...
+### 📄 Predictive Energy-Based Attractors for Open-Ended Streaming Visual Memory
+* **arXiv ID**: [`2612.47753v1`](https://arxiv.org/abs/2612.47753v1) | **Categories**: `cs.CV, cs.AI, cs.LG, cs.RO`
+* **Authors**: Qing Su, Jiaxin Yuan, Shihao Ji
+* **Abstract**: Long-horizon perception from monocular RGB streams requires organizing observations online into persistent, content-addressable scene memories--without 3D sensors, camera pose, segmentation masks, or a preset scene count. Existing memory mechanisms face three structural bottlenecks: (i) competitive ...
 
 
-### 📄 PixelWorld: Physically Consistent Video Generation with Pixel Programming
-* **arXiv ID**: [`2612.47147v1`](https://arxiv.org/abs/2612.47147v1) | **Categories**: `cs.AI, cs.CV`
-* **Authors**: Siyuan Ma, Ruotian Peng, Yuntian Wang, YuAn Wang
-* **Abstract**: Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter th...
+### 📄 Stratified Pixel Supervision for Adapting Pretrained Semantic Segmentation Models
+* **arXiv ID**: [`2612.47751v1`](https://arxiv.org/abs/2612.47751v1) | **Categories**: `cs.CV`
+* **Authors**: Yi Liu, Delin Qu, Taofei Jiang, Jing Jin
+* **Abstract**: A pretrained segmentation model can assign several different incorrect labels to pixels of the same class. When only a small sample of pixels contributes to the loss, stratifying by ground-truth class alone can leave rare errors unsampled. We propose Pretrained Decision-Guided Stratified Supervision...
 
 
-### 📄 Grounding Video Understanding in 4D Motion Evidence
-* **arXiv ID**: [`2612.47136v1`](https://arxiv.org/abs/2612.47136v1) | **Categories**: `cs.CV, cs.AI, cs.CL`
-* **Authors**: Xuejun Zhang, Jiateng Liu, Jeonghwan Kim, Cheng Qian
-* **Abstract**: Despite recent advances in video understanding, vision-language models (VLMs) still struggle to understand and reason about motion. A key challenge is establishing how a scene changes across frames and connecting those dynamics to the objects and events referenced by a question. To address this chal...
+### 📄 PATCH: Patch Attacks, Transfer, Controls, and Hardening
+* **arXiv ID**: [`2612.47746v1`](https://arxiv.org/abs/2612.47746v1) | **Categories**: `cs.CV, cs.CR, cs.LG`
+* **Authors**: Nathanael Ren, Mathew Chu
+* **Abstract**: Adversarial patches are a form of attack that changes a small portion of an image, which can cause a classifier to misclassify it. Prior work on printed patches motivates this study. We reproduce and extend patch attacks across architectures and defenses in digital experiments on CIFAR-10 and Imagen...
 
 
 
