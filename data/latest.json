@@ -3,7 +3,7 @@
   "cadence": "Daily Intelligence Run (3x UTC)",
   "status": "Active / Nominal Baseline",
   "sector": "3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES",
-  "generated_at": "2026-12-31 02:14 UTC",
+  "generated_at": "2026-12-31 13:58 UTC",
   "metrics": {
     "sev_1": {
       "level": "SEV-1: NOMINAL",
@@ -229,85 +229,87 @@
   ],
   "arxiv_research": [
     {
-      "arxiv_id": "2612.47764v1",
-      "title": "Fine-grained Safety-Critical Event Generation via a Vision-as-Inverse Graphics pipeline with Verifiable Feedback",
+      "arxiv_id": "2612.49157v1",
+      "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
       "categories": [
-        "cs.CV"
-      ],
-      "summary": "Deployment of physical AI in settings like autonomous driving, warehouse automation and surgical robotics, face safety-critical scenarios that manifest in the long-tail and are rarely encountered, yet incredibly costly when they occur. Synthesizing such rare, out-of-distribution data is one way to m...",
-      "authors": [
-        "Raahim Arbaz",
-        "Walid Khalid",
-        "Muhammad Ibrahim Khalid",
-        "Daneyal Rafique"
-      ],
-      "url": "https://arxiv.org/abs/2612.47764v1",
-      "published_date": "2026-12-30"
-    },
-    {
-      "arxiv_id": "2612.47762v1",
-      "title": "DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation",
-      "categories": [
-        "cs.CV"
-      ],
-      "summary": "Recent advances in avatar generation have improved visual quality and motion control, but real-time deployment remains computationally expensive. To solve this problem, we present DofiAvatar, a multimodal framework that combines strong generation quality with low deployment cost. It supports audio-d...",
-      "authors": [
-        "Xulu Zhang",
-        "Yuanhang Li",
-        "Taiheng Zhang",
-        "Shujie Luo"
-      ],
-      "url": "https://arxiv.org/abs/2612.47762v1",
-      "published_date": "2026-12-30"
-    },
-    {
-      "arxiv_id": "2612.47753v1",
-      "title": "Predictive Energy-Based Attractors for Open-Ended Streaming Visual Memory",
-      "categories": [
-        "cs.CV",
+        "cs.RO",
         "cs.AI",
-        "cs.LG",
-        "cs.RO"
-      ],
-      "summary": "Long-horizon perception from monocular RGB streams requires organizing observations online into persistent, content-addressable scene memories--without 3D sensors, camera pose, segmentation masks, or a preset scene count. Existing memory mechanisms face three structural bottlenecks: (i) competitive ...",
-      "authors": [
-        "Qing Su",
-        "Jiaxin Yuan",
-        "Shihao Ji"
-      ],
-      "url": "https://arxiv.org/abs/2612.47753v1",
-      "published_date": "2026-12-30"
-    },
-    {
-      "arxiv_id": "2612.47751v1",
-      "title": "Stratified Pixel Supervision for Adapting Pretrained Semantic Segmentation Models",
-      "categories": [
         "cs.CV"
       ],
-      "summary": "A pretrained segmentation model can assign several different incorrect labels to pixels of the same class. When only a small sample of pixels contributes to the loss, stratifying by ground-truth class alone can leave rare errors unsampled. We propose Pretrained Decision-Guided Stratified Supervision...",
+      "summary": "Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spatially, they coordinat...",
       "authors": [
-        "Yi Liu",
-        "Delin Qu",
-        "Taofei Jiang",
-        "Jing Jin"
+        "Xuchuan Chen",
+        "Zekun Qi",
+        "Yintianrun Zhang",
+        "Ruixi Yu"
       ],
-      "url": "https://arxiv.org/abs/2612.47751v1",
+      "url": "https://arxiv.org/abs/2612.49157v1",
       "published_date": "2026-12-30"
     },
     {
-      "arxiv_id": "2612.47746v1",
-      "title": "PATCH: Patch Attacks, Transfer, Controls, and Hardening",
+      "arxiv_id": "2612.49149v1",
+      "title": "Weight-Space 3D Object Localization on Real-World NeRFs",
       "categories": [
         "cs.CV",
-        "cs.CR",
         "cs.LG"
       ],
-      "summary": "Adversarial patches are a form of attack that changes a small portion of an image, which can cause a classifier to misclassify it. Prior work on printed patches motivates this study. We reproduce and extend patch attacks across architectures and defenses in digital experiments on CIFAR-10 and Imagen...",
+      "summary": "We extend weight-space learning to 3D object localization in real-world scenes. We focus on a triplane-based NeRF (Tri-MipRF) because it trains quickly, reconstructs scenes with high quality, and stores axis-aligned feature planes (mipmaps) that preserve spatial locality. Adapted image-based encoder...",
       "authors": [
-        "Nathanael Ren",
-        "Mathew Chu"
+        "Azeez Abdikarim",
+        "Simon Matern",
+        "Olaf Hellwich"
       ],
-      "url": "https://arxiv.org/abs/2612.47746v1",
+      "url": "https://arxiv.org/abs/2612.49149v1",
+      "published_date": "2026-12-30"
+    },
+    {
+      "arxiv_id": "2612.49141v1",
+      "title": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
+      "categories": [
+        "cs.AI",
+        "cs.CV",
+        "cs.NI",
+        "eess.IV"
+      ],
+      "summary": "Immersive 3D scene streaming over fifth-generation and beyond (5G/B5G) networks is expected to support demanding applications such as extended reality, holographic communication,and interactive volumetric visualization.Gaussian-based scene representations, including 3D Gaussian Splatting and its dyn...",
+      "authors": [
+        "Jhojan Asdrubal Orozco Mompotes",
+        "Andres Felipe Muñoz Prado",
+        "Daniela Andrea Diaz Medina",
+        "Carlos Hernan Tobar Arteaga"
+      ],
+      "url": "https://arxiv.org/abs/2612.49141v1",
+      "published_date": "2026-12-30"
+    },
+    {
+      "arxiv_id": "2612.49134v1",
+      "title": "Center Then Whiten: Benchmarking Frozen ViTs on Dense Matching",
+      "categories": [
+        "cs.CV"
+      ],
+      "summary": "Finding the same point in two views of a scene is a natural test of a vision model. Yet cosine matching with frozen vision transformers can favor unrelated points simply because they occupy the same image location. Consider how DINOv2 and DINOv3 compare on two dense matching benchmarks, NAVI and SPa...",
+      "authors": [
+        "Luca Scharr",
+        "Pablo Acuaviva",
+        "Paolo Favaro"
+      ],
+      "url": "https://arxiv.org/abs/2612.49134v1",
+      "published_date": "2026-12-30"
+    },
+    {
+      "arxiv_id": "2612.49116v1",
+      "title": "Towards Generalizable and Explainable End-to-End Sensor Self-Calibration for Safer Vehicle Perception",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "summary": "Vehicle perception sensors require accurate calibration for multi-modal sensor fusion. In practice, such sensors undergo end-of-line calibration. However, mechanical displacement, vibration, and temperature variations can affect their calibration during vehicle operation. Therefore, we consider cont...",
+      "authors": [
+        "Arya Rachman",
+        "Jürgen Seiler",
+        "André Kaup"
+      ],
+      "url": "https://arxiv.org/abs/2612.49116v1",
       "published_date": "2026-12-30"
     }
   ]

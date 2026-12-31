@@ -23,7 +23,7 @@ An automated, schema-validated intelligence ingestion engine tracking 3D platfor
 
 > **Dispatch ID**: `SKY-TIB-2026-08-23-0942Z`  
 > **Sector**: `3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES`  
-> **Generated Timestamp**: `2026-12-31 02:14 UTC`  
+> **Generated Timestamp**: `2026-12-31 13:58 UTC`  
 > **Validation Status**: `Active / Nominal Baseline`
 
 ---
@@ -100,34 +100,34 @@ MoonRay ASWF v1.0 MaterialX deployment integrates with ERC-721/ERC-6551 3D asset
 ## 5. Academic Research & Open Lineages
 
 
-### 📄 Fine-grained Safety-Critical Event Generation via a Vision-as-Inverse Graphics pipeline with Verifiable Feedback
-* **arXiv ID**: [`2612.47764v1`](https://arxiv.org/abs/2612.47764v1) | **Categories**: `cs.CV`
-* **Authors**: Raahim Arbaz, Walid Khalid, Muhammad Ibrahim Khalid, Daneyal Rafique
-* **Abstract**: Deployment of physical AI in settings like autonomous driving, warehouse automation and surgical robotics, face safety-critical scenarios that manifest in the long-tail and are rarely encountered, yet incredibly costly when they occur. Synthesizing such rare, out-of-distribution data is one way to m...
+### 📄 AnthroVLA: Towards Human-Like Whole-Body Intelligence
+* **arXiv ID**: [`2612.49157v1`](https://arxiv.org/abs/2612.49157v1) | **Categories**: `cs.RO, cs.AI, cs.CV`
+* **Authors**: Xuchuan Chen, Zekun Qi, Yintianrun Zhang, Ruixi Yu
+* **Abstract**: Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spatially, they coordinat...
 
 
-### 📄 DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation
-* **arXiv ID**: [`2612.47762v1`](https://arxiv.org/abs/2612.47762v1) | **Categories**: `cs.CV`
-* **Authors**: Xulu Zhang, Yuanhang Li, Taiheng Zhang, Shujie Luo
-* **Abstract**: Recent advances in avatar generation have improved visual quality and motion control, but real-time deployment remains computationally expensive. To solve this problem, we present DofiAvatar, a multimodal framework that combines strong generation quality with low deployment cost. It supports audio-d...
+### 📄 Weight-Space 3D Object Localization on Real-World NeRFs
+* **arXiv ID**: [`2612.49149v1`](https://arxiv.org/abs/2612.49149v1) | **Categories**: `cs.CV, cs.LG`
+* **Authors**: Azeez Abdikarim, Simon Matern, Olaf Hellwich
+* **Abstract**: We extend weight-space learning to 3D object localization in real-world scenes. We focus on a triplane-based NeRF (Tri-MipRF) because it trains quickly, reconstructs scenes with high quality, and stores axis-aligned feature planes (mipmaps) that preserve spatial locality. Adapted image-based encoder...
 
 
-### 📄 Predictive Energy-Based Attractors for Open-Ended Streaming Visual Memory
-* **arXiv ID**: [`2612.47753v1`](https://arxiv.org/abs/2612.47753v1) | **Categories**: `cs.CV, cs.AI, cs.LG, cs.RO`
-* **Authors**: Qing Su, Jiaxin Yuan, Shihao Ji
-* **Abstract**: Long-horizon perception from monocular RGB streams requires organizing observations online into persistent, content-addressable scene memories--without 3D sensors, camera pose, segmentation masks, or a preset scene count. Existing memory mechanisms face three structural bottlenecks: (i) competitive ...
+### 📄 Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks
+* **arXiv ID**: [`2612.49141v1`](https://arxiv.org/abs/2612.49141v1) | **Categories**: `cs.AI, cs.CV, cs.NI, eess.IV`
+* **Authors**: Jhojan Asdrubal Orozco Mompotes, Andres Felipe Muñoz Prado, Daniela Andrea Diaz Medina, Carlos Hernan Tobar Arteaga
+* **Abstract**: Immersive 3D scene streaming over fifth-generation and beyond (5G/B5G) networks is expected to support demanding applications such as extended reality, holographic communication,and interactive volumetric visualization.Gaussian-based scene representations, including 3D Gaussian Splatting and its dyn...
 
 
-### 📄 Stratified Pixel Supervision for Adapting Pretrained Semantic Segmentation Models
-* **arXiv ID**: [`2612.47751v1`](https://arxiv.org/abs/2612.47751v1) | **Categories**: `cs.CV`
-* **Authors**: Yi Liu, Delin Qu, Taofei Jiang, Jing Jin
-* **Abstract**: A pretrained segmentation model can assign several different incorrect labels to pixels of the same class. When only a small sample of pixels contributes to the loss, stratifying by ground-truth class alone can leave rare errors unsampled. We propose Pretrained Decision-Guided Stratified Supervision...
+### 📄 Center Then Whiten: Benchmarking Frozen ViTs on Dense Matching
+* **arXiv ID**: [`2612.49134v1`](https://arxiv.org/abs/2612.49134v1) | **Categories**: `cs.CV`
+* **Authors**: Luca Scharr, Pablo Acuaviva, Paolo Favaro
+* **Abstract**: Finding the same point in two views of a scene is a natural test of a vision model. Yet cosine matching with frozen vision transformers can favor unrelated points simply because they occupy the same image location. Consider how DINOv2 and DINOv3 compare on two dense matching benchmarks, NAVI and SPa...
 
 
-### 📄 PATCH: Patch Attacks, Transfer, Controls, and Hardening
-* **arXiv ID**: [`2612.47746v1`](https://arxiv.org/abs/2612.47746v1) | **Categories**: `cs.CV, cs.CR, cs.LG`
-* **Authors**: Nathanael Ren, Mathew Chu
-* **Abstract**: Adversarial patches are a form of attack that changes a small portion of an image, which can cause a classifier to misclassify it. Prior work on printed patches motivates this study. We reproduce and extend patch attacks across architectures and defenses in digital experiments on CIFAR-10 and Imagen...
+### 📄 Towards Generalizable and Explainable End-to-End Sensor Self-Calibration for Safer Vehicle Perception
+* **arXiv ID**: [`2612.49116v1`](https://arxiv.org/abs/2612.49116v1) | **Categories**: `cs.CV, cs.RO`
+* **Authors**: Arya Rachman, Jürgen Seiler, André Kaup
+* **Abstract**: Vehicle perception sensors require accurate calibration for multi-modal sensor fusion. In practice, such sensors undergo end-of-line calibration. However, mechanical displacement, vibration, and temperature variations can affect their calibration during vehicle operation. Therefore, we consider cont...
 
 
 
