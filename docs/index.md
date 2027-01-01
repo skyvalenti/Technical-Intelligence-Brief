@@ -23,7 +23,7 @@ An automated, schema-validated intelligence ingestion engine tracking 3D platfor
 
 > **Dispatch ID**: `SKY-TIB-2026-08-23-0942Z`  
 > **Sector**: `3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES`  
-> **Generated Timestamp**: `2026-12-31 20:51 UTC`  
+> **Generated Timestamp**: `2027-01-01 02:29 UTC`  
 > **Validation Status**: `Active / Nominal Baseline`
 
 ---
@@ -100,34 +100,34 @@ MoonRay ASWF v1.0 MaterialX deployment integrates with ERC-721/ERC-6551 3D asset
 ## 5. Academic Research & Open Lineages
 
 
-### 📄 AnthroVLA: Towards Human-Like Whole-Body Intelligence
-* **arXiv ID**: [`2612.49157v1`](https://arxiv.org/abs/2612.49157v1) | **Categories**: `cs.RO, cs.AI, cs.CV`
-* **Authors**: Xuchuan Chen, Zekun Qi, Yintianrun Zhang, Ruixi Yu
-* **Abstract**: Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spatially, they coordinat...
+### 📄 PoseCue: Beyond the Snapshot with Intent-Grounded Human Pose Editing
+* **arXiv ID**: [`2612.49669v1`](https://arxiv.org/abs/2612.49669v1) | **Categories**: `cs.CV`
+* **Authors**: Shichen Huang, Renlong Wu, Bobin Liu, Hanming Yin
+* **Abstract**: Portrait photographs may capture incomplete or awkward poses that do not fully express the intended action, yet existing methods offer limited support for autonomously identifying and correcting such deficiencies. We introduce Autonomous Pose Improvement (API) to enhance pose expressiveness after ca...
 
 
-### 📄 Weight-Space 3D Object Localization on Real-World NeRFs
-* **arXiv ID**: [`2612.49149v1`](https://arxiv.org/abs/2612.49149v1) | **Categories**: `cs.CV, cs.LG`
-* **Authors**: Azeez Abdikarim, Simon Matern, Olaf Hellwich
-* **Abstract**: We extend weight-space learning to 3D object localization in real-world scenes. We focus on a triplane-based NeRF (Tri-MipRF) because it trains quickly, reconstructs scenes with high quality, and stores axis-aligned feature planes (mipmaps) that preserve spatial locality. Adapted image-based encoder...
+### 📄 Keypoint Matching on Multispectral Images with Rotation Equivariant Feature Representation
+* **arXiv ID**: [`2612.49667v1`](https://arxiv.org/abs/2612.49667v1) | **Categories**: `cs.CV`
+* **Authors**: Heming Chang, Tao Zhu, Yong Li, Guohan Zhang
+* **Abstract**: This paper proposes an approach to learning rotation equivariant features and constructing rotation invariant feature descriptors for building keypoint matches. In recent years, a variety of deep-learning based methods have been proposed to achieve robust keypoint matching on multispectral images. H...
 
 
-### 📄 Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks
-* **arXiv ID**: [`2612.49141v1`](https://arxiv.org/abs/2612.49141v1) | **Categories**: `cs.AI, cs.CV, cs.NI, eess.IV`
-* **Authors**: Jhojan Asdrubal Orozco Mompotes, Andres Felipe Muñoz Prado, Daniela Andrea Diaz Medina, Carlos Hernan Tobar Arteaga
-* **Abstract**: Immersive 3D scene streaming over fifth-generation and beyond (5G/B5G) networks is expected to support demanding applications such as extended reality, holographic communication,and interactive volumetric visualization.Gaussian-based scene representations, including 3D Gaussian Splatting and its dyn...
+### 📄 Improving Neural Rendering in Distractor-Corrupted Scenes via Uncertainty-Guided Diffusion
+* **arXiv ID**: [`2612.49648v1`](https://arxiv.org/abs/2612.49648v1) | **Categories**: `cs.CV`
+* **Authors**: Zhan Li, Wenjie Mu, Jingxiao Han, Tong Wu
+* **Abstract**: Diffusion-based generative restoration can further improve rendering quality, but typically requires clean, distractor-free supervision, which is unavailable in distractor-corrupted scenes; directly applying frozen generative priors avoids this requirement but limits adaptation to scene-specific deg...
 
 
-### 📄 Center Then Whiten: Benchmarking Frozen ViTs on Dense Matching
-* **arXiv ID**: [`2612.49134v1`](https://arxiv.org/abs/2612.49134v1) | **Categories**: `cs.CV`
-* **Authors**: Luca Scharr, Pablo Acuaviva, Paolo Favaro
-* **Abstract**: Finding the same point in two views of a scene is a natural test of a vision model. Yet cosine matching with frozen vision transformers can favor unrelated points simply because they occupy the same image location. Consider how DINOv2 and DINOv3 compare on two dense matching benchmarks, NAVI and SPa...
+### 📄 When Identity-Discriminative Features Hurt Vehicle Retrieval:Subspace Calibration Without Target Labels
+* **arXiv ID**: [`2612.49642v1`](https://arxiv.org/abs/2612.49642v1) | **Categories**: `cs.CV, cs.LG`
+* **Authors**: Yu Wang, Hongyu Yang
+* **Abstract**: A feature that helps distinguish vehicles in isolation can push a look-alike ahead of the correct match when combined with other features. At a new camera site, operators often lack the vehicle identity labels needed to diagnose such ranking errors. Concatenating multiple branch outputs increases st...
 
 
-### 📄 Towards Generalizable and Explainable End-to-End Sensor Self-Calibration for Safer Vehicle Perception
-* **arXiv ID**: [`2612.49116v1`](https://arxiv.org/abs/2612.49116v1) | **Categories**: `cs.CV, cs.RO`
-* **Authors**: Arya Rachman, Jürgen Seiler, André Kaup
-* **Abstract**: Vehicle perception sensors require accurate calibration for multi-modal sensor fusion. In practice, such sensors undergo end-of-line calibration. However, mechanical displacement, vibration, and temperature variations can affect their calibration during vehicle operation. Therefore, we consider cont...
+### 📄 Should I Drill or Should I Scan? Optimal Visual Search Strategies in Volumetric Medical Images
+* **arXiv ID**: [`2612.49638v1`](https://arxiv.org/abs/2612.49638v1) | **Categories**: `q-bio.NC, cs.CV, eess.IV, eess.SP, physics.med-ph`
+* **Authors**: Anqi Zhang, Miguel P. Eckstein
+* **Abstract**: Radiologists search through volumetric stacks of image slices for signs of disease. Because reading time is limited, radiologists develop efficient strategies. They scroll through slices while maintaining gaze (drilling), make multiple eye movements within a slice before advancing (scanning), or com...
 
 
 

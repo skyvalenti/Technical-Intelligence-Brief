@@ -3,7 +3,7 @@
   "cadence": "Daily Intelligence Run (3x UTC)",
   "status": "Active / Nominal Baseline",
   "sector": "3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES",
-  "generated_at": "2026-12-31 20:51 UTC",
+  "generated_at": "2027-01-01 02:29 UTC",
   "metrics": {
     "sev_1": {
       "level": "SEV-1: NOMINAL",
@@ -229,88 +229,85 @@
   ],
   "arxiv_research": [
     {
-      "arxiv_id": "2612.49157v1",
-      "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+      "arxiv_id": "2612.49669v1",
+      "title": "PoseCue: Beyond the Snapshot with Intent-Grounded Human Pose Editing",
       "categories": [
-        "cs.RO",
-        "cs.AI",
         "cs.CV"
       ],
-      "summary": "Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spatially, they coordinat...",
+      "summary": "Portrait photographs may capture incomplete or awkward poses that do not fully express the intended action, yet existing methods offer limited support for autonomously identifying and correcting such deficiencies. We introduce Autonomous Pose Improvement (API) to enhance pose expressiveness after ca...",
       "authors": [
-        "Xuchuan Chen",
-        "Zekun Qi",
-        "Yintianrun Zhang",
-        "Ruixi Yu"
+        "Shichen Huang",
+        "Renlong Wu",
+        "Bobin Liu",
+        "Hanming Yin"
       ],
-      "url": "https://arxiv.org/abs/2612.49157v1",
-      "published_date": "2026-12-30"
+      "url": "https://arxiv.org/abs/2612.49669v1",
+      "published_date": "2026-12-31"
     },
     {
-      "arxiv_id": "2612.49149v1",
-      "title": "Weight-Space 3D Object Localization on Real-World NeRFs",
+      "arxiv_id": "2612.49667v1",
+      "title": "Keypoint Matching on Multispectral Images with Rotation Equivariant Feature Representation",
+      "categories": [
+        "cs.CV"
+      ],
+      "summary": "This paper proposes an approach to learning rotation equivariant features and constructing rotation invariant feature descriptors for building keypoint matches. In recent years, a variety of deep-learning based methods have been proposed to achieve robust keypoint matching on multispectral images. H...",
+      "authors": [
+        "Heming Chang",
+        "Tao Zhu",
+        "Yong Li",
+        "Guohan Zhang"
+      ],
+      "url": "https://arxiv.org/abs/2612.49667v1",
+      "published_date": "2026-12-31"
+    },
+    {
+      "arxiv_id": "2612.49648v1",
+      "title": "Improving Neural Rendering in Distractor-Corrupted Scenes via Uncertainty-Guided Diffusion",
+      "categories": [
+        "cs.CV"
+      ],
+      "summary": "Diffusion-based generative restoration can further improve rendering quality, but typically requires clean, distractor-free supervision, which is unavailable in distractor-corrupted scenes; directly applying frozen generative priors avoids this requirement but limits adaptation to scene-specific deg...",
+      "authors": [
+        "Zhan Li",
+        "Wenjie Mu",
+        "Jingxiao Han",
+        "Tong Wu"
+      ],
+      "url": "https://arxiv.org/abs/2612.49648v1",
+      "published_date": "2026-12-31"
+    },
+    {
+      "arxiv_id": "2612.49642v1",
+      "title": "When Identity-Discriminative Features Hurt Vehicle Retrieval:Subspace Calibration Without Target Labels",
       "categories": [
         "cs.CV",
         "cs.LG"
       ],
-      "summary": "We extend weight-space learning to 3D object localization in real-world scenes. We focus on a triplane-based NeRF (Tri-MipRF) because it trains quickly, reconstructs scenes with high quality, and stores axis-aligned feature planes (mipmaps) that preserve spatial locality. Adapted image-based encoder...",
+      "summary": "A feature that helps distinguish vehicles in isolation can push a look-alike ahead of the correct match when combined with other features. At a new camera site, operators often lack the vehicle identity labels needed to diagnose such ranking errors. Concatenating multiple branch outputs increases st...",
       "authors": [
-        "Azeez Abdikarim",
-        "Simon Matern",
-        "Olaf Hellwich"
+        "Yu Wang",
+        "Hongyu Yang"
       ],
-      "url": "https://arxiv.org/abs/2612.49149v1",
-      "published_date": "2026-12-30"
+      "url": "https://arxiv.org/abs/2612.49642v1",
+      "published_date": "2026-12-31"
     },
     {
-      "arxiv_id": "2612.49141v1",
-      "title": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
+      "arxiv_id": "2612.49638v1",
+      "title": "Should I Drill or Should I Scan? Optimal Visual Search Strategies in Volumetric Medical Images",
       "categories": [
-        "cs.AI",
+        "q-bio.NC",
         "cs.CV",
-        "cs.NI",
-        "eess.IV"
+        "eess.IV",
+        "eess.SP",
+        "physics.med-ph"
       ],
-      "summary": "Immersive 3D scene streaming over fifth-generation and beyond (5G/B5G) networks is expected to support demanding applications such as extended reality, holographic communication,and interactive volumetric visualization.Gaussian-based scene representations, including 3D Gaussian Splatting and its dyn...",
+      "summary": "Radiologists search through volumetric stacks of image slices for signs of disease. Because reading time is limited, radiologists develop efficient strategies. They scroll through slices while maintaining gaze (drilling), make multiple eye movements within a slice before advancing (scanning), or com...",
       "authors": [
-        "Jhojan Asdrubal Orozco Mompotes",
-        "Andres Felipe Muñoz Prado",
-        "Daniela Andrea Diaz Medina",
-        "Carlos Hernan Tobar Arteaga"
+        "Anqi Zhang",
+        "Miguel P. Eckstein"
       ],
-      "url": "https://arxiv.org/abs/2612.49141v1",
-      "published_date": "2026-12-30"
-    },
-    {
-      "arxiv_id": "2612.49134v1",
-      "title": "Center Then Whiten: Benchmarking Frozen ViTs on Dense Matching",
-      "categories": [
-        "cs.CV"
-      ],
-      "summary": "Finding the same point in two views of a scene is a natural test of a vision model. Yet cosine matching with frozen vision transformers can favor unrelated points simply because they occupy the same image location. Consider how DINOv2 and DINOv3 compare on two dense matching benchmarks, NAVI and SPa...",
-      "authors": [
-        "Luca Scharr",
-        "Pablo Acuaviva",
-        "Paolo Favaro"
-      ],
-      "url": "https://arxiv.org/abs/2612.49134v1",
-      "published_date": "2026-12-30"
-    },
-    {
-      "arxiv_id": "2612.49116v1",
-      "title": "Towards Generalizable and Explainable End-to-End Sensor Self-Calibration for Safer Vehicle Perception",
-      "categories": [
-        "cs.CV",
-        "cs.RO"
-      ],
-      "summary": "Vehicle perception sensors require accurate calibration for multi-modal sensor fusion. In practice, such sensors undergo end-of-line calibration. However, mechanical displacement, vibration, and temperature variations can affect their calibration during vehicle operation. Therefore, we consider cont...",
-      "authors": [
-        "Arya Rachman",
-        "Jürgen Seiler",
-        "André Kaup"
-      ],
-      "url": "https://arxiv.org/abs/2612.49116v1",
-      "published_date": "2026-12-30"
+      "url": "https://arxiv.org/abs/2612.49638v1",
+      "published_date": "2026-12-31"
     }
   ]
 }
