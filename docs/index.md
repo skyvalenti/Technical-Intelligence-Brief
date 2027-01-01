@@ -23,7 +23,7 @@ An automated, schema-validated intelligence ingestion engine tracking 3D platfor
 
 > **Dispatch ID**: `SKY-TIB-2026-08-23-0942Z`  
 > **Sector**: `3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES`  
-> **Generated Timestamp**: `2027-01-01 02:29 UTC`  
+> **Generated Timestamp**: `2027-01-01 14:38 UTC`  
 > **Validation Status**: `Active / Nominal Baseline`
 
 ---
@@ -100,34 +100,34 @@ MoonRay ASWF v1.0 MaterialX deployment integrates with ERC-721/ERC-6551 3D asset
 ## 5. Academic Research & Open Lineages
 
 
-### 📄 PoseCue: Beyond the Snapshot with Intent-Grounded Human Pose Editing
-* **arXiv ID**: [`2612.49669v1`](https://arxiv.org/abs/2612.49669v1) | **Categories**: `cs.CV`
-* **Authors**: Shichen Huang, Renlong Wu, Bobin Liu, Hanming Yin
-* **Abstract**: Portrait photographs may capture incomplete or awkward poses that do not fully express the intended action, yet existing methods offer limited support for autonomously identifying and correcting such deficiencies. We introduce Autonomous Pose Improvement (API) to enhance pose expressiveness after ca...
+### 📄 FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins
+* **arXiv ID**: [`2612.51199v1`](https://arxiv.org/abs/2612.51199v1) | **Categories**: `cs.CV`
+* **Authors**: Gyeongrak Choe, Yeonsoo Park, Jeonghwa Heo, Jonguk Cheon
+* **Abstract**: Interactive digital twins must remain faithful to the captured world, even under physics and object rearrangement. Yet existing methods alter the observed geometry and appearance, leave objects incomplete, or produce physically unstable scenes. We present FIRST, a framework that reconstructs faithfu...
 
 
-### 📄 Keypoint Matching on Multispectral Images with Rotation Equivariant Feature Representation
-* **arXiv ID**: [`2612.49667v1`](https://arxiv.org/abs/2612.49667v1) | **Categories**: `cs.CV`
-* **Authors**: Heming Chang, Tao Zhu, Yong Li, Guohan Zhang
-* **Abstract**: This paper proposes an approach to learning rotation equivariant features and constructing rotation invariant feature descriptors for building keypoint matches. In recent years, a variety of deep-learning based methods have been proposed to achieve robust keypoint matching on multispectral images. H...
+### 📄 WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene
+* **arXiv ID**: [`2612.51197v1`](https://arxiv.org/abs/2612.51197v1) | **Categories**: `cs.CV`
+* **Authors**: Jiahua Dong, Shuai Tang, Yu-Xiong Wang
+* **Abstract**: Video world models can turn a single image into a long, camera-controlled exploration, but keeping the generated world consistent as it is extended remains difficult. This requires a memory of what has been generated, yet existing memories either hold no explicit scene or are accumulated from per-fr...
 
 
-### 📄 Improving Neural Rendering in Distractor-Corrupted Scenes via Uncertainty-Guided Diffusion
-* **arXiv ID**: [`2612.49648v1`](https://arxiv.org/abs/2612.49648v1) | **Categories**: `cs.CV`
-* **Authors**: Zhan Li, Wenjie Mu, Jingxiao Han, Tong Wu
-* **Abstract**: Diffusion-based generative restoration can further improve rendering quality, but typically requires clean, distractor-free supervision, which is unavailable in distractor-corrupted scenes; directly applying frozen generative priors avoids this requirement but limits adaptation to scene-specific deg...
+### 📄 Clio: Long Video Generation with Memory Caching
+* **arXiv ID**: [`2612.51179v1`](https://arxiv.org/abs/2612.51179v1) | **Categories**: `cs.CV`
+* **Authors**: Arshia Izadyari, Alireza Mirrokni, Sadegh Mohammadian, Ali Najar
+* **Abstract**: Long video generation requires models to maintain visual fidelity, temporal coherence, and semantic consistency across many scenes. Diffusion Transformers provide strong generative backbones, but scaling them to long durations remains difficult because full attention over the entire video history is...
 
 
-### 📄 When Identity-Discriminative Features Hurt Vehicle Retrieval:Subspace Calibration Without Target Labels
-* **arXiv ID**: [`2612.49642v1`](https://arxiv.org/abs/2612.49642v1) | **Categories**: `cs.CV, cs.LG`
-* **Authors**: Yu Wang, Hongyu Yang
-* **Abstract**: A feature that helps distinguish vehicles in isolation can push a look-alike ahead of the correct match when combined with other features. At a new camera site, operators often lack the vehicle identity labels needed to diagnose such ranking errors. Concatenating multiple branch outputs increases st...
+### 📄 Low-count Whole-body PET Denoising with a Residual-scaled Diffusion Bridge (ReSPET)
+* **arXiv ID**: [`2612.51173v1`](https://arxiv.org/abs/2612.51173v1) | **Categories**: `physics.med-ph, cs.CV`
+* **Authors**: Zibing Wang, Mojtaba Safari, Shansong Wang, Mingzhe Hu
+* **Abstract**: Objective: Low-count positron emission tomography (PET) reduces radiation dose or scan time but degrades image quality and quantification. Many diffusion-based denoisers start sampling from pure Gaussian noise and use the low-count image only as a conditioning input. ReSPET is a residual-scaled diff...
 
 
-### 📄 Should I Drill or Should I Scan? Optimal Visual Search Strategies in Volumetric Medical Images
-* **arXiv ID**: [`2612.49638v1`](https://arxiv.org/abs/2612.49638v1) | **Categories**: `q-bio.NC, cs.CV, eess.IV, eess.SP, physics.med-ph`
-* **Authors**: Anqi Zhang, Miguel P. Eckstein
-* **Abstract**: Radiologists search through volumetric stacks of image slices for signs of disease. Because reading time is limited, radiologists develop efficient strategies. They scroll through slices while maintaining gaze (drilling), make multiple eye movements within a slice before advancing (scanning), or com...
+### 📄 LEGO SAM: Segment Any LEGO Model through Chain of Disassembly
+* **arXiv ID**: [`2612.51139v1`](https://arxiv.org/abs/2612.51139v1) | **Categories**: `cs.CV, cs.GR`
+* **Authors**: Jiahao Ge, Hanyou Zheng, Runsong Zhu, Hao Xu
+* **Abstract**: This paper introduces LEGO SAM, the first 3D segmentation framework for partitioning LEGO models into semantic parts. To start, we formulate LEGO segmentation at atom level with our generalized LEGO-Atomizer to bypass ambiguities in brick-level semantics. We then design a training-free Chain-of-Disa...
 
 
 

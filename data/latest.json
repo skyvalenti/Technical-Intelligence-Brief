@@ -3,7 +3,7 @@
   "cadence": "Daily Intelligence Run (3x UTC)",
   "status": "Active / Nominal Baseline",
   "sector": "3D PLATFORMS / SCIENTIFIC COMPUTING / GRAPHICS PIPELINES",
-  "generated_at": "2027-01-01 02:29 UTC",
+  "generated_at": "2027-01-01 14:38 UTC",
   "metrics": {
     "sev_1": {
       "level": "SEV-1: NOMINAL",
@@ -229,84 +229,84 @@
   ],
   "arxiv_research": [
     {
-      "arxiv_id": "2612.49669v1",
-      "title": "PoseCue: Beyond the Snapshot with Intent-Grounded Human Pose Editing",
+      "arxiv_id": "2612.51199v1",
+      "title": "FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins",
       "categories": [
         "cs.CV"
       ],
-      "summary": "Portrait photographs may capture incomplete or awkward poses that do not fully express the intended action, yet existing methods offer limited support for autonomously identifying and correcting such deficiencies. We introduce Autonomous Pose Improvement (API) to enhance pose expressiveness after ca...",
+      "summary": "Interactive digital twins must remain faithful to the captured world, even under physics and object rearrangement. Yet existing methods alter the observed geometry and appearance, leave objects incomplete, or produce physically unstable scenes. We present FIRST, a framework that reconstructs faithfu...",
       "authors": [
-        "Shichen Huang",
-        "Renlong Wu",
-        "Bobin Liu",
-        "Hanming Yin"
+        "Gyeongrak Choe",
+        "Yeonsoo Park",
+        "Jeonghwa Heo",
+        "Jonguk Cheon"
       ],
-      "url": "https://arxiv.org/abs/2612.49669v1",
+      "url": "https://arxiv.org/abs/2612.51199v1",
       "published_date": "2026-12-31"
     },
     {
-      "arxiv_id": "2612.49667v1",
-      "title": "Keypoint Matching on Multispectral Images with Rotation Equivariant Feature Representation",
+      "arxiv_id": "2612.51197v1",
+      "title": "WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene",
       "categories": [
         "cs.CV"
       ],
-      "summary": "This paper proposes an approach to learning rotation equivariant features and constructing rotation invariant feature descriptors for building keypoint matches. In recent years, a variety of deep-learning based methods have been proposed to achieve robust keypoint matching on multispectral images. H...",
+      "summary": "Video world models can turn a single image into a long, camera-controlled exploration, but keeping the generated world consistent as it is extended remains difficult. This requires a memory of what has been generated, yet existing memories either hold no explicit scene or are accumulated from per-fr...",
       "authors": [
-        "Heming Chang",
-        "Tao Zhu",
-        "Yong Li",
-        "Guohan Zhang"
+        "Jiahua Dong",
+        "Shuai Tang",
+        "Yu-Xiong Wang"
       ],
-      "url": "https://arxiv.org/abs/2612.49667v1",
+      "url": "https://arxiv.org/abs/2612.51197v1",
       "published_date": "2026-12-31"
     },
     {
-      "arxiv_id": "2612.49648v1",
-      "title": "Improving Neural Rendering in Distractor-Corrupted Scenes via Uncertainty-Guided Diffusion",
+      "arxiv_id": "2612.51179v1",
+      "title": "Clio: Long Video Generation with Memory Caching",
       "categories": [
         "cs.CV"
       ],
-      "summary": "Diffusion-based generative restoration can further improve rendering quality, but typically requires clean, distractor-free supervision, which is unavailable in distractor-corrupted scenes; directly applying frozen generative priors avoids this requirement but limits adaptation to scene-specific deg...",
+      "summary": "Long video generation requires models to maintain visual fidelity, temporal coherence, and semantic consistency across many scenes. Diffusion Transformers provide strong generative backbones, but scaling them to long durations remains difficult because full attention over the entire video history is...",
       "authors": [
-        "Zhan Li",
-        "Wenjie Mu",
-        "Jingxiao Han",
-        "Tong Wu"
+        "Arshia Izadyari",
+        "Alireza Mirrokni",
+        "Sadegh Mohammadian",
+        "Ali Najar"
       ],
-      "url": "https://arxiv.org/abs/2612.49648v1",
+      "url": "https://arxiv.org/abs/2612.51179v1",
       "published_date": "2026-12-31"
     },
     {
-      "arxiv_id": "2612.49642v1",
-      "title": "When Identity-Discriminative Features Hurt Vehicle Retrieval:Subspace Calibration Without Target Labels",
+      "arxiv_id": "2612.51173v1",
+      "title": "Low-count Whole-body PET Denoising with a Residual-scaled Diffusion Bridge (ReSPET)",
+      "categories": [
+        "physics.med-ph",
+        "cs.CV"
+      ],
+      "summary": "Objective: Low-count positron emission tomography (PET) reduces radiation dose or scan time but degrades image quality and quantification. Many diffusion-based denoisers start sampling from pure Gaussian noise and use the low-count image only as a conditioning input. ReSPET is a residual-scaled diff...",
+      "authors": [
+        "Zibing Wang",
+        "Mojtaba Safari",
+        "Shansong Wang",
+        "Mingzhe Hu"
+      ],
+      "url": "https://arxiv.org/abs/2612.51173v1",
+      "published_date": "2026-12-31"
+    },
+    {
+      "arxiv_id": "2612.51139v1",
+      "title": "LEGO SAM: Segment Any LEGO Model through Chain of Disassembly",
       "categories": [
         "cs.CV",
-        "cs.LG"
+        "cs.GR"
       ],
-      "summary": "A feature that helps distinguish vehicles in isolation can push a look-alike ahead of the correct match when combined with other features. At a new camera site, operators often lack the vehicle identity labels needed to diagnose such ranking errors. Concatenating multiple branch outputs increases st...",
+      "summary": "This paper introduces LEGO SAM, the first 3D segmentation framework for partitioning LEGO models into semantic parts. To start, we formulate LEGO segmentation at atom level with our generalized LEGO-Atomizer to bypass ambiguities in brick-level semantics. We then design a training-free Chain-of-Disa...",
       "authors": [
-        "Yu Wang",
-        "Hongyu Yang"
+        "Jiahao Ge",
+        "Hanyou Zheng",
+        "Runsong Zhu",
+        "Hao Xu"
       ],
-      "url": "https://arxiv.org/abs/2612.49642v1",
-      "published_date": "2026-12-31"
-    },
-    {
-      "arxiv_id": "2612.49638v1",
-      "title": "Should I Drill or Should I Scan? Optimal Visual Search Strategies in Volumetric Medical Images",
-      "categories": [
-        "q-bio.NC",
-        "cs.CV",
-        "eess.IV",
-        "eess.SP",
-        "physics.med-ph"
-      ],
-      "summary": "Radiologists search through volumetric stacks of image slices for signs of disease. Because reading time is limited, radiologists develop efficient strategies. They scroll through slices while maintaining gaze (drilling), make multiple eye movements within a slice before advancing (scanning), or com...",
-      "authors": [
-        "Anqi Zhang",
-        "Miguel P. Eckstein"
-      ],
-      "url": "https://arxiv.org/abs/2612.49638v1",
+      "url": "https://arxiv.org/abs/2612.51139v1",
       "published_date": "2026-12-31"
     }
   ]
